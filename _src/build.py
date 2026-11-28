@@ -1,0 +1,254 @@
+#!/usr/bin/env python3
+"""Static site generator for GreatAtHome. Reads products.json, writes HTML to the repo root.
+Run: python3 _src/build.py
+"""
+import json, html, os, re
+from pathlib import Path
+
+SRC = Path(__file__).resolve().parent
+OUT = SRC.parent
+D = json.loads((SRC / "products.json").read_text())
+S, CATS, PRODS, GUIDES = D["site"], D["categories"], D["products"], D["guides"]
+BASE, TAG = S["base"], S["tag"]
+BY_ASIN = {p["asin"]: p for p in PRODS}
+CAT = {c["slug"]: c for c in CATS}
+e = html.escape
+
+def img(pid, w=720, h=540):
+    return f"https://images.unsplash.com/{pid}?w={w}&h={h}&fit=crop&fm=jpg&q=72"
+
+def amz(asin):
+    return f"https://www.amazon.com/dp/{asin}?tag={TAG}"
+
+CSS = """
+:root{--paper:#F4F7F3;--ink:#1E2B25;--soft:#56655D;--forest:#2F5D50;--brass:#E3B04B;--line:#D6DFD8;--wood:#B98B5E;--white:#FFFFFF}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Figtree",system-ui,sans-serif;background:var(--paper);color:var(--ink);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:var(--forest)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--brass);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:8px 12px;z-index:9}
+header.top{border-bottom:1px solid var(--line);background:var(--paper);position:sticky;top:0;z-index:5}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.brand{font-family:"Young Serif",Georgia,serif;font-size:1.45rem;color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:10px}
+.brand svg{flex:none}
+nav.main{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav.main a{white-space:nowrap;text-decoration:none;color:var(--soft);font-size:.92rem;padding:8px 10px;border-radius:8px}
+nav.main a:hover,nav.main a[aria-current]{color:var(--ink);background:#E6ECE7}
+h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;letter-spacing:-.01em;line-height:1.15}
+.hero{padding:56px 0 8px}
+.hero h1{font-size:clamp(2.3rem,6vw,4.2rem);max-width:18ch}
+.hero p.lede{font-size:1.15rem;color:var(--soft);max-width:56ch;margin-top:18px}
+.shelf{position:relative;margin-top:38px;padding-bottom:18px}
+.shelf::after{content:"";position:absolute;left:-8px;right:-8px;bottom:0;height:14px;background:linear-gradient(var(--wood),#9C7148);border-radius:3px;box-shadow:0 10px 18px -10px rgba(60,40,20,.55)}
+.shelf .row{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(150px,1fr);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 0}
+.shelf .row a{scroll-snap-align:start;text-decoration:none;color:var(--ink)}
+.shelf .row img{aspect-ratio:3/4;object-fit:cover;border-radius:10px 10px 2px 2px}
+.shelf .row span{display:block;font-size:.85rem;padding:8px 2px 10px;line-height:1.3}
+.note{font-size:.82rem;color:var(--soft);margin-top:16px}
+section.block{padding:56px 0 8px}
+.block-head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+.block-head h2{font-size:clamp(1.6rem,3.4vw,2.3rem)}
+.block-head p{color:var(--soft);max-width:60ch;margin-top:6px}
+.block-head a.more{font-weight:600;text-decoration:none;white-space:nowrap}
+.items{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:28px 22px}
+.item{display:flex;flex-direction:column}
+.item img{aspect-ratio:4/3;object-fit:cover;border-radius:12px;background:#E3E9E4}
+.item h3{font-size:1.2rem;margin:14px 0 6px}
+.item p{color:var(--soft);font-size:.97rem}
+.item ul{list-style:none;margin:12px 0 0;font-size:.92rem}
+.item li{padding:5px 0 5px 22px;position:relative;border-top:1px solid var(--line)}
+.item li::before{content:"";position:absolute;left:2px;top:13px;width:9px;height:9px;border-radius:50%;background:var(--forest)}
+.best{font-size:.88rem;margin-top:12px;color:var(--ink)}
+.best b{font-weight:600}
+.cta{margin-top:auto;padding-top:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;width:100%;background:var(--brass);color:var(--ink);font-weight:700;text-decoration:none;padding:13px 18px;border-radius:999px;transition:background .15s}
+.btn:hover{background:#D79E31}
+.guide-links{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.guide-links a{display:block;background:var(--forest);color:#F4F7F3;text-decoration:none;padding:26px 24px;border-radius:14px}
+.guide-links a strong{font-family:"Young Serif",Georgia,serif;font-weight:400;font-size:1.35rem;line-height:1.25;display:block}
+.guide-links a span{display:block;margin-top:10px;font-size:.92rem;opacity:.85}
+.crumbs{font-size:.85rem;color:var(--soft);padding-top:28px}
+.crumbs a{color:var(--soft)}
+.page-head{padding:18px 0 6px}
+.page-head h1{font-size:clamp(2rem,5vw,3.2rem);max-width:22ch}
+.page-head p{color:var(--soft);font-size:1.1rem;max-width:62ch;margin-top:14px}
+article.guide{max-width:760px}
+article.guide .pick{display:grid;grid-template-columns:1fr;gap:18px;padding:34px 0;border-top:1px solid var(--line)}
+article.guide .pick img{border-radius:12px;aspect-ratio:16/10;object-fit:cover}
+article.guide h2{font-size:1.7rem}
+article.guide p{margin-top:10px}
+.faq{margin-top:30px}
+.faq details{border-top:1px solid var(--line);padding:16px 0}
+.faq summary{cursor:pointer;font-weight:600}
+.faq details p{color:var(--soft)}
+.prose{max-width:720px;padding-bottom:40px}
+.prose h2{font-size:1.5rem;margin-top:30px}
+.prose p{margin-top:12px}
+footer.foot{margin-top:72px;background:var(--ink);color:#C9D3CD;padding:42px 0;font-size:.9rem}
+footer.foot .wrap{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+footer.foot a{color:#F4F7F3;text-decoration:none;display:block;padding:3px 0}
+footer.foot .brand{color:#F4F7F3}
+@media (min-width:760px){article.guide .pick{grid-template-columns:280px 1fr;align-items:start}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+"""
+
+LOGO = '<svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 15 16 5l12 10v12a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1z" fill="#2F5D50"/><rect x="9" y="19" width="14" height="3" rx="1" fill="#E3B04B"/></svg>'
+
+def nav(active=""):
+    links = [("Home", "", "")] + [(c["name"], f"{c['slug']}/", c["slug"]) for c in CATS] + [("Guides", "guides/", "guides")]
+    return "".join(f'<a href="{{R}}{u}"{" aria-current=\"page\"" if k == active else ""}>{e(n)}</a>' for n, u, k in links)
+
+def page(path, title, desc, body, active="", schema=None, depth=0):
+    R = "../" * depth
+    canon = BASE + path
+    ld = "".join(f'<script type="application/ld+json">{json.dumps(s, ensure_ascii=False)}</script>' for s in (schema or []))
+    doc = f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{e(title)}</title>
+<meta name="description" content="{e(desc)}">
+<link rel="canonical" href="{canon}">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:site_name" content="{S['name']}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{e(title)}">
+<meta property="og:description" content="{e(desc)}">
+<meta property="og:url" content="{canon}">
+<meta property="og:image" content="{img(PRODS[0]['photo'],1200,630)}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2F5D50">
+<link rel="icon" href="{R}favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Young+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{R}style.css">
+{ld}
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="{R or './'}">{LOGO}GreatAtHome</a>
+<nav class="main" aria-label="Main">{nav(active).replace('{R}', R)}</nav>
+</div></header>
+<main id="content">
+{body.replace('{R}', R)}
+</main>
+<footer class="foot"><div class="wrap">
+<div><a class="brand" href="{R or './'}">{LOGO}GreatAtHome</a><p style="margin-top:10px">Best-selling Amazon finds for the kitchen, home, pets and plants. Updated regularly.</p></div>
+<div>{''.join(f'<a href="{R}{c["slug"]}/">{e(c["name"])}</a>' for c in CATS)}</div>
+<div><a href="{R}guides/">Buying guides</a><a href="{R}about/">About</a><a href="{R}privacy/">Privacy &amp; affiliate disclosure</a><a href="{S['pinterest']}" rel="noopener" target="_blank">Pinterest</a></div>
+<div><p>As an Amazon Associate I earn from qualifying purchases. Prices and availability change: check Amazon for the latest price.</p><p style="margin-top:8px">Photos: Unsplash.</p></div>
+</div></footer>
+</body>
+</html>"""
+    f = OUT / path / "index.html" if path and not path.endswith(".html") else OUT / (path or "index.html")
+    f.parent.mkdir(parents=True, exist_ok=True)
+    f.write_text(doc)
+
+def item_html(p, h="h3"):
+    pts = "".join(f"<li>{e(x)}</li>" for x in p["points"])
+    return f"""<article class="item">
+<img src="{img(p['photo'])}" alt="{e(p['alt'])}" width="720" height="540" loading="lazy" decoding="async">
+<{h}>{e(p['name'])}</{h}>
+<p>{e(p['short'])}</p>
+<ul>{pts}</ul>
+<p class="best"><b>Best for:</b> {e(p['best'])}</p>
+<div class="cta"><a class="btn" href="{amz(p['asin'])}" target="_blank" rel="nofollow sponsored noopener">See it on Amazon</a></div>
+</article>"""
+
+def itemlist(name, items, url):
+    return {"@context": "https://schema.org", "@type": "ItemList", "name": name, "url": url,
+            "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": p["name"], "url": amz(p["asin"])} for i, p in enumerate(items)]}
+
+def crumbs(trail):
+    sch = {"@context": "https://schema.org", "@type": "BreadcrumbList",
+           "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": BASE + u} for i, (n, u) in enumerate(trail)]}
+    links = " / ".join(f'<a href="{{R}}{u}">{e(n)}</a>' if i < len(trail) - 1 else e(n) for i, (n, u) in enumerate(trail))
+    return f'<nav class="crumbs wrap" aria-label="Breadcrumb">{links}</nav>', sch
+
+# ---------- Home ----------
+shelf = "".join(f'<a href="{{R}}{p["cat"]}/"><img src="{img(p["photo"],360,480)}" alt="{e(p["alt"])}" width="360" height="480" loading="eager"><span>{e(p["name"])}</span></a>' for p in PRODS[:6])
+blocks = ""
+for c in CATS:
+    ps = [p for p in PRODS if p["cat"] == c["slug"]]
+    if not ps: continue
+    blocks += f"""<section class="block wrap" aria-labelledby="h-{c['slug']}"><div class="block-head"><div><h2 id="h-{c['slug']}">{e(c['name'])}</h2><p>{e(c['intro'])}</p></div><a class="more" href="{{R}}{c['slug']}/">All {e(c['name'].lower())} finds</a></div>
+<div class="items">{''.join(item_html(p) for p in ps[:3])}</div></section>"""
+guides_html = "".join(f'<a href="{{R}}guides/{g["slug"]}/"><strong>{e(g["title"])}</strong><span>{e(g["meta"])}</span></a>' for g in GUIDES)
+home = f"""<section class="hero wrap">
+<h1>Things that make home a little easier.</h1>
+<p class="lede">We read the Amazon best-seller and trending lists every week and keep only the popular, highly rated products that fix a real problem at home.</p>
+<div class="shelf"><div class="row">{shelf}</div></div>
+<p class="note">As an Amazon Associate I earn from qualifying purchases, at no extra cost to you.</p>
+</section>
+<section class="block wrap"><div class="block-head"><div><h2>Buying guides</h2><p>Short guides that compare a few great options so you can decide fast.</p></div></div><div class="guide-links">{guides_html}</div></section>
+{blocks}"""
+page("", "GreatAtHome: Best Amazon Home & Kitchen Finds", "Hand-picked best-selling Amazon finds for the kitchen, home organization, small-space furniture, DIY, pets and indoor plants.", home, "",
+     [{"@context": "https://schema.org", "@type": "WebSite", "name": S["name"], "url": BASE},
+      {"@context": "https://schema.org", "@type": "Organization", "name": S["name"], "url": BASE, "logo": BASE + "favicon.svg", "sameAs": [S["pinterest"]]},
+      itemlist("Best Amazon home finds", PRODS, BASE)])
+
+# ---------- Categories ----------
+for c in CATS:
+    ps = [p for p in PRODS if p["cat"] == c["slug"]]
+    cr, csch = crumbs([("Home", ""), (c["name"], c["slug"] + "/")])
+    body = f"""{cr}<header class="page-head wrap"><h1>{e(c['title'])}</h1><p>{e(c['intro'])}</p><p class="note">As an Amazon Associate I earn from qualifying purchases.</p></header>
+<section class="block wrap" style="padding-top:26px"><div class="items">{''.join(item_html(p, 'h2') for p in ps)}</div></section>"""
+    page(c["slug"] + "/", f"{c['title']} ({S['updated'][:4]}) | GreatAtHome", c["meta"], body, c["slug"],
+         [csch, itemlist(c["title"], ps, BASE + c["slug"] + "/")], depth=1)
+
+# ---------- Guides ----------
+for g in GUIDES:
+    ps = [BY_ASIN[a] for a in g["items"]]
+    cr, csch = crumbs([("Home", ""), ("Guides", "guides/"), (g["title"], f"guides/{g['slug']}/")])
+    picks = "".join(f"""<section class="pick"><img src="{img(p['photo'],800,500)}" alt="{e(p['alt'])}" width="800" height="500" loading="lazy">
+<div><h2>{i+1}. {e(p['name'])}</h2><p>{e(p['short'])}</p><ul style="margin:10px 0 0 18px">{''.join(f'<li>{e(x)}</li>' for x in p['points'])}</ul>
+<p><b>Best for:</b> {e(p['best'])}</p><p style="margin-top:14px"><a class="btn" style="width:auto" href="{amz(p['asin'])}" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon</a></p></div></section>""" for i, p in enumerate(ps))
+    faq = "".join(f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in g["faq"])
+    body = f"""{cr}<article class="guide wrap"><header class="page-head"><h1>{e(g['title'])}</h1><p>{e(g['intro'])}</p>
+<p class="note">Updated {S['updated']}. As an Amazon Associate I earn from qualifying purchases.</p></header>{picks}
+<section class="faq"><h2>Questions</h2>{faq}</section></article>"""
+    url = BASE + f"guides/{g['slug']}/"
+    page(f"guides/{g['slug']}/", f"{g['title']} | GreatAtHome", g["meta"], body, "guides",
+         [csch, itemlist(g["title"], ps, url),
+          {"@context": "https://schema.org", "@type": "Article", "headline": g["title"], "description": g["meta"], "datePublished": S["updated"], "dateModified": S["updated"],
+           "author": {"@type": "Organization", "name": S["name"]}, "publisher": {"@type": "Organization", "name": S["name"]}, "mainEntityOfPage": url, "image": img(ps[0]["photo"], 1200, 630)},
+          {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in g["faq"]]}],
+         depth=2)
+
+cr, csch = crumbs([("Home", ""), ("Guides", "guides/")])
+page("guides/", "Home & Kitchen Buying Guides | GreatAtHome", "Short, practical buying guides for kitchen gifts, home organization and small-space living.",
+     f'{cr}<header class="page-head wrap"><h1>Buying guides</h1><p>Quick comparisons of a few great options, so you can choose in minutes.</p></header><section class="block wrap" style="padding-top:26px"><div class="guide-links">{guides_html}</div></section>',
+     "guides", [csch], depth=1)
+
+# ---------- About / Privacy / 404 ----------
+page("about/", "About GreatAtHome", "How GreatAtHome picks its Amazon home and kitchen finds.",
+     """<div class="wrap prose"><header class="page-head"><h1>About GreatAtHome</h1></header>
+<p>GreatAtHome collects practical, popular Amazon finds for the kitchen, home organization, small-space furniture, DIY, pets and indoor plants.</p>
+<h2>How we pick products</h2><p>We only list products that are already selling well on Amazon, have strong ratings from many buyers and solve a real everyday problem. We check the lists again regularly and remove products that drop off.</p>
+<h2>How we make money</h2><p>As an Amazon Associate I earn from qualifying purchases. When you buy through our links, Amazon pays us a small commission. Your price stays the same.</p></div>""", "", depth=1)
+page("privacy/", "Privacy & Affiliate Disclosure | GreatAtHome", "GreatAtHome privacy policy and Amazon Associates affiliate disclosure.",
+     """<div class="wrap prose"><header class="page-head"><h1>Privacy &amp; affiliate disclosure</h1></header>
+<h2>Affiliate disclosure</h2><p>GreatAtHome is a participant in the Amazon Services LLC Associates Program, an affiliate advertising program designed to provide a means for sites to earn advertising fees by advertising and linking to Amazon.com. As an Amazon Associate I earn from qualifying purchases.</p>
+<p>Prices and availability are accurate as of the date and time shown on Amazon and are subject to change.</p>
+<h2>Privacy</h2><p>This site does not collect personal information and sets no cookies of its own. Fonts load from Google Fonts and photos from Unsplash. When you click through to Amazon, Amazon's privacy policy and cookies apply, including the cookies used to credit referrals.</p></div>""", "", depth=1)
+page("404.html", "Page not found | GreatAtHome", "This page does not exist.",
+     '<div class="wrap prose"><header class="page-head"><h1>This page moved or never existed.</h1><p>Browse the latest finds from the <a href="/greatathome/">home page</a>.</p></header></div>', "", depth=0)
+
+# ---------- Assets ----------
+(OUT / "style.css").write_text(re.sub(r"\n\s*", "", CSS))
+(OUT / "favicon.svg").write_text(LOGO.replace(' aria-hidden="true"', ' xmlns="http://www.w3.org/2000/svg"').replace('width="30" height="30"', 'width="32" height="32"'))
+(OUT / ".nojekyll").write_text("")
+urls = [""] + [c["slug"] + "/" for c in CATS] + ["guides/"] + [f"guides/{g['slug']}/" for g in GUIDES] + ["about/", "privacy/"]
+(OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
+    "".join(f"<url><loc>{BASE}{u}</loc><lastmod>{S['updated']}</lastmod></url>\n" for u in urls) + "</urlset>\n")
+(OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {BASE}sitemap.xml\n")
+for old in ["about.html", "privacy.html"]:
+    (OUT / old).unlink(missing_ok=True)
+print("built", len(urls), "pages")
