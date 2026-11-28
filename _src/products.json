@@ -232,6 +232,62 @@
       "best": "Crate-trained dogs",
       "photo": "photo-1581888227599-779811939961",
       "alt": "Dog resting in a gray dog bed"
+    },
+    {
+      "cat": "furniture",
+      "asin": "B084SW7WFY",
+      "name": "PERLESMITH Rolling TV Stand",
+      "short": "A height-adjustable TV stand on wheels that moves from the living room to the bedroom or patio.",
+      "points": [
+        "Fits 23 to 60-inch TVs",
+        "Holds up to 88 lbs",
+        "Tilt mount and laptop shelf"
+      ],
+      "best": "Renters and small apartments",
+      "photo": "photo-1593784991251-92ded75ea290",
+      "alt": "Flat-screen TV near a wooden shelf"
+    },
+    {
+      "cat": "furniture",
+      "asin": "B0BZXNSW5K",
+      "name": "Fenmzee Bedside Touch Lamp with USB Ports",
+      "short": "A small nightstand lamp you tap to dim, with USB-A, USB-C and an AC outlet built in.",
+      "points": [
+        "3-level touch dimming",
+        "USB-A, USB-C and AC outlet",
+        "LED bulb included"
+      ],
+      "best": "Nightstands and desks",
+      "photo": "photo-1611668190893-5131136df0a8",
+      "alt": "Table lamp on a wooden nightstand"
+    },
+    {
+      "cat": "garden",
+      "asin": "B07R9S38VX",
+      "name": "Gardzen 5-Set Seed Starter Trays",
+      "short": "Start vegetables, herbs and flowers indoors with trays, humidity domes and vented lids.",
+      "points": [
+        "5 trays, 200 cells in total",
+        "Humidity domes with vents",
+        "Reusable plastic bases"
+      ],
+      "best": "Starting a spring garden indoors",
+      "photo": "photo-1466692476868-aef1dfb1e735",
+      "alt": "Young plants sprouting"
+    },
+    {
+      "cat": "garden",
+      "asin": "B09F3DJNGF",
+      "name": "Tuffenough Solar Motion Sensor Lights, 2-Pack",
+      "short": "Bright solar security lights for the yard, driveway or garage, with no wiring and a remote.",
+      "points": [
+        "210 LEDs, up to 2500 lumens",
+        "3 adjustable heads and 3 modes",
+        "IP65 waterproof, remote included"
+      ],
+      "best": "Backyards, porches and driveways",
+      "photo": "photo-1777750050088-c6052531a1e0",
+      "alt": "Garden path lit at night"
     }
   ],
   "guides": [
