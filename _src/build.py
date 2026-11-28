@@ -38,7 +38,7 @@ nav.main{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
 nav.main a{white-space:nowrap;text-decoration:none;color:var(--soft);font-size:.92rem;padding:8px 10px;border-radius:8px}
 nav.main a:hover,nav.main a[aria-current]{color:var(--ink);background:#E6ECE7}
 h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;letter-spacing:-.01em;line-height:1.15}
-.hero{padding:56px 0 8px}
+.hero{padding-top:56px;padding-bottom:8px}
 .hero h1{font-size:clamp(2.3rem,6vw,4.2rem);max-width:18ch}
 .hero p.lede{font-size:1.15rem;color:var(--soft);max-width:56ch;margin-top:18px}
 .shelf{position:relative;margin-top:38px;padding-bottom:18px}
@@ -48,23 +48,35 @@ h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;letter-spacing:
 .shelf .row img{aspect-ratio:3/4;object-fit:cover;border-radius:10px 10px 2px 2px}
 .shelf .row span{display:block;font-size:.85rem;padding:8px 2px 10px;line-height:1.3}
 .note{font-size:.82rem;color:var(--soft);margin-top:16px}
-section.block{padding:56px 0 8px}
+section.block{padding-top:56px;padding-bottom:8px}
 .block-head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:22px}
 .block-head h2{font-size:clamp(1.6rem,3.4vw,2.3rem)}
 .block-head p{color:var(--soft);max-width:60ch;margin-top:6px}
 .block-head a.more{font-weight:600;text-decoration:none;white-space:nowrap}
-.items{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:28px 22px}
-.item{display:flex;flex-direction:column}
-.item img{aspect-ratio:4/3;object-fit:cover;border-radius:12px;background:#E3E9E4}
-.item h3{font-size:1.2rem;margin:14px 0 6px}
-.item p{color:var(--soft);font-size:.97rem}
-.item ul{list-style:none;margin:12px 0 0;font-size:.92rem}
-.item li{padding:5px 0 5px 22px;position:relative;border-top:1px solid var(--line)}
-.item li::before{content:"";position:absolute;left:2px;top:13px;width:9px;height:9px;border-radius:50%;background:var(--forest)}
-.best{font-size:.88rem;margin-top:12px;color:var(--ink)}
+.items{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.item{display:flex;flex-direction:column;background:var(--white);border-radius:16px;overflow:hidden;box-shadow:0 1px 0 var(--line),0 8px 24px -18px rgba(30,43,37,.45)}
+.ph{position:relative}
+.item img{aspect-ratio:1/1;object-fit:cover;background:#E3E9E4;width:100%;height:auto}
+.badge{position:absolute;left:10px;top:10px;background:var(--forest);color:#fff;font-size:.72rem;font-weight:700;padding:4px 9px;border-radius:999px}
+.badge.b-gift,.badge.b-trending{background:var(--brass);color:var(--ink)}
+.ib{padding:12px 12px 14px;display:flex;flex-direction:column;flex:1}
+.score{display:flex;align-items:center;gap:6px;font-size:.8rem;color:var(--soft);white-space:nowrap}
+.stars{position:relative;display:inline-block;font-size:.95rem;letter-spacing:1px;line-height:1;color:#D9DED9}
+.stars::before{content:"★★★★★"}
+.stars i{position:absolute;inset:0;overflow:hidden;color:var(--brass);font-style:normal;white-space:nowrap}
+.stars i::before{content:"★★★★★"}
+.score b{color:var(--ink);font-weight:700}
+.item h3{font-size:1.02rem;margin:8px 0 6px;line-height:1.25}
+.item p{color:var(--soft);font-size:.88rem;line-height:1.45}
+.item ul{display:none;list-style:none;margin:10px 0 0;font-size:.9rem}
+.item li{padding:5px 0 5px 20px;position:relative;border-top:1px solid var(--line)}
+.item li::before{content:"";position:absolute;left:2px;top:13px;width:8px;height:8px;border-radius:50%;background:var(--forest)}
+.best{font-size:.82rem;margin-top:8px;color:var(--ink)}
 .best b{font-weight:600}
-.cta{margin-top:auto;padding-top:16px}
-.btn{display:inline-flex;align-items:center;justify-content:center;width:100%;background:var(--brass);color:var(--ink);font-weight:700;text-decoration:none;padding:13px 18px;border-radius:999px;transition:background .15s}
+.cta{margin-top:auto;padding-top:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;width:100%;background:var(--brass);color:var(--ink);font-weight:700;text-decoration:none;padding:10px 8px;border-radius:999px;font-size:.84rem;white-space:nowrap;transition:background .15s}
+@media (min-width:760px){.items{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}.ib{padding:16px 16px 18px}.item h3{font-size:1.15rem}.item p{font-size:.95rem}.item ul{display:block}.btn{font-size:.95rem;padding:12px 14px}}
+@media (min-width:1080px){.items{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .btn:hover{background:#D79E31}
 .guide-links{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
 .guide-links a{display:block;background:var(--forest);color:#F4F7F3;text-decoration:none;padding:26px 24px;border-radius:14px}
@@ -72,7 +84,7 @@ section.block{padding:56px 0 8px}
 .guide-links a span{display:block;margin-top:10px;font-size:.92rem;opacity:.85}
 .crumbs{font-size:.85rem;color:var(--soft);padding-top:28px}
 .crumbs a{color:var(--soft)}
-.page-head{padding:18px 0 6px}
+.page-head{padding-top:18px;padding-bottom:6px}
 .page-head h1{font-size:clamp(2rem,5vw,3.2rem);max-width:22ch}
 .page-head p{color:var(--soft);font-size:1.1rem;max-width:62ch;margin-top:14px}
 article.guide{max-width:760px}
@@ -151,15 +163,25 @@ def page(path, title, desc, body, active="", schema=None, depth=0):
     f.parent.mkdir(parents=True, exist_ok=True)
     f.write_text(doc)
 
+def stars(score):
+    pct = max(0, min(100, score * 10))
+    return f'<span class="score" title="GreatAtHome score (our editorial rating)"><span class="stars" aria-hidden="true"><i style="width:{pct:.0f}%"></i></span><b>{score:.1f}</b>/10</span>'
+
 def item_html(p, h="h3"):
     pts = "".join(f"<li>{e(x)}</li>" for x in p["points"])
+    b = p.get("badge", "")
+    bcls = "b-" + b.split()[0].lower() if b else ""
+    badge = f'<span class="badge {bcls}">{e(b)}</span>' if b else ""
     return f"""<article class="item">
-<img src="{img(p['photo'])}" alt="{e(p['alt'])}" width="720" height="540" loading="lazy" decoding="async">
+<div class="ph">{badge}<img src="{img(p['photo'],600,600)}" alt="{e(p['alt'])}" width="600" height="600" loading="lazy" decoding="async"></div>
+<div class="ib">
+{stars(p.get('score', 8.5))}
 <{h}>{e(p['name'])}</{h}>
 <p>{e(p['short'])}</p>
 <ul>{pts}</ul>
 <p class="best"><b>Best for:</b> {e(p['best'])}</p>
-<div class="cta"><a class="btn" href="{amz(p['asin'])}" target="_blank" rel="nofollow sponsored noopener">See it on Amazon</a></div>
+<div class="cta"><a class="btn" href="{amz(p['asin'])}" target="_blank" rel="nofollow sponsored noopener">View on Amazon</a></div>
+</div>
 </article>"""
 
 def itemlist(name, items, url):
@@ -179,7 +201,7 @@ for c in CATS:
     ps = [p for p in PRODS if p["cat"] == c["slug"]]
     if not ps: continue
     blocks += f"""<section class="block wrap" aria-labelledby="h-{c['slug']}"><div class="block-head"><div><h2 id="h-{c['slug']}">{e(c['name'])}</h2><p>{e(c['intro'])}</p></div><a class="more" href="{{R}}{c['slug']}/">All {e(c['name'].lower())} finds</a></div>
-<div class="items">{''.join(item_html(p) for p in ps[:3])}</div></section>"""
+<div class="items">{''.join(item_html(p) for p in ps[:4])}</div></section>"""
 guides_html = "".join(f'<a href="{{R}}guides/{g["slug"]}/"><strong>{e(g["title"])}</strong><span>{e(g["meta"])}</span></a>' for g in GUIDES)
 home = f"""<section class="hero wrap">
 <h1>Things that make home a little easier.</h1>
@@ -198,7 +220,7 @@ page("", "GreatAtHome: Best Amazon Home & Kitchen Finds", "Hand-picked best-sell
 for c in CATS:
     ps = [p for p in PRODS if p["cat"] == c["slug"]]
     cr, csch = crumbs([("Home", ""), (c["name"], c["slug"] + "/")])
-    body = f"""{cr}<header class="page-head wrap"><h1>{e(c['title'])}</h1><p>{e(c['intro'])}</p><p class="note">As an Amazon Associate I earn from qualifying purchases.</p></header>
+    body = f"""{cr}<header class="page-head wrap"><h1>{e(c['title'])}</h1><p>{e(c['intro'])}</p><p class="note">★ = our GreatAtHome score out of 10 (<a href="{{R}}about/">how we score</a>). As an Amazon Associate I earn from qualifying purchases.</p></header>
 <section class="block wrap" style="padding-top:26px"><div class="items">{''.join(item_html(p, 'h2') for p in ps)}</div></section>"""
     page(c["slug"] + "/", f"{c['title']} ({S['updated'][:4]}) | GreatAtHome", c["meta"], body, c["slug"],
          [csch, itemlist(c["title"], ps, BASE + c["slug"] + "/")], depth=1)
@@ -232,7 +254,7 @@ page("about/", "About GreatAtHome", "How GreatAtHome picks its Amazon home and k
      """<div class="wrap prose"><header class="page-head"><h1>About GreatAtHome</h1></header>
 <p>GreatAtHome collects practical, popular Amazon finds for the kitchen, home organization, small-space furniture, DIY, pets and indoor plants.</p>
 <h2>How we pick products</h2><p>We only list products that are already selling well on Amazon, have strong ratings from many buyers and solve a real everyday problem. We check the lists again regularly and remove products that drop off.</p>
-<h2>How we make money</h2><p>As an Amazon Associate I earn from qualifying purchases. When you buy through our links, Amazon pays us a small commission. Your price stays the same.</p></div>""", "", depth=1)
+<h2>What our score means</h2><p>Each product gets a GreatAtHome score out of 10. It is our own editorial rating, based on how well the product sells on Amazon, how buyers rate it, how useful it is day to day and its value for money. It is not an Amazon rating: check the product page on Amazon for current customer reviews.</p>\n<h2>How we make money</h2><p>As an Amazon Associate I earn from qualifying purchases. When you buy through our links, Amazon pays us a small commission. Your price stays the same.</p></div>""", "", depth=1)
 page("privacy/", "Privacy & Affiliate Disclosure | GreatAtHome", "GreatAtHome privacy policy and Amazon Associates affiliate disclosure.",
      """<div class="wrap prose"><header class="page-head"><h1>Privacy &amp; affiliate disclosure</h1></header>
 <h2>Affiliate disclosure</h2><p>GreatAtHome is a participant in the Amazon Services LLC Associates Program, an affiliate advertising program designed to provide a means for sites to earn advertising fees by advertising and linking to Amazon.com. As an Amazon Associate I earn from qualifying purchases.</p>

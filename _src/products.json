@@ -63,7 +63,9 @@
       ],
       "best": "Quick weeknight dinners",
       "photo": "photo-1781737857663-f1f14a60ba46",
-      "alt": "Golden crispy food cooking"
+      "alt": "Golden crispy food cooking",
+      "score": 9.6,
+      "badge": "Best seller"
     },
     {
       "cat": "kitchen",
@@ -77,7 +79,9 @@
       ],
       "best": "A practical gift",
       "photo": "photo-1780761423578-378dea8c11af",
-      "alt": "Kitchen knives on a rack"
+      "alt": "Kitchen knives on a rack",
+      "score": 9.2,
+      "badge": "Gift idea"
     },
     {
       "cat": "kitchen",
@@ -91,7 +95,9 @@
       ],
       "best": "Bakers and meal preppers",
       "photo": "photo-1556911220-bff31c812dba",
-      "alt": "Bright white kitchen with marble island"
+      "alt": "Bright white kitchen with marble island",
+      "score": 9.0,
+      "badge": "Best seller"
     },
     {
       "cat": "organization",
@@ -105,7 +111,9 @@
       ],
       "best": "A weekend pantry makeover",
       "photo": "photo-1772475385491-f3cf64d4131a",
-      "alt": "Organized kitchen pantry shelves"
+      "alt": "Organized kitchen pantry shelves",
+      "score": 9.1,
+      "badge": "Highly rated"
     },
     {
       "cat": "organization",
@@ -119,7 +127,9 @@
       ],
       "best": "Toys, clothes and blankets",
       "photo": "photo-1778088442532-2a3ed3767931",
-      "alt": "Bookshelves by a window"
+      "alt": "Bookshelves by a window",
+      "score": 9.0,
+      "badge": "Best seller"
     },
     {
       "cat": "furniture",
@@ -133,7 +143,9 @@
       ],
       "best": "Small living rooms and bedrooms",
       "photo": "photo-1713352533011-601ad0689860",
-      "alt": "Lamp on a white dresser"
+      "alt": "Lamp on a white dresser",
+      "score": 8.9,
+      "badge": "Highly rated"
     },
     {
       "cat": "home-improvement",
@@ -147,7 +159,9 @@
       ],
       "best": "First-time homeowners",
       "photo": "photo-1572981779307-38b8cabb2407",
-      "alt": "Black and yellow cordless drill"
+      "alt": "Black and yellow cordless drill",
+      "score": 9.5,
+      "badge": "Best seller"
     },
     {
       "cat": "pets",
@@ -161,7 +175,9 @@
       ],
       "best": "Indoor cats and kittens",
       "photo": "photo-1759165440303-40ef25cc6053",
-      "alt": "Cat scratching a chair leg"
+      "alt": "Cat scratching a chair leg",
+      "score": 8.7,
+      "badge": "Highly rated"
     },
     {
       "cat": "garden",
@@ -175,7 +191,9 @@
       ],
       "best": "Plant lovers with little sun",
       "photo": "photo-1650614967039-1cb97737df86",
-      "alt": "Plants arranged on a shelf"
+      "alt": "Plants arranged on a shelf",
+      "score": 8.6,
+      "badge": "Trending"
     },
     {
       "cat": "kitchen",
@@ -189,7 +207,9 @@
       ],
       "best": "Smoothies and big-batch meal prep",
       "photo": "photo-1577594412764-f8fa57d4e5b4",
-      "alt": "Three smoothie drinks on a table"
+      "alt": "Three smoothie drinks on a table",
+      "score": 9.4,
+      "badge": "Best seller"
     },
     {
       "cat": "organization",
@@ -203,7 +223,9 @@
       ],
       "best": "Bathroom and vanity clutter",
       "photo": "photo-1650229068182-6931ccb389c2",
-      "alt": "Labeled storage drawers"
+      "alt": "Labeled storage drawers",
+      "score": 9.1,
+      "badge": "Highly rated"
     },
     {
       "cat": "home-improvement",
@@ -217,7 +239,9 @@
       ],
       "best": "Kitchens, closets and stairs",
       "photo": "photo-1772567732993-3c546ee1a52c",
-      "alt": "Modern kitchen with built-in oven"
+      "alt": "Modern kitchen with built-in oven",
+      "score": 9.2,
+      "badge": "Best seller"
     },
     {
       "cat": "pets",
@@ -231,7 +255,9 @@
       ],
       "best": "Crate-trained dogs",
       "photo": "photo-1581888227599-779811939961",
-      "alt": "Dog resting in a gray dog bed"
+      "alt": "Dog resting in a gray dog bed",
+      "score": 9.0,
+      "badge": "Best seller"
     },
     {
       "cat": "furniture",
@@ -245,7 +271,9 @@
       ],
       "best": "Renters and small apartments",
       "photo": "photo-1593784991251-92ded75ea290",
-      "alt": "Flat-screen TV near a wooden shelf"
+      "alt": "Flat-screen TV near a wooden shelf",
+      "score": 8.8,
+      "badge": "Best seller"
     },
     {
       "cat": "furniture",
@@ -259,7 +287,9 @@
       ],
       "best": "Nightstands and desks",
       "photo": "photo-1611668190893-5131136df0a8",
-      "alt": "Table lamp on a wooden nightstand"
+      "alt": "Table lamp on a wooden nightstand",
+      "score": 8.7,
+      "badge": "Trending"
     },
     {
       "cat": "garden",
@@ -273,7 +303,9 @@
       ],
       "best": "Starting a spring garden indoors",
       "photo": "photo-1466692476868-aef1dfb1e735",
-      "alt": "Young plants sprouting"
+      "alt": "Young plants sprouting",
+      "score": 8.8,
+      "badge": "Highly rated"
     },
     {
       "cat": "garden",
@@ -287,7 +319,9 @@
       ],
       "best": "Backyards, porches and driveways",
       "photo": "photo-1777750050088-c6052531a1e0",
-      "alt": "Garden path lit at night"
+      "alt": "Garden path lit at night",
+      "score": 8.9,
+      "badge": "Best seller"
     }
   ],
   "guides": [
