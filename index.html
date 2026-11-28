@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GreatAtHome Finds – Best Amazon Home & Kitchen Finds</title>
+<meta name="description" content="Hand-picked, best-selling Amazon finds for your kitchen, home organization, furniture, pets and garden. Updated every week.">
+<meta property="og:title" content="GreatAtHome Finds – Best Amazon Home & Kitchen Finds">
+<meta property="og:description" content="Best-selling Amazon home and kitchen finds, hand-picked and updated weekly.">
+<meta property="og:type" content="website">
+<style>
+  :root{--bg:#faf7f2;--card:#fff;--ink:#2e2a26;--muted:#6f675f;--accent:#b5683c;--line:#ece5dc}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+  a{color:inherit}
+  header{max-width:1100px;margin:0 auto;padding:22px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+  .logo{font-weight:800;font-size:1.35rem;letter-spacing:-.02em;text-decoration:none}
+  .logo span{color:var(--accent)}
+  nav a{font-size:.92rem;color:var(--muted);text-decoration:none;margin-left:16px}
+  nav a:hover{color:var(--ink)}
+  .hero{max-width:1100px;margin:0 auto;padding:30px 20px 10px}
+  .hero h1{font-size:clamp(1.9rem,4.5vw,3rem);line-height:1.12;letter-spacing:-.03em;max-width:760px}
+  .hero p{color:var(--muted);margin-top:12px;max-width:620px;font-size:1.05rem}
+  .disclosure{max-width:1100px;margin:18px auto 0;padding:0 20px;font-size:.82rem;color:var(--muted)}
+  .chips{max-width:1100px;margin:22px auto 0;padding:0 20px;display:flex;gap:8px;flex-wrap:wrap}
+  .chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 14px;font-size:.88rem;cursor:pointer}
+  .chip.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+  main{max-width:1100px;margin:0 auto;padding:24px 20px 60px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+  .card img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;background:#eee}
+  .body{padding:16px;display:flex;flex-direction:column;gap:8px;flex:1}
+  .tag{font-size:.72rem;text-transform:uppercase;letter-spacing:.08em;color:var(--accent);font-weight:700}
+  .card h2{font-size:1.05rem;line-height:1.3}
+  .card p{font-size:.92rem;color:var(--muted);flex:1}
+  .why{font-size:.82rem;color:var(--ink);background:#f6efe6;border-radius:8px;padding:6px 10px}
+  .btn{display:block;text-align:center;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;padding:11px;border-radius:10px;margin-top:4px}
+  .btn:hover{filter:brightness(.95)}
+  footer{border-top:1px solid var(--line);padding:28px 20px;text-align:center;font-size:.82rem;color:var(--muted)}
+  footer a{margin:0 8px}
+  .credit{font-size:.7rem;color:#9a9188;padding:0 16px 10px}
+</style>
+</head>
+<body>
+<header>
+  <a class="logo" href="./">GreatAtHome<span>.</span></a>
+  <nav><a href="#finds">Finds</a><a href="about.html">About</a><a href="https://www.pinterest.com/GreatAtHome" target="_blank" rel="noopener">Pinterest</a></nav>
+</header>
+
+<section class="hero">
+  <h1>Best-selling Amazon finds that make home life easier.</h1>
+  <p>We dig through Amazon best-seller and trending lists so you don't have to. Only popular, highly rated products for your kitchen, home, pets and garden.</p>
+</section>
+<p class="disclosure">As an Amazon Associate I earn from qualifying purchases. Prices and availability change, so check the latest price on Amazon.</p>
+
+<div class="chips" id="chips"></div>
+
+<main id="finds"><div class="grid" id="grid"></div></main>
+
+<footer>
+  © <span id="y"></span> GreatAtHome · <a href="about.html">About</a> · <a href="privacy.html">Privacy & Disclosure</a><br>
+  Photos from Unsplash. Product names and trademarks belong to their owners.
+</footer>
+
+<script>
+const TAG = "hausrecipes-20";
+const img = id => `https://images.unsplash.com/${id}?w=800&h=600&fit=crop&fm=jpg&q=75`;
+const products = [
+  {cat:"Kitchen", asin:"B0C33CHG99", name:"Cosori TurboBlaze 6-Qt Air Fryer",
+   desc:"9-in-1 air fryer (air fry, roast, bake, broil, dry, proof, reheat) from 90 to 450°F with a PFAS-free ceramic coating.",
+   why:"One of Amazon's top-selling air fryers", photo:"photo-1781737857663-f1f14a60ba46"},
+  {cat:"Kitchen", asin:"B0D9B96TBX", name:"Astercook 13-Piece Kitchen Knife Set",
+   desc:"Chef, slicing, santoku, bread, utility and paring knives plus shears and 6 blade guards. Anti-rust coating, dishwasher safe.",
+   why:"Great holiday gift idea", photo:"photo-1780761423578-378dea8c11af"},
+  {cat:"Kitchen", asin:"B06X9NQ8GX", name:"Amazon Basics Digital Kitchen Scale",
+   desc:"Compact scale with LCD display, tare function and multiple units. Weighs up to 11 pounds.",
+   why:"Bestseller for baking & meal prep", photo:"photo-1556911220-bff31c812dba"},
+  {cat:"Organization", asin:"B0B9BDQTV9", name:"Vtopmart 8-Pack Pantry Organizer Bins",
+   desc:"Clear stackable bins with 4 compartments for snacks, packets and pouches in your pantry, fridge or cabinets.",
+   why:"Pantry makeover favorite", photo:"photo-1772475385491-f3cf64d4131a"},
+  {cat:"Organization", asin:"B0711RQMNF", name:"Amazon Basics Fabric Storage Cubes (6-Pack)",
+   desc:"Collapsible fabric cubes with handles that fit cube organizers and bookshelves.",
+   why:"Easy clutter fix", photo:"photo-1778088442532-2a3ed3767931"},
+  {cat:"Furniture", asin:"B08Z36X6B4", name:"SUNMORY Floor Lamp with Shelves",
+   desc:"63-inch corner lamp with 4 display shelves and an LED bulb with 3 color temperatures.",
+   why:"Light + storage for small spaces", photo:"photo-1713352533011-601ad0689860"},
+  {cat:"Home Improvement", asin:"B00ET5VMTU", name:"DEWALT 20V Max Cordless Drill Kit",
+   desc:"Compact 2-speed drill driver with 2 batteries, charger and carry bag.",
+   why:"A must-have for DIY projects", photo:"photo-1572981779307-38b8cabb2407"},
+  {cat:"Pets", asin:"B07G3SLKQ8", name:"Amazon Basics Cat Scratching Post",
+   desc:"Tall post with sisal rope, jute fiber and a sturdy wood base for indoor cats and kittens.",
+   why:"Save your couch", photo:"photo-1759165440303-40ef25cc6053"},
+  {cat:"Garden", asin:"B0DGXF9B8S", name:"Bamworld Plant Stand with Grow Light",
+   desc:"Wooden plant shelf for multiple pots with a built-in grow light and 3 light modes.",
+   why:"Keep plants happy all winter", photo:"photo-1650614967039-1cb97737df86"}
+];
+const cats = ["All", ...new Set(products.map(p => p.cat))];
+const grid = document.getElementById("grid"), chips = document.getElementById("chips");
+function render(c){
+  grid.innerHTML = products.filter(p => c==="All" || p.cat===c).map(p => `
+    <article class="card">
+      <img src="${img(p.photo)}" alt="${p.name}" loading="lazy">
+      <div class="credit">Photo: Unsplash</div>
+      <div class="body">
+        <span class="tag">${p.cat}</span>
+        <h2>${p.name}</h2>
+        <p>${p.desc}</p>
+        <span class="why">★ ${p.why}</span>
+        <a class="btn" href="https://www.amazon.com/dp/${p.asin}?tag=${TAG}" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon</a>
+      </div>
+    </article>`).join("");
+  [...chips.children].forEach(b => b.classList.toggle("active", b.textContent===c));
+}
+chips.innerHTML = cats.map(c => `<button class="chip">${c}</button>`).join("");
+[...chips.children].forEach(b => b.onclick = () => render(b.textContent));
+render("All");
+document.getElementById("y").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
