@@ -33,7 +33,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--brass);outline-offs
 header.top{border-bottom:1px solid var(--line);background:var(--paper);position:sticky;top:0;z-index:5}
 header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
 .brand{font-family:"Young Serif",Georgia,serif;font-size:1.45rem;color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:10px}
-.brand svg{flex:none}
+.brand svg{flex:none}.wm{letter-spacing:-.015em}.wm b{font-weight:400;color:var(--forest)}footer.foot .wm b{color:var(--brass)}
 nav.main{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;min-width:0}
 nav.main a{white-space:nowrap;text-decoration:none;color:var(--soft);font-size:.92rem;padding:8px 10px;border-radius:8px}
 nav.main a:hover,nav.main a[aria-current]{color:var(--ink);background:#E6ECE7}
@@ -166,7 +166,8 @@ table.cmp td .btn{width:auto;padding:8px 14px;font-size:.82rem}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.cats img{transition:none}}
 """
 
-LOGO = '<svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 15 16 5l12 10v12a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1z" fill="#2F5D50"/><rect x="9" y="19" width="14" height="3" rx="1" fill="#E3B04B"/></svg>'
+LOGO = '<svg width="34" height="34" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#2F5D50"/><path d="M6.5 15.5 16 7.8l9.5 7.7" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.6 14.2v9.3c0 .9.7 1.6 1.6 1.6h9.6c.9 0 1.6-.7 1.6-1.6v-9.3" fill="none" stroke="#fff" stroke-width="2.6" stroke-linejoin="round"/><path d="m12.6 19 2.5 2.5 4.4-4.6" fill="none" stroke="#E3B04B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+WORD = '<span class="wm">Great<b>AtHome</b></span>'
 
 def nav(active=""):
     links = [("Home", "", "")] + [(c["name"], f"{c['slug']}/", c["slug"]) for c in CATS] + [("Guides", "guides/", "guides")]
@@ -228,14 +229,14 @@ def page(path, title, desc, body, active="", schema=None, depth=0, og_image=None
 <body>
 <a class="skip" href="#content">Skip to content</a>
 <header class="top"><div class="wrap">
-<a class="brand" href="{R or './'}">{LOGO}GreatAtHome</a>
+<a class="brand" href="{R or './'}">{LOGO}{WORD}</a>
 <nav class="main" aria-label="Main">{nav(active).replace('{R}', R)}</nav>
 </div></header>
 <main id="content">
 {body.replace('{R}', R)}
 </main>
 <footer class="foot"><div class="wrap">
-<div><a class="brand" href="{R or './'}">{LOGO}GreatAtHome</a><p style="margin-top:10px">Best-selling Amazon finds for the kitchen, home, pets and plants. Updated regularly.</p></div>
+<div><a class="brand" href="{R or './'}">{LOGO}{WORD}</a><p style="margin-top:10px">Best-selling Amazon finds for the kitchen, home, pets and plants. Updated regularly.</p></div>
 <div>{''.join(f'<a href="{R}{c["slug"]}/">{e(c["name"])}</a>' for c in CATS)}</div>
 <div><a href="{R}guides/">Buying guides</a><a href="{R}about/">About</a><a href="{R}privacy/">Privacy &amp; affiliate disclosure</a><a href="{S['pinterest']}" rel="noopener" target="_blank">Pinterest</a></div>
 <div><p>As an Amazon Associate I earn from qualifying purchases. Prices and availability change: check Amazon for the latest price.</p><p style="margin-top:8px">Photos: Unsplash.</p></div>
@@ -408,7 +409,7 @@ page("404.html", "Page not found | GreatAtHome", "This page does not exist.",
 
 # ---------- Assets ----------
 (OUT / "style.css").write_text(re.sub(r"\n\s*", "", CSS))
-(OUT / "favicon.svg").write_text(LOGO.replace(' aria-hidden="true"', ' xmlns="http://www.w3.org/2000/svg"').replace('width="30" height="30"', 'width="32" height="32"'))
+(OUT / "favicon.svg").write_text(LOGO.replace(' aria-hidden="true"', ' xmlns="http://www.w3.org/2000/svg"').replace('width="34" height="34"', 'width="32" height="32"'))
 (OUT / ".nojekyll").write_text("")
 LASTMOD = {f"guides/{g['slug']}/": g.get("date", S["updated"]) for g in GUIDES}
 LASTMOD.update({"about/": "2026-11-29", "privacy/": "2026-11-29"})
