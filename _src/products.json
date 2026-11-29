@@ -322,6 +322,38 @@
       "alt": "Garden path lit at night",
       "score": 8.9,
       "badge": "Best seller"
+    },
+    {
+      "cat": "home-improvement",
+      "asin": "B0CBPPDKVD",
+      "name": "Art3d Peel and Stick Subway Tile, 102-Pack (Glossy White)",
+      "short": "Individual 3x6 inch subway tiles that stick right on the wall for a renter-friendly backsplash makeover.",
+      "points": [
+        "102 separate 3 x 6 in tiles",
+        "Self-adhesive, no grout or tile glue",
+        "Waterproof and cuts with a utility knife"
+      ],
+      "best": "Renters and quick kitchen makeovers",
+      "photo": "photo-1789352844422-cac96a842662",
+      "alt": "Kitchen sink and faucet in front of a white subway tile backsplash",
+      "score": 8.8,
+      "badge": "Trending"
+    },
+    {
+      "cat": "pets",
+      "asin": "B09LD2CD1L",
+      "name": "VOLUAS Automatic Cat Feeder, 4L",
+      "short": "A timed dry-food feeder that serves your cat's meals on schedule, even when you're out.",
+      "points": [
+        "Up to 4 meals a day with portion control",
+        "Plug-in power with battery backup",
+        "10-second voice recorder for meal calls"
+      ],
+      "best": "Busy cat owners and long workdays",
+      "photo": "photo-1765110278433-7b0d294a1104",
+      "alt": "Tabby cat eating from a white and gray automatic pet feeder",
+      "score": 9.0,
+      "badge": "Best seller"
     }
   ],
   "guides": [
