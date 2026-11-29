@@ -33,7 +33,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--brass);outline-offs
 header.top{border-bottom:1px solid var(--line);background:var(--paper);position:sticky;top:0;z-index:5}
 header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
 .brand{font-family:"Young Serif",Georgia,serif;font-size:1.45rem;color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:10px}
-.brand svg{flex:none}.wm{letter-spacing:-.015em}.wm b{font-weight:400;color:var(--forest)}footer.foot .wm b{color:var(--brass)}
+.brand svg{flex:none}.brand{color:#22252A}.wm{font-family:"Outfit",system-ui,sans-serif;font-weight:700;font-size:1.55rem;letter-spacing:-.03em}.wm b{font-weight:700;color:#E2725B}
 nav.main{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;min-width:0}
 nav.main a{white-space:nowrap;text-decoration:none;color:var(--soft);font-size:.92rem;padding:8px 10px;border-radius:8px}
 nav.main a:hover,nav.main a[aria-current]{color:var(--ink);background:#E6ECE7}
@@ -166,8 +166,9 @@ table.cmp td .btn{width:auto;padding:8px 14px;font-size:.82rem}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.cats img{transition:none}}
 """
 
-LOGO = '<svg width="34" height="34" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#2F5D50"/><path d="M6.5 15.5 16 7.8l9.5 7.7" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.6 14.2v9.3c0 .9.7 1.6 1.6 1.6h9.6c.9 0 1.6-.7 1.6-1.6v-9.3" fill="none" stroke="#fff" stroke-width="2.6" stroke-linejoin="round"/><path d="m12.6 19 2.5 2.5 4.4-4.6" fill="none" stroke="#E3B04B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>'
-WORD = '<span class="wm">Great<b>AtHome</b></span>'
+LOGO = '<svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true"><path d="M8 30 32 10l24 20" fill="none" stroke="#E2725B" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M18 30v20a4 4 0 0 0 4 4h20a4 4 0 0 0 4-4V30" fill="none" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/><circle cx="32" cy="41" r="4.5" fill="#E2725B"/></svg>'
+FAVICON = '<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#E2725B"/><path d="M12 32 32 15l20 17" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 31v16a3 3 0 0 0 3 3h18a3 3 0 0 0 3-3V31" fill="none" stroke="#fff" stroke-width="7" stroke-linejoin="round"/><circle cx="32" cy="40" r="4" fill="#fff"/></svg>'
+WORD = '<span class="wm">great<b>at</b>home</span>'
 
 def nav(active=""):
     links = [("Home", "", "")] + [(c["name"], f"{c['slug']}/", c["slug"]) for c in CATS] + [("Guides", "guides/", "guides")]
@@ -221,8 +222,8 @@ def page(path, title, desc, body, active="", schema=None, depth=0, og_image=None
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://images.unsplash.com">
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Young+Serif&display=swap" onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Young+Serif&display=swap" rel="stylesheet"></noscript>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Outfit:wght@700&family=Young+Serif&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Outfit:wght@700&family=Young+Serif&display=swap" rel="stylesheet"></noscript>
 <link rel="stylesheet" href="{R}style.css">
 {ld}
 </head>
@@ -409,7 +410,7 @@ page("404.html", "Page not found | GreatAtHome", "This page does not exist.",
 
 # ---------- Assets ----------
 (OUT / "style.css").write_text(re.sub(r"\n\s*", "", CSS))
-(OUT / "favicon.svg").write_text(LOGO.replace(' aria-hidden="true"', ' xmlns="http://www.w3.org/2000/svg"').replace('width="34" height="34"', 'width="32" height="32"'))
+(OUT / "favicon.svg").write_text(FAVICON)
 (OUT / ".nojekyll").write_text("")
 LASTMOD = {f"guides/{g['slug']}/": g.get("date", S["updated"]) for g in GUIDES}
 LASTMOD.update({"about/": "2026-11-29", "privacy/": "2026-11-29"})
