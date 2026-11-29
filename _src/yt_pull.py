@@ -22,7 +22,9 @@ except Exception as ex:
 try:
     h = get(f"https://www.youtube.com/channel/{CH}")
     m = re.search(r'"subscriberCountText":\{[^}]*?"simpleText":"([^"]+)"', h) or re.search(r'"content":"([\d.,KM]+) subscribers?"', h) or re.search(r'([\d.,KM]+) subscribers?', h)
-    out["subscribers_text"] = m.group(1) if m else None
+    out["subscribers_text"] = m.group(1) if m else ("0" if re.search(r'No subscribers', h) else None)
+    if not m:
+        i = h.find("subscriber"); out["subs_debug"] = (h[max(0, i-150):i+60] if i >= 0 else h[:200]).replace("\n", " ")
 except Exception as ex:
     out["subs_error"] = str(ex)[:200]
 (root / "_stats").mkdir(exist_ok=True)
