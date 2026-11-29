@@ -326,6 +326,13 @@ def main():
         slug = e.get("slug") or slugify(e["hook"])
         if (OUT / f"{slug}.mp4").exists() and not o.force:
             continue
+        if e.get("style") == "story":
+            from make_story import render_story
+            if o.photo:
+                e = dict(e, scenes=[dict(s, photo=o.photo) for s in e["scenes"]], cta_photo=o.photo)
+            render_story(prod, e, slug)
+            made += 1
+            continue
         render(prod, e["hook"], e.get("subtitle", ""), e.get("cta") or "Tap to see it", slug,
                e.get("voice_cta") or "Find it at the link in the description.")
         made += 1
