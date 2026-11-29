@@ -1,0 +1,25 @@
+name: Daily site stats
+# Free: reads the anonymous visit counters (yesterday + today, UTC) and commits _stats/<day>.json.
+# Agent 8 reads these files at 21:13 Casablanca.
+on:
+  schedule:
+    - cron: "3 20 * * *"
+    - cron: "7 1 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: stats, cancel-in-progress: false }
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 _src/stats_pull.py $(date -u -d yesterday +%Y%m%d) $(date -u +%Y%m%d)
+      - name: Commit stats
+        run: |
+          git add _stats
+          if git diff --cached --quiet; then echo "no change"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Daily site stats"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push origin HEAD:main && break; sleep 5; done
