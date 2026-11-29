@@ -1194,7 +1194,14 @@
         ]
       ],
       "date": "2026-11-29",
-      "table": true
+      "table": true,
+      "limits": {
+        "B00007G309": "It is a full-size stand mixer, so it needs a spot on the counter or a strong shelf. Best for people who bake often.",
+        "B00MVWGQX0": "A 14-cup drip machine is more than a solo coffee drinker needs; it shines for families and big mornings.",
+        "B08PP48979": "It only boils water, so it will not replace a coffee maker for someone who wants brewed coffee at the push of a button.",
+        "B079NJTL29": "A stick blender is great for soups and smoothies, but it is not made for big batches or tough jobs like a full blender.",
+        "B003OAJGJO": "This is a manual slow cooker, so there is no timer: someone has to switch it off or to warm when the food is done."
+      }
     },
     {
       "slug": "best-gifts-for-new-homeowners",
@@ -1239,7 +1246,14 @@
         ]
       ],
       "date": "2026-11-29",
-      "table": true
+      "table": true,
+      "limits": {
+        "B00IJ0ALYS": "Great for drilling and driving screws, but it is not a saw or sander; bigger projects still need other tools.",
+        "B09F3DJNGF": "Solar lights depend on sunlight, so they shine less after cloudy days or if the panel sits in shade.",
+        "B00SFSU53G": "It needs to be fixed into wall studs and is a two-person job; check the TV size and weight before buying.",
+        "B09W2Y51TC": "Open wire shelves show everything on them, so small items need bins or baskets to look tidy.",
+        "B003TFE7ZM": "It is a 50-foot hose, so a large yard may need a second hose or a longer size."
+      }
     },
     {
       "slug": "best-cozy-home-gifts",
@@ -1284,7 +1298,14 @@
         ]
       ],
       "date": "2026-11-29",
-      "table": true
+      "table": true,
+      "limits": {
+        "B0BZXNSW5K": "It is a small bedside lamp made for reading and mood light, not for lighting a whole room.",
+        "B08Z36X6B4": "The shelves are for light decor and small items, not heavy books.",
+        "B0H3CRP1SR": "A 20 oz tumbler is made for coffee and drinks on the go, not for all-day water like a big bottle.",
+        "B07P6DQMQ4": "The medium size suits pets up to about 45 lbs, so measure bigger dogs before choosing.",
+        "B07JNFKYC3": "It is a folding fabric bench, great for blankets and shoes, but not as solid as wood furniture."
+      }
     },
     {
       "slug": "best-home-gifts-for-her",
@@ -1329,7 +1350,14 @@
         ]
       ],
       "date": "2026-11-29",
-      "table": true
+      "table": true,
+      "limits": {
+        "B085DV8T75": "It is made for cold drinks, not hot coffee or tea.",
+        "B0DR9PMK1W": "At 30 oz it is a big cup, so it may not fit every small car cup holder.",
+        "B009VUHLHA": "A hand mixer is perfect for batters and cream, but heavy bread dough needs a stand mixer.",
+        "B0DGXF9B8S": "The grow light helps in dark corners, but it does not replace a sunny window for plants that need full sun.",
+        "B012T634SM": "It is a personal-size blender for one or two drinks, not for big family batches or tough frozen jobs."
+      }
     },
     {
       "slug": "best-home-and-yard-gifts-for-him",
@@ -1374,7 +1402,14 @@
         ]
       ],
       "date": "2026-11-29",
-      "table": true
+      "table": true,
+      "limits": {
+        "B01M1SJNVU": "It is a small precision tool; for big cutting or sanding jobs a full-size saw or sander is faster.",
+        "B07FKBDNNQ": "A 5-inch sander is for furniture and small surfaces, not for big floors.",
+        "B06Y52TZB2": "Battery run time is limited, so very large properties may need a spare battery.",
+        "B08BWWKKKL": "It runs on propane and needs outdoor space, so it is not for apartment balconies where grills are not allowed.",
+        "B087DRTZBF": "It is a camp chair, comfortable for evenings outside, but not meant to replace patio furniture."
+      }
     },
     {
       "slug": "best-lighting-upgrades-no-electrician",
@@ -1414,7 +1449,13 @@
           "They still charge on cloudy days, but they get less sunlight in winter, so place the panel where it gets the most direct sun."
         ]
       ],
-      "seo_title": "Easy Lighting Upgrades, No Electrician Needed | GreatAtHome"
+      "seo_title": "Easy Lighting Upgrades, No Electrician Needed | GreatAtHome",
+      "limits": {
+        "B08Z36X6B4": "The shelves are for light decor and small items, not heavy books.",
+        "B0BZXNSW5K": "It is a small bedside lamp for reading and mood light, not for lighting a whole room.",
+        "B0BDF8CVBN": "Rechargeable lights need to come down for charging from time to time.",
+        "B09F3DJNGF": "Solar lights depend on sunlight, so they shine less after cloudy days or if the panel sits in shade."
+      }
     },
     {
       "slug": "practical-kitchen-gifts",
