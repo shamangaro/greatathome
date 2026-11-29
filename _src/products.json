@@ -621,6 +621,44 @@
       "bsr": "#29 in Lawn & Garden",
       "bought_past_month": null,
       "checked": "2026-11-29"
+    },
+    {
+      "cat": "pets",
+      "asin": "B089RGDQBB",
+      "name": "Bedsure Orthopedic Dog Sofa Bed, Large",
+      "short": "A couch-style dog bed with bolster sides to rest a head on, and a cover that comes off for the washing machine.",
+      "points": [
+        "Orthopedic support with bolster sides",
+        "Removable, washable cover",
+        "Waterproof lining and non-slip bottom"
+      ],
+      "best": "Large and senior dogs",
+      "photo": "photo-1779247751222-34671afa1be5",
+      "alt": "Scruffy dark dog relaxing in a grey dog bed",
+      "score": 9.0,
+      "badge": "Best seller",
+      "bsr": "#4 in Dog Beds",
+      "bought_past_month": null,
+      "checked": "2026-11-29"
+    },
+    {
+      "cat": "garden",
+      "asin": "B08BWWKKKL",
+      "name": "Blackstone 1883 Original 28-Inch Griddle with Hood",
+      "short": "A propane flat-top for pancakes, eggs, burgers and stir-fry outside, with room to cook for the whole family at once.",
+      "points": [
+        "524 sq in cooking surface",
+        "2 burners with separate heat zones",
+        "Hood and side shelves"
+      ],
+      "best": "Backyard breakfasts and cookouts",
+      "photo": "photo-1783885007004-f9fda55ff093",
+      "alt": "Eggs frying on a flat-top griddle outdoors",
+      "score": 9.3,
+      "badge": "Trending",
+      "bsr": "#11 in Outdoor Cooking",
+      "bought_past_month": "800+",
+      "checked": "2026-11-29"
     }
   ],
   "guides": [
