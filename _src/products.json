@@ -69,7 +69,9 @@
       "photo": "photo-1774074645537-f72f70d40d12",
       "alt": "French fries cooking in an air fryer basket",
       "score": 9.6,
-      "badge": "Best seller"
+      "badge": "Best seller",
+      "sales_est": "20K",
+      "checked": "2026-11-29"
     },
     {
       "cat": "kitchen",
@@ -85,7 +87,9 @@
       "photo": "photo-1780761423578-378dea8c11af",
       "alt": "Kitchen knives on a rack",
       "score": 9.2,
-      "badge": "Gift idea"
+      "badge": "Gift idea",
+      "sales_est": "30K",
+      "checked": "2026-11-29"
     },
     {
       "cat": "kitchen",
@@ -101,7 +105,9 @@
       "photo": "photo-1753091122032-ddfb454849cc",
       "alt": "Coffee beans weighed on a digital kitchen scale",
       "score": 9.0,
-      "badge": "Best seller"
+      "badge": "Best seller",
+      "sales_est": "40K",
+      "checked": "2026-11-29"
     },
     {
       "cat": "organization",
@@ -117,7 +123,9 @@
       "photo": "photo-1772475385491-f3cf64d4131a",
       "alt": "Organized kitchen pantry shelves",
       "score": 9.1,
-      "badge": "Highly rated"
+      "badge": "Highly rated",
+      "sales_est": "5K (down 60% m/m, watch)",
+      "checked": "2026-11-29"
     },
     {
       "cat": "organization",
@@ -133,7 +141,9 @@
       "photo": "photo-1786396798357-ac8ba6704d89",
       "alt": "Storage bins on a shelving unit",
       "score": 9.0,
-      "badge": "Best seller"
+      "badge": "Best seller",
+      "sales_est": "10K",
+      "checked": "2026-11-29"
     },
     {
       "cat": "furniture",
@@ -149,7 +159,9 @@
       "photo": "photo-1745370059301-f72023994de9",
       "alt": "Standing lamp beside a bed",
       "score": 8.9,
-      "badge": "Highly rated"
+      "badge": "Highly rated",
+      "sales_est": "5K",
+      "checked": "2026-11-29"
     },
     {
       "cat": "home-improvement",
@@ -165,7 +177,9 @@
       "photo": "photo-1572981779307-38b8cabb2407",
       "alt": "Black and yellow cordless drill",
       "score": 9.5,
-      "badge": "Best seller"
+      "badge": "Best seller",
+      "sales_est": "10K",
+      "checked": "2026-11-29"
     },
     {
       "cat": "pets",
@@ -181,7 +195,9 @@
       "photo": "photo-1759165440303-40ef25cc6053",
       "alt": "Cat scratching a chair leg",
       "score": 8.7,
-      "badge": "Highly rated"
+      "badge": "Highly rated",
+      "sales_est": "4K",
+      "checked": "2026-11-29"
     },
     {
       "cat": "garden",
@@ -197,7 +213,9 @@
       "photo": "photo-1650614967039-1cb97737df86",
       "alt": "Plants arranged on a shelf",
       "score": 8.6,
-      "badge": "Trending"
+      "badge": "Trending",
+      "sales_est": "3K",
+      "checked": "2026-11-29"
     },
     {
       "cat": "kitchen",
@@ -213,7 +231,9 @@
       "photo": "photo-1577594412764-f8fa57d4e5b4",
       "alt": "Three smoothie drinks on a table",
       "score": 9.4,
-      "badge": "Best seller"
+      "badge": "Best seller",
+      "sales_est": "30K",
+      "checked": "2026-11-29"
     },
     {
       "cat": "organization",
@@ -229,7 +249,9 @@
       "photo": "photo-1650229068182-6931ccb389c2",
       "alt": "Labeled storage drawers",
       "score": 9.1,
-      "badge": "Highly rated"
+      "badge": "Highly rated",
+      "sales_est": "10K",
+      "checked": "2026-11-29"
     },
     {
       "cat": "home-improvement",
@@ -245,7 +267,9 @@
       "photo": "photo-1772567732993-3c546ee1a52c",
       "alt": "Modern kitchen with built-in oven",
       "score": 9.2,
-      "badge": "Best seller"
+      "badge": "Best seller",
+      "sales_est": "10K",
+      "checked": "2026-11-29"
     },
     {
       "cat": "pets",
@@ -261,7 +285,9 @@
       "photo": "photo-1581888227599-779811939961",
       "alt": "Dog resting in a gray dog bed",
       "score": 9.0,
-      "badge": "Best seller"
+      "badge": "Best seller",
+      "sales_est": "10K",
+      "checked": "2026-11-29"
     },
     {
       "cat": "furniture",
@@ -277,7 +303,9 @@
       "photo": "photo-1593784991251-92ded75ea290",
       "alt": "Flat-screen TV near a wooden shelf",
       "score": 8.8,
-      "badge": "Best seller"
+      "badge": "Best seller",
+      "sales_est": "6K",
+      "checked": "2026-11-29"
     },
     {
       "cat": "furniture",
@@ -293,7 +321,9 @@
       "photo": "photo-1611668190893-5131136df0a8",
       "alt": "Table lamp on a wooden nightstand",
       "score": 8.7,
-      "badge": "Trending"
+      "badge": "Trending",
+      "sales_est": "10K",
+      "checked": "2026-11-29"
     },
     {
       "cat": "garden",
@@ -309,7 +339,9 @@
       "photo": "photo-1466692476868-aef1dfb1e735",
       "alt": "Young plants sprouting",
       "score": 8.8,
-      "badge": "Highly rated"
+      "badge": "Highly rated",
+      "sales_est": "10K",
+      "checked": "2026-11-29"
     },
     {
       "cat": "garden",
@@ -325,7 +357,9 @@
       "photo": "photo-1777750050088-c6052531a1e0",
       "alt": "Garden path lit at night",
       "score": 8.9,
-      "badge": "Best seller"
+      "badge": "Best seller",
+      "sales_est": "#3 in Outdoor Decor (parseshelf 2026-11-14)",
+      "checked": "2026-11-29"
     },
     {
       "cat": "home-improvement",
@@ -341,7 +375,9 @@
       "photo": "photo-1789352844422-cac96a842662",
       "alt": "Kitchen sink and faucet in front of a white subway tile backsplash",
       "score": 8.8,
-      "badge": "Trending"
+      "badge": "Trending",
+      "sales_est": "2K",
+      "checked": "2026-11-29"
     },
     {
       "cat": "pets",
@@ -357,7 +393,9 @@
       "photo": "photo-1765110278433-7b0d294a1104",
       "alt": "Tabby cat eating from a white and gray automatic pet feeder",
       "score": 9.0,
-      "badge": "Best seller"
+      "badge": "Best seller",
+      "sales_est": "3K",
+      "checked": "2026-11-29"
     },
     {
       "cat": "organization",
@@ -373,7 +411,9 @@
       "photo": "photo-1786413847287-b746f56cd1af",
       "alt": "Pulled-out kitchen drawer with dividers holding muffin pans and cutting boards upright",
       "score": 9.1,
-      "badge": "Highly rated"
+      "badge": "Highly rated",
+      "sales_est": null,
+      "checked": "2026-11-29"
     },
     {
       "cat": "kitchen",
@@ -658,7 +698,8 @@
       "badge": "Trending",
       "bsr": "#11 in Outdoor Cooking",
       "bought_past_month": "800+",
-      "checked": "2026-11-29"
+      "checked": "2026-11-29",
+      "sales_est": "5.5K+ (parseshelf), #89 to #11 in a week"
     }
   ],
   "guides": [
