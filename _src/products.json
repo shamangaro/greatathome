@@ -4,7 +4,7 @@
     "base": "https://shamangaro.github.io/greatathome/",
     "tag": "hausrecipes-20",
     "pinterest": "https://www.pinterest.com/GreatAtHome",
-    "updated": "2026-11-28"
+    "updated": "2026-11-29"
   },
   "categories": [
     {
@@ -325,6 +325,45 @@
     }
   ],
   "guides": [
+    {
+      "slug": "best-lighting-upgrades-no-electrician",
+      "date": "2026-11-29",
+      "title": "Best Easy Lighting Upgrades for Your Home (No Electrician Needed)",
+      "meta": "Compare 4 best-selling lighting upgrades you can set up yourself: a floor lamp with shelves, a touch bedside lamp, under-cabinet lights and solar yard lights.",
+      "intro": "Good lighting changes how a room feels, but most people don't want to open walls or hire an electrician. We compared four popular Amazon lights that you can set up in minutes, from the living room to the backyard, so you can pick the right one for each spot.",
+      "table": true,
+      "sections": [
+        [
+          "How we picked",
+          "Every light here is a proven Amazon best-seller with thousands of buyers. We only chose lights that plug in, recharge or run on solar, so there is no wiring. Each one gets our own GreatAtHome score out of 10, based on how useful it is for everyday home life."
+        ],
+        [
+          "Which light do you need?",
+          "Start with the room. For a dark living room corner, a tall floor lamp adds light and storage. Next to the bed, a small touch lamp with charging ports keeps your phone topped up. In the kitchen or closet, motion-sensor strips light up the counter or shelves only when you need them. Outside, solar motion lights make paths and driveways safer at night without adding to your power bill."
+        ]
+      ],
+      "items": [
+        "B08Z36X6B4",
+        "B0BZXNSW5K",
+        "B0BDF8CVBN",
+        "B09F3DJNGF"
+      ],
+      "verdict": "If you only buy one, the MCGOR under-cabinet lights are the easiest win: they stick on magnetically, switch on by themselves and make a kitchen or closet feel brighter right away. For the outside of the house, the Tuffenough solar lights are the pick.",
+      "faq": [
+        [
+          "What is the easiest way to add light to a room without wiring?",
+          "Use plug-in lamps for living spaces and rechargeable or solar lights for kitchens, closets and outdoor areas. None of them need an electrician."
+        ],
+        [
+          "Are motion-sensor lights worth it?",
+          "Yes for spots you pass through, like closets, stairs, kitchen counters and driveways. They turn on when you arrive and off when you leave, which saves battery and power."
+        ],
+        [
+          "Do solar lights work in winter?",
+          "They still charge on cloudy days, but they get less sunlight in winter, so place the panel where it gets the most direct sun."
+        ]
+      ]
+    },
     {
       "slug": "practical-kitchen-gifts",
       "title": "Practical Kitchen Gifts People Actually Use (2026)",
