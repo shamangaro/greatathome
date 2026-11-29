@@ -985,6 +985,120 @@
       "bsr": "#28 in Outdoor Power Tools",
       "bought_past_month": null,
       "checked": "2026-11-29"
+    },
+    {
+      "cat": "organization",
+      "asin": "B09W2Y51TC",
+      "name": "Amazon Basics 4-Shelf Steel Wire Storage Rack",
+      "short": "A simple wire shelving unit that turns an empty corner of the pantry, garage or laundry room into neat storage.",
+      "points": [
+        "4 adjustable wire shelves",
+        "Each shelf holds up to 200 lbs, evenly spread",
+        "Steel with black finish"
+      ],
+      "best": "Pantry, garage and laundry room",
+      "photo": "photo-1786396798357-ac8ba6704d89",
+      "alt": "Clear labeled storage bins on a metal wire shelving unit",
+      "score": 9.0,
+      "badge": "Best seller",
+      "bsr": "Top 10 in Storage Racks, Shelves & Drawers",
+      "bought_past_month": null,
+      "checked": "2026-11-29"
+    },
+    {
+      "cat": "organization",
+      "asin": "B0D5CKB5CT",
+      "name": "Sakugi 5-Tier Heavy Duty Storage Shelves",
+      "short": "A tall metal shelving unit with leveling feet for bins, tools and bulk groceries in the garage or pantry.",
+      "points": [
+        "5 tiers, 72 inches tall",
+        "Leveling feet for uneven floors",
+        "Metal frame for garage, pantry or closet"
+      ],
+      "best": "Garage and basement storage",
+      "photo": "photo-1782097551734-c03eec55c538",
+      "alt": "Metal shelf holding labeled clear plastic containers",
+      "score": 8.7,
+      "badge": "Trending",
+      "bsr": "#9 in Garage Storage",
+      "bought_past_month": null,
+      "checked": "2026-11-29"
+    },
+    {
+      "cat": "kitchen",
+      "asin": "B012T634SM",
+      "name": "magic bullet Personal Blender, 22 oz",
+      "short": "A small, fast blender for single smoothies, shakes and sauces that you drink straight from the cup.",
+      "points": [
+        "250-watt base",
+        "22 oz cup with to-go lid",
+        "Compact for small kitchens"
+      ],
+      "best": "Quick morning smoothies",
+      "photo": "photo-1622818426197-d54f85b88690",
+      "alt": "Blender filled with ingredients for a smoothie",
+      "score": 8.6,
+      "badge": "Best seller",
+      "bsr": "#17 in Kitchen Small Appliances",
+      "bought_past_month": null,
+      "checked": "2026-11-29"
+    },
+    {
+      "cat": "pets",
+      "asin": "B08DRSYPS1",
+      "name": "PetSafe Plastic Dog and Cat Door, Large",
+      "short": "Lets dogs and cats go in and out on their own, so nobody has to get up to open the door all day.",
+      "points": [
+        "For pets up to 100 lb",
+        "Fits interior and exterior doors",
+        "Snap-on closing panel"
+      ],
+      "best": "Busy homes with a yard",
+      "photo": "photo-1760517474191-0ee774fb4a08",
+      "alt": "Shaggy dog peeking through a pet door",
+      "score": 8.6,
+      "badge": "Highly rated",
+      "bsr": "#13 in Dog Doors, Gates & Ramps",
+      "bought_past_month": null,
+      "checked": "2026-11-29"
+    },
+    {
+      "cat": "pets",
+      "asin": "B006W6YHYQ",
+      "name": "Greenies Teenie Dental Dog Treats, 130 Count",
+      "short": "A daily chew small dogs love that helps clean teeth and freshen breath, in a big value pack.",
+      "points": [
+        "Sized for small dogs",
+        "Helps clean teeth and freshen breath",
+        "130 treats per pack"
+      ],
+      "best": "Small dogs' daily dental care",
+      "photo": "photo-1568640347023-a616a30bc3bd",
+      "alt": "Bone-shaped dog treats on a light pink background",
+      "score": 9.1,
+      "badge": "Best seller",
+      "bsr": "#22 in Pet Supplies",
+      "bought_past_month": null,
+      "checked": "2026-11-29"
+    },
+    {
+      "cat": "garden",
+      "asin": "B087DRTZBF",
+      "name": "GCI Outdoor Freestyle Rocker Camping Chair",
+      "short": "A folding camp chair that actually rocks, for the backyard, campfire, sports games and the beach.",
+      "points": [
+        "Spring-action rocking",
+        "Folds flat for carrying",
+        "Steel frame"
+      ],
+      "best": "Campfires and backyard evenings",
+      "photo": "photo-1557756731-a94d1274f2ac",
+      "alt": "Gray and black camping chair outdoors",
+      "score": 9.2,
+      "badge": "Best seller",
+      "bsr": "#1 in Patio Furniture & Accessories",
+      "bought_past_month": null,
+      "checked": "2026-11-29"
     }
   ],
   "guides": [
