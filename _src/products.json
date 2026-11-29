@@ -700,6 +700,291 @@
       "bought_past_month": "800+",
       "checked": "2026-11-29",
       "sales_est": "5.5K+ (parseshelf), #89 to #11 in a week"
+    },
+    {
+      "cat": "kitchen",
+      "asin": "B003OAJGJO",
+      "name": "Crock-Pot 7-Quart Oval Manual Slow Cooker",
+      "short": "Put in meat and vegetables in the morning and come home to a ready dinner; the big pot feeds a family with leftovers.",
+      "points": [
+        "7-quart capacity, serves 8+",
+        "High, low and warm settings",
+        "Removable stoneware for serving"
+      ],
+      "best": "Busy weeknight dinners",
+      "photo": "photo-1715733448307-9a5010aaafbb",
+      "alt": "Person holding a bowl of soup in front of a slow cooker",
+      "score": 9.0,
+      "badge": "Best seller",
+      "bsr": "#20 in Kitchen & Dining",
+      "bought_past_month": null,
+      "checked": "2026-11-29"
+    },
+    {
+      "cat": "kitchen",
+      "asin": "B0B15Q3HCQ",
+      "name": "Ninja Foodi DualZone 10 Qt Air Fryer (DZ550)",
+      "short": "Two separate baskets so the main dish and the side cook at the same time and finish together.",
+      "points": [
+        "10-quart, two independent baskets",
+        "6 functions: air fry, roast, broil, bake and more",
+        "Smart Finish syncs both baskets"
+      ],
+      "best": "Families cooking two foods at once",
+      "photo": "photo-1712302741063-ef5451faaa1e",
+      "alt": "Oil-free air fryer on a kitchen counter",
+      "score": 9.2,
+      "badge": "Best seller",
+      "bsr": "#8 in Kitchen Small Appliances",
+      "bought_past_month": null,
+      "checked": "2026-11-29"
+    },
+    {
+      "cat": "kitchen",
+      "asin": "B0DR9PMK1W",
+      "name": "STANLEY IceFlow 2.0 Flip Straw Tumbler, 30 oz",
+      "short": "A big insulated cup with a carry handle and a flip-up straw that snaps shut, so it does not spill in a bag.",
+      "points": [
+        "Insulated stainless steel",
+        "Flip-up straw lid, leak resistant",
+        "Easy-carry handle, dishwasher safe"
+      ],
+      "best": "All-day water on the go",
+      "photo": "photo-1692411643820-86e678337b5b",
+      "alt": "Hand holding a large insulated tumbler",
+      "score": 9.1,
+      "badge": "Trending",
+      "bsr": "#16 in Kitchen & Dining",
+      "bought_past_month": null,
+      "checked": "2026-11-29"
+    },
+    {
+      "cat": "furniture",
+      "asin": "B074NH61RT",
+      "name": "Furinno LUDER 5-Cube Bookshelf",
+      "short": "A small, budget-friendly open bookcase for books, baskets and decor that goes together without fuss.",
+      "points": [
+        "5 open cubes",
+        "Reversible design",
+        "Easy assembly"
+      ],
+      "best": "Small rooms and first apartments",
+      "photo": "photo-1723902499918-7b0ab395b409",
+      "alt": "Bookshelf filled with books in a room",
+      "score": 8.6,
+      "badge": "Best seller",
+      "bsr": "#12 in Furniture",
+      "bought_past_month": null,
+      "checked": "2026-11-29"
+    },
+    {
+      "cat": "furniture",
+      "asin": "B00SFSU53G",
+      "name": "Mounting Dream Full Motion TV Wall Mount, 32-70 Inch",
+      "short": "Gets the TV off the stand and onto the wall, and lets you swivel and tilt it toward the couch or the kitchen.",
+      "points": [
+        "Fits 32-70 inch TVs up to 110 lbs",
+        "Full motion: swivel, tilt and extend",
+        "Mounts on wood studs"
+      ],
+      "best": "Living rooms and bedrooms",
+      "photo": "photo-1714646828046-9f555ebc9d62",
+      "alt": "Large flat screen TV mounted on a living room wall",
+      "score": 9.1,
+      "badge": "Best seller",
+      "bsr": "#7 in Furniture",
+      "bought_past_month": null,
+      "checked": "2026-11-29"
+    },
+    {
+      "cat": "furniture",
+      "asin": "B0B8VQLN6Y",
+      "name": "NEW JETO Metal Platform Bed Frame, 14 Inch",
+      "short": "A sturdy steel bed frame that needs no box spring and leaves space under the bed for storage boxes.",
+      "points": [
+        "Heavy-duty steel platform",
+        "No box spring needed",
+        "14-inch height with under-bed storage space"
+      ],
+      "best": "Simple, solid bedroom setups",
+      "photo": "photo-1606764248618-b62cb9ed6474",
+      "alt": "Black metal bed frame near a window",
+      "score": 9.0,
+      "badge": "Best seller",
+      "bsr": "#2 in Furniture",
+      "bought_past_month": null,
+      "checked": "2026-11-29"
+    },
+    {
+      "cat": "furniture",
+      "asin": "B0CKYZCVXK",
+      "name": "Zinus 6 Inch Green Tea Memory Foam Mattress",
+      "short": "An affordable memory foam mattress that arrives rolled in a box, a popular pick for kids' rooms and guest beds.",
+      "points": [
+        "6-inch memory foam",
+        "Green tea infused foam",
+        "Ships compressed in a box"
+      ],
+      "best": "Kids, guest rooms and daybeds",
+      "photo": "photo-1631048499455-4f9e26f23b9f",
+      "alt": "Wooden bed frame with a white mattress",
+      "score": 8.7,
+      "badge": "Best seller",
+      "bsr": "#4 in Furniture",
+      "bought_past_month": null,
+      "checked": "2026-11-29"
+    },
+    {
+      "cat": "furniture",
+      "asin": "B0FQDM23S4",
+      "name": "BestOffice Ergonomic Mid-Back Office Chair",
+      "short": "A budget desk chair with lumbar support and a breathable back for working or studying at home.",
+      "points": [
+        "Breathable backrest",
+        "Lumbar support",
+        "Swivel with adjustable height"
+      ],
+      "best": "Home office on a budget",
+      "photo": "photo-1563253746-350a0a877afa",
+      "alt": "Office chair beside a home office desk with a laptop",
+      "score": 8.5,
+      "badge": "Best seller",
+      "bsr": "#20 in Furniture",
+      "bought_past_month": null,
+      "checked": "2026-11-29"
+    },
+    {
+      "cat": "furniture",
+      "asin": "B0F995LVQV",
+      "name": "SONGMICS BELLAH 5-Drawer Dresser",
+      "short": "A steel-frame dresser with fabric drawers that adds closet space in bedrooms, entryways and dorms.",
+      "points": [
+        "5 fabric drawers",
+        "Steel frame with wood-look top",
+        "Fits bedroom, closet or entryway"
+      ],
+      "best": "Extra clothes storage",
+      "photo": "photo-1771039753521-fad683e5e091",
+      "alt": "Light wood dresser with three drawers",
+      "score": 8.5,
+      "badge": "Trending",
+      "bsr": "#27 in Furniture",
+      "bought_past_month": null,
+      "checked": "2026-11-29"
+    },
+    {
+      "cat": "furniture",
+      "asin": "B07JNFKYC3",
+      "name": "SONGMICS 43-Inch Folding Storage Ottoman Bench",
+      "short": "A bench at the end of the bed or by the door that hides blankets, shoes and toys inside, and folds flat when not needed.",
+      "points": [
+        "Holds up to 660 lb",
+        "Storage inside the lid",
+        "Folds flat"
+      ],
+      "best": "Bedroom and entryway storage",
+      "photo": "photo-1749703832001-e5ec7e4a81bc",
+      "alt": "Striped storage ottoman with pillows and a blanket",
+      "score": 8.8,
+      "badge": "Best seller",
+      "bsr": "#5 in Living Room Furniture",
+      "bought_past_month": null,
+      "checked": "2026-11-29"
+    },
+    {
+      "cat": "pets",
+      "asin": "B000OXAES6",
+      "name": "MidWest iCrate 36-Inch Single Door Dog Crate",
+      "short": "The classic folding wire crate for house training and a safe resting spot, with a divider so it grows with a puppy.",
+      "points": [
+        "Fits medium-large breeds 41-70 lbs",
+        "Folds flat for travel",
+        "Divider panel and leak-proof pan"
+      ],
+      "best": "Crate training puppies",
+      "photo": "photo-1618307987789-79e5930f902e",
+      "alt": "Border collie resting inside a metal dog crate",
+      "score": 9.2,
+      "badge": "Best seller",
+      "bsr": "#1 in Dog Crates",
+      "bought_past_month": null,
+      "checked": "2026-11-29"
+    },
+    {
+      "cat": "pets",
+      "asin": "B001QCKS4O",
+      "name": "Purina Pro Plan Complete Essentials Chicken & Rice Dry Dog Food, 35 lb",
+      "short": "A vet-favorite dry food with real chicken first and crunchy kibble mixed with tender shredded pieces.",
+      "points": [
+        "Real chicken is the first ingredient",
+        "Shredded blend texture",
+        "Large 35 lb bag"
+      ],
+      "best": "Adult dogs",
+      "photo": "photo-1697422836692-043e0fee1fd5",
+      "alt": "Close-up of a bowl of dry dog food",
+      "score": 9.0,
+      "badge": "Best seller",
+      "bsr": "#19 in Pet Supplies",
+      "bought_past_month": null,
+      "checked": "2026-11-29"
+    },
+    {
+      "cat": "garden",
+      "asin": "B06Y52TZB2",
+      "name": "EGO POWER+ 56V Cordless Leaf Blower, 530 CFM",
+      "short": "Gas-blower power without the gas, noise and pull cord; clears leaves from the yard and driveway on one battery.",
+      "points": [
+        "530 CFM airflow",
+        "56V battery and charger included",
+        "Turbo button for wet leaves"
+      ],
+      "best": "Fall leaf cleanup",
+      "photo": "photo-1742093325645-a48a96f82c84",
+      "alt": "Leaf blower clearing fallen autumn leaves",
+      "score": 9.1,
+      "badge": "Best seller",
+      "bsr": "#9 in Outdoor Power Tools",
+      "bought_past_month": null,
+      "checked": "2026-11-29"
+    },
+    {
+      "cat": "garden",
+      "asin": "B0BVGSX46M",
+      "name": "Westinghouse ePX3500 Electric Pressure Washer",
+      "short": "Cleans driveways, decks, fences, cars and patio furniture fast, with a soap tank on board.",
+      "points": [
+        "Up to 2500 PSI",
+        "Onboard soap tank",
+        "5 quick-connect nozzles"
+      ],
+      "best": "Driveways, decks and cars",
+      "photo": "photo-1724026822916-3da5df1260f8",
+      "alt": "Man using a power washer to clean pavement",
+      "score": 8.9,
+      "badge": "Best seller",
+      "bsr": "#11 in Outdoor Power Tools",
+      "bought_past_month": null,
+      "checked": "2026-11-29"
+    },
+    {
+      "cat": "garden",
+      "asin": "B018S68U40",
+      "name": "WORX 20V 12-Inch 2-in-1 Cordless String Trimmer and Edger",
+      "short": "Trims grass along fences and flips into an edger for clean lawn lines, all from a light cordless tool.",
+      "points": [
+        "Converts from trimmer to edger",
+        "20V PowerShare battery",
+        "Command Feed line"
+      ],
+      "best": "Small and medium yards",
+      "photo": "photo-1689728318937-17d24bc0a65c",
+      "alt": "Man in a plaid shirt using a string trimmer on a green lawn",
+      "score": 8.7,
+      "badge": "Best seller",
+      "bsr": "#28 in Outdoor Power Tools",
+      "bought_past_month": null,
+      "checked": "2026-11-29"
     }
   ],
   "guides": [
