@@ -1,6 +1,6 @@
 {
  "channel": "UCgxnANgw9B4YKjzO93D9pvg",
- "read_at": "2026-11-29T23:35:36Z",
+ "read_at": "2026-11-29T23:38:29Z",
  "videos": [
   {
    "id": "HPn5CnffPS0",
@@ -17,5 +17,6 @@
    "short": true
   }
  ],
- "subscribers_text": null
+ "subscribers_text": null,
+ "subs_debug": "<!DOCTYPE html><html style=\"font-size: 62.5%;font-family: Roboto, Arial, sans-serif;\" lang=\"en\" darker-dark-theme darker-dark-theme-deprecate system-icons color-version=\"v2_0\" typography typography-sp"
 }
