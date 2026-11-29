@@ -101,6 +101,21 @@ table.cmp a{white-space:nowrap}
 article.guide .how{padding:26px 0;border-top:1px solid var(--line)}
 article.guide .verdict{background:var(--forest);color:#F4F7F3;border-radius:14px;padding:24px;margin:30px 0 0}
 article.guide .verdict h2{color:inherit}
+.quick{background:var(--white);border-radius:14px;padding:20px 20px 8px;margin:22px 0 6px;box-shadow:0 1px 0 var(--line),0 8px 24px -18px rgba(30,43,37,.45)}
+.quick h2{font-size:1.3rem}
+.quick ol{list-style:none;margin:10px 0 0;counter-reset:q}
+.quick li{display:grid;grid-template-columns:minmax(0,1fr);gap:4px 14px;padding:12px 0;border-top:1px solid var(--line);counter-increment:q}
+.quick li>a:first-child{text-decoration:none;color:var(--ink)}
+.quick li>a:first-child::before{content:counter(q) ". ";color:var(--forest);font-weight:700}
+.quick li span{font-size:.88rem;color:var(--soft)}
+.quick .btn{width:auto;justify-self:start;padding:8px 16px;font-size:.85rem}
+@media (min-width:760px){.quick li{grid-template-columns:minmax(0,1fr) auto;align-items:center}.quick .btn{grid-row:1/3;grid-column:2}}
+.sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:6;display:flex;align-items:center;gap:12px;justify-content:space-between;background:var(--ink);color:#F4F7F3;padding:10px 16px calc(10px + env(safe-area-inset-bottom))}
+.sticky-cta span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:.9rem}
+.sticky-cta small{display:block;font-size:.7rem;opacity:.75;text-transform:uppercase;letter-spacing:.05em}
+.sticky-cta .btn{width:auto;flex:none;padding:9px 16px}
+@media (max-width:759px){body:has(.sticky-cta) footer.foot{padding-bottom:84px}}
+@media (min-width:760px){.sticky-cta{display:none}}
 .faq{margin-top:30px}
 .faq details{border-top:1px solid var(--line);padding:16px 0}
 .faq summary{cursor:pointer;font-weight:600}
@@ -292,9 +307,16 @@ for g in GUIDES:
     others = sorted((x for x in GUIDES if x is not g), key=lambda x: -len(set(BY_ASIN[a]["cat"] for a in x["items"]) & set(gcats)))[:3]
     related = (f'<section class="how"><h2>Keep browsing</h2><p>' + " · ".join(f'<a href="{{R}}{cs}/">{e(CAT[cs]["title"])}</a>' for cs in gcats) + '</p></section>'
                + (f'<section class="how"><h2>More buying guides</h2><div class="guide-links" style="margin-top:14px">{guide_cards(others)}</div></section>' if others else ""))
+    # Conversion: quick picks above the fold (when no comparison table) + sticky mobile CTA for the top pick
+    quick = "" if g.get("table") else ('<section class="quick"><h2>Quick picks</h2><ol>' + "".join(
+        f'<li><a href="#p-{p["asin"]}"><b>{e(p["name"])}</b></a><span>Best for: {e(p["best"])}</span>'
+        f'<a class="btn" href="{amz(p["asin"])}" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon</a></li>' for p in ps) + '</ol></section>')
+    top = ps[0]
+    sticky = (f'<div class="sticky-cta" role="complementary" aria-label="Top pick"><span><small>Top pick</small>{e(top["name"])}</span>'
+              f'<a class="btn" href="{amz(top["asin"])}" target="_blank" rel="nofollow sponsored noopener">Check price</a></div>')
     body = f"""{cr}<article class="guide wrap"><header class="page-head"><h1>{e(g['title'])}</h1><p>{e(g['intro'])}</p>
-<p class="note">Updated {gdate}. As an Amazon Associate I earn from qualifying purchases.</p></header>{table}{how}{picks}{verdict}
-<section class="faq"><h2>Questions</h2>{faq}</section>{related}</article>"""
+<p class="note">Updated {gdate}. As an Amazon Associate I earn from qualifying purchases.</p></header>{quick}{table}{how}{picks}{verdict}
+<section class="faq"><h2>Questions</h2>{faq}</section>{related}</article>{sticky}"""
     url = BASE + f"guides/{g['slug']}/"
     page(f"guides/{g['slug']}/", g.get("seo_title") or f"{g['title']} | GreatAtHome", g["meta"], body, "guides",
          [csch, itemlist(g["title"], ps, url),
