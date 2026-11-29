@@ -10,8 +10,8 @@
   "p-about": 3,
   "p-furniture": 5,
   "p-garden": 4,
-  "p-guides": 4,
-  "p-guides_best_kitchen_gifts_for_mom": 2,
+  "p-guides": 7,
+  "p-guides_best_kitchen_gifts_for_mom": 4,
   "p-guides_best_lighting_upgrades_no_electri": 4,
   "p-guides_new_puppy_checklist": 1,
   "p-guides_practical_kitchen_gifts": 3,
@@ -22,16 +22,16 @@
   "p-organization": 5,
   "p-pets": 4
  },
- "read_at": "2026-11-29T22:23:42Z",
+ "read_at": "2026-11-29T23:34:26Z",
  "sources": {
-  "s-direct": 49,
+  "s-direct": 54,
   "s-other": 1,
   "s-pinterest": 6,
   "s-search": 1
  },
  "totals": {
   "a": 4,
-  "u": 49,
-  "v": 70
+  "u": 54,
+  "v": 74
  }
 }
