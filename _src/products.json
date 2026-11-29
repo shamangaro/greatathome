@@ -469,6 +469,63 @@
       "bsr": "#2 in Kitchen & Dining",
       "bought_past_month": null,
       "checked": "2026-11-29"
+    },
+    {
+      "cat": "kitchen",
+      "asin": "B08PP48979",
+      "name": "Cosori Electric Kettle, 1.7L",
+      "short": "Boils water for tea, coffee and instant meals in minutes, and the water never touches plastic inside.",
+      "points": [
+        "1.7-liter capacity",
+        "No plastic contact with water",
+        "Wide opening for easy cleaning"
+      ],
+      "best": "Tea and pour-over coffee",
+      "photo": "photo-1618849055082-7dadebf017b6",
+      "alt": "Electric kettle on a wooden windowsill with snow outside",
+      "score": 8.9,
+      "badge": "Best seller",
+      "bsr": "#14 in Kitchen Small Appliances",
+      "bought_past_month": null,
+      "checked": "2026-11-29"
+    },
+    {
+      "cat": "kitchen",
+      "asin": "B0H3CRP1SR",
+      "name": "YETI Rambler 20 oz Tumbler with MagSlider Lid",
+      "short": "Keeps morning coffee hot or iced drinks cold for hours, and fits in most car cup holders.",
+      "points": [
+        "Double-wall vacuum insulated stainless steel",
+        "MagSlider lid",
+        "Dishwasher safe"
+      ],
+      "best": "Commutes and long workdays",
+      "photo": "photo-1578496357126-140eaf039055",
+      "alt": "Stainless steel tumbler standing on a rock by the water",
+      "score": 9.2,
+      "badge": "Gift idea",
+      "bsr": "#21 in Kitchen & Dining",
+      "bought_past_month": null,
+      "checked": "2026-11-29"
+    },
+    {
+      "cat": "home-improvement",
+      "asin": "B01M1SJNVU",
+      "name": "Dremel 4300-5/40 Rotary Tool Kit",
+      "short": "One small tool for sanding, cutting, polishing, engraving and carving, with a kit of attachments for each job.",
+      "points": [
+        "5 attachments and 40 accessories",
+        "Built-in LED light",
+        "Corded for steady power"
+      ],
+      "best": "DIY repairs and crafts",
+      "photo": "photo-1502343019212-cc6a09783255",
+      "alt": "Rotary tool laid out with other hand tools and sanding discs on a wooden surface",
+      "score": 9.0,
+      "badge": "Best seller",
+      "bsr": "#17 in Power Tools",
+      "bought_past_month": null,
+      "checked": "2026-11-29"
     }
   ],
   "guides": [
