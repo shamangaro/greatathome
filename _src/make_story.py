@@ -177,7 +177,7 @@ def render_story(prod, e, slug):
     tmp = Path(tempfile.mkdtemp())
     scenes = [dict(s) for s in e["scenes"]]
     scenes.append({"photo": e.get("cta_photo") or prod["photo"], "say": e.get("cta_say") or
-                   "The link is in the description. Follow for more home finds!", "cta": True})
+                   "Tap our channel name for the link. Follow for more home finds!", "cta": True})
     # voice first: scene length follows the voice
     t = 0.0
     for i, s in enumerate(scenes):
@@ -199,7 +199,7 @@ def render_story(prod, e, slug):
         s["words"] = s.get("caption", s["say"]).split()
         s["trans"] = TRANS[i % len(TRANS)]
     tag = tag_layer(prod["name"])
-    cta = cta_layer(prod["name"], float(prod["score"]), prod["best"], "Link in description")
+    cta = cta_layer(prod["name"], float(prod["score"]), prod["best"], "Link on our channel page")
 
     def scene_frame(i, tt):
         s = scenes[i]
