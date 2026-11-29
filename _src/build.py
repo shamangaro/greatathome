@@ -329,6 +329,8 @@ LASTMOD.update({"about/": "2026-11-29", "privacy/": "2026-11-29"})
 urls = [""] + [c["slug"] + "/" for c in CATS] + ["guides/"] + [f"guides/{g['slug']}/" for g in GUIDES] + ["about/", "privacy/"]
 (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
     "".join(f"<url><loc>{BASE}{u}</loc><lastmod>{LASTMOD.get(u, S['updated'])}</lastmod></url>\n" for u in urls) + "</urlset>\n")
+if S.get("indexnow"):
+    (OUT / f"{S['indexnow']}.txt").write_text(S["indexnow"])
 (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {BASE}sitemap.xml\n")
 for old in ["about.html", "privacy.html"]:
     (OUT / old).unlink(missing_ok=True)
