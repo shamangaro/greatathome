@@ -1,0 +1,28 @@
+name: Render videos
+# Renders every entry in _src/videos.json whose videos/<slug>.mp4 is missing (Unsplash photo + Ken Burns + text, ffmpeg),
+# then commits videos/<slug>.mp4 + videos/<slug>.jpg (cover). Pages publishes them at
+# https://shamangaro.github.io/greatathome/videos/<slug>.mp4  (used for Pinterest video pins via Buffer)
+on:
+  push:
+    branches: [main]
+    paths: ["_src/videos.json", "_src/make_video.py"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: videos, cancel-in-progress: false }
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - run: pip install --quiet pillow
+      - run: python3 _src/make_video.py --queue _src/videos.json
+      - name: Commit new videos
+        run: |
+          git add videos || true
+          if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Render videos"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push origin HEAD:main && break; sleep 5; done
