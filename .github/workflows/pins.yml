@@ -1,0 +1,26 @@
+name: Render pins
+# Renders every entry in _src/pins.json whose pins/<slug>.jpg is missing, then commits the images.
+# Pages then publishes them at https://shamangaro.github.io/greatathome/pins/<slug>.jpg
+on:
+  push:
+    branches: [main]
+    paths: ["_src/pins.json", "_src/make_pin.py"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: pins, cancel-in-progress: false }
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet pillow
+      - run: python3 _src/make_pin.py --queue _src/pins.json
+      - name: Commit new pins
+        run: |
+          git add pins || true
+          if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Render pins"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push origin HEAD:main && break; sleep 5; done
