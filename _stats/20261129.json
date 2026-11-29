@@ -1,0 +1,33 @@
+{
+ "amazon_by_asin": {
+  "ax-B0BZXNSW5K": 1
+ },
+ "day": "20261129",
+ "errors": [
+  "s-search-20261129",
+  "ax-B07R9S38VX-20261129"
+ ],
+ "pages": {
+  "p-furniture": 5,
+  "p-garden": 4,
+  "p-guides": 4,
+  "p-guides_best_lighting_upgrades_no_electri": 4,
+  "p-guides_practical_kitchen_gifts": 3,
+  "p-guides_small_space_organization_ideas": 3,
+  "p-home": 7,
+  "p-home_improvement": 4,
+  "p-kitchen": 3,
+  "p-organization": 5,
+  "p-pets": 4
+ },
+ "read_at": "2026-11-29T14:54:38Z",
+ "sources": {
+  "s-direct": 32,
+  "s-pinterest": 1
+ },
+ "totals": {
+  "a": 1,
+  "u": 32,
+  "v": 36
+ }
+}
