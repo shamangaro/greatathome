@@ -1,5 +1,138 @@
 [
-  {"slug": "renter-friendly-backsplash-video", "asin": "B0CBPPDKVD", "hook": "Renter Friendly Backsplash Idea", "subtitle": "No grout needed", "cta": "Tap to see it"},
-  {"slug": "under-cabinet-lighting-video", "asin": "B0BDF8CVBN", "hook": "Under Cabinet Lighting Without an Electrician", "subtitle": "No wiring", "cta": "Tap to see it"},
-  {"slug": "baking-sheet-storage-video", "asin": "B0FD4CF9WJ", "hook": "Baking Sheet Storage Idea That Ends Cabinet Chaos", "subtitle": "Pull-out rack", "cta": "Tap to see it"}
+ {
+  "slug": "renter-friendly-backsplash-video",
+  "asin": "B0CBPPDKVD",
+  "hook": "Renter Friendly Backsplash Idea",
+  "subtitle": "No grout needed",
+  "cta": "Tap to see it"
+ },
+ {
+  "slug": "under-cabinet-lighting-video",
+  "asin": "B0BDF8CVBN",
+  "hook": "Under Cabinet Lighting Without an Electrician",
+  "subtitle": "No wiring",
+  "cta": "Tap to see it"
+ },
+ {
+  "slug": "baking-sheet-storage-video",
+  "asin": "B0FD4CF9WJ",
+  "hook": "Baking Sheet Storage Idea That Ends Cabinet Chaos",
+  "subtitle": "Pull-out rack",
+  "cta": "Tap to see it"
+ },
+ {
+  "slug": "peel-and-stick-backsplash-story",
+  "asin": "B0CBPPDKVD",
+  "style": "story",
+  "scenes": [
+   {
+    "photo": "photo-1612769732688-b7d111799dca",
+    "say": "Hate your boring kitchen wall, but you rent?"
+   },
+   {
+    "photo": "photo-1759691554646-8155da2172ee",
+    "say": "Real tile means grout, mess, and a landlord who says no."
+   },
+   {
+    "photo": "photo-1789352844422-cac96a842662",
+    "say": "Try peel and stick subway tile instead."
+   },
+   {
+    "photo": "photo-1789352844422-cac96a842662",
+    "say": "You get 102 separate tiles. No grout, no tile glue.",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "photo": "photo-1784790601912-b30717b805b8",
+    "say": "They're waterproof, so splashes by the sink are fine."
+   },
+   {
+    "photo": "photo-1765870094180-3cc28af53de4",
+    "say": "Need a smaller piece? Just cut it with a utility knife."
+   },
+   {
+    "photo": "photo-1565538810643-b5bdb714032a",
+    "say": "A renter friendly kitchen makeover on a budget."
+   }
+  ],
+  "cta_photo": "photo-1484154218962-a197022b5858",
+  "cta_say": "The link is in the description. Follow for more home finds!"
+ },
+ {
+  "slug": "under-cabinet-lighting-story",
+  "asin": "B0BDF8CVBN",
+  "style": "story",
+  "scenes": [
+   {
+    "photo": "photo-1732964970924-cfd03c5b2267",
+    "say": "Is your kitchen counter too dark at night?"
+   },
+   {
+    "photo": "photo-1623092242739-5a382879cec9",
+    "say": "No outlet under the cabinets, and no electrician?"
+   },
+   {
+    "photo": "photo-1772567732993-3c546ee1a52c",
+    "say": "Stick on these under cabinet lights. No wiring at all."
+   },
+   {
+    "photo": "photo-1516490394832-6c4c8e26b15b",
+    "say": "A motion sensor turns them on the second you walk in."
+   },
+   {
+    "photo": "photo-1776831308461-36a6725e1f98",
+    "say": "Pick from five brightness levels."
+   },
+   {
+    "photo": "photo-1708397016786-8916880649b8",
+    "say": "They're rechargeable and magnetic, so they go anywhere."
+   },
+   {
+    "photo": "photo-1529160638848-c6c71fee1cb7",
+    "say": "Perfect for kitchens, closets and stairs."
+   }
+  ],
+  "cta_photo": "photo-1774716925737-2618ea7ebc50",
+  "cta_say": "The link is in the description. Follow for more home finds!"
+ },
+ {
+  "slug": "baking-sheet-storage-story",
+  "asin": "B0FD4CF9WJ",
+  "style": "story",
+  "scenes": [
+   {
+    "photo": "photo-1791785328343-429f359021ea",
+    "say": "Does your cabinet fall apart every time you grab a baking sheet?"
+   },
+   {
+    "photo": "photo-1604414499020-f9ac575bc5ec",
+    "say": "Stacked pans mean noise, scratches and a mess."
+   },
+   {
+    "photo": "photo-1786413847287-b746f56cd1af",
+    "say": "This pull-out bakeware organizer stands them upright."
+   },
+   {
+    "photo": "photo-1678108040468-0cc9addd984d",
+    "say": "Adjustable dividers fit sheet pans, muffin tins and boards."
+   },
+   {
+    "photo": "photo-1676907228185-6869277a9f8f",
+    "say": "Heavy-duty chrome steel that slides right out of the cabinet."
+   },
+   {
+    "photo": "photo-1617695615794-a5abcece0f48",
+    "say": "Your cutting boards finally get a home too."
+   },
+   {
+    "photo": "photo-1607975218287-094017cb173c",
+    "say": "Grab one pan without unstacking the rest."
+   }
+  ],
+  "cta_photo": "photo-1607975218250-7faaf3e36bbf",
+  "cta_say": "The link is in the description. Follow for more home finds!"
+ }
 ]
