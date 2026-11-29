@@ -15,6 +15,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 _src/stats_pull.py $(date -u -d yesterday +%Y%m%d) $(date -u +%Y%m%d)
+      - run: python3 _src/yt_pull.py || true
       - name: Commit stats
         run: |
           git add _stats
