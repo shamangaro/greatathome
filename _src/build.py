@@ -88,8 +88,9 @@ section.block{padding-top:56px;padding-bottom:8px}
 .page-head h1{font-size:clamp(2rem,5vw,3.2rem);max-width:22ch}
 .page-head p{color:var(--soft);font-size:1.1rem;max-width:62ch;margin-top:14px}
 article.guide{max-width:760px}
-article.guide .pick{display:grid;grid-template-columns:1fr;gap:18px;padding:34px 0;border-top:1px solid var(--line)}
-article.guide .pick img{border-radius:12px;aspect-ratio:16/10;object-fit:cover}
+article.guide .pick{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;padding:34px 0;border-top:1px solid var(--line)}
+article.guide .pick img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;width:100%;height:auto}
+article.guide .pick>*{min-width:0}
 article.guide h2{font-size:1.7rem}
 article.guide p{margin-top:10px}
 .cmp-wrap{overflow-x:auto;margin:26px 0 6px}
@@ -111,7 +112,7 @@ footer.foot{margin-top:72px;background:var(--ink);color:#C9D3CD;padding:42px 0;f
 footer.foot .wrap{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
 footer.foot a{color:#F4F7F3;text-decoration:none;display:block;padding:3px 0}
 footer.foot .brand{color:#F4F7F3}
-@media (min-width:760px){article.guide .pick{grid-template-columns:280px 1fr;align-items:start}}
+@media (min-width:760px){article.guide .pick{grid-template-columns:280px minmax(0,1fr);align-items:start}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
 """
 
@@ -142,9 +143,10 @@ var m=a.href.match(/\/dp\/([A-Z0-9]{10})/);hit("a-"+d);if(m)hit("ax-"+m[1]+"-"+d
 }catch(e){}})();
 </script>"""
 
-def page(path, title, desc, body, active="", schema=None, depth=0):
+def page(path, title, desc, body, active="", schema=None, depth=0, og_image=None, og_type="website"):
     R = "../" * depth
     canon = BASE + path
+    verify = "".join(f'<meta name="{k}" content="{e(S[f])}">\n' for f, k in (("gsc", "google-site-verification"), ("bing", "msvalidate.01"), ("pinterest_verify", "p:domain_verify")) if S.get(f))
     ld = "".join(f'<script type="application/ld+json">{json.dumps(s, ensure_ascii=False)}</script>' for s in (schema or []))
     doc = f"""<!DOCTYPE html>
 <html lang="en">
@@ -154,13 +156,13 @@ def page(path, title, desc, body, active="", schema=None, depth=0):
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
 <link rel="canonical" href="{canon}">
-<meta name="robots" content="index,follow,max-image-preview:large">
-<meta property="og:site_name" content="{S['name']}">
-<meta property="og:type" content="website">
+<meta name="robots" content="{"noindex,follow" if path == "404.html" else "index,follow,max-image-preview:large"}">
+{verify}<meta property="og:site_name" content="{S['name']}">
+<meta property="og:type" content="{og_type}">
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{canon}">
-<meta property="og:image" content="{img(PRODS[0]['photo'],1200,630)}">
+<meta property="og:image" content="{og_image or img(PRODS[0]['photo'],1200,630)}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#2F5D50">
 <link rel="icon" href="{R}favicon.svg" type="image/svg+xml">
@@ -202,7 +204,7 @@ def item_html(p, h="h3"):
     b = p.get("badge", "")
     bcls = "b-" + b.split()[0].lower() if b else ""
     badge = f'<span class="badge {bcls}">{e(b)}</span>' if b else ""
-    return f"""<article class="item">
+    return f"""<article class="item" id="p-{p['asin']}">
 <div class="ph">{badge}<img src="{img(p['photo'],600,600)}" alt="{e(p['alt'])}" width="600" height="600" loading="lazy" decoding="async"></div>
 <div class="ib">
 {stars(p.get('score', 8.5))}
@@ -216,7 +218,18 @@ def item_html(p, h="h3"):
 
 def itemlist(name, items, url):
     return {"@context": "https://schema.org", "@type": "ItemList", "name": name, "url": url,
-            "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": p["name"], "url": amz(p["asin"])} for i, p in enumerate(items)]}
+            "itemListElement": [{"@type": "ListItem", "position": i + 1, "item": product_ld(p, url)} for i, p in enumerate(items)]}
+
+def product_ld(p, url):
+    """Product with OUR editorial review only (never Amazon ratings, review counts or prices)."""
+    return {"@type": "Product", "name": p["name"], "url": f"{BASE}{p['cat']}/#p-{p['asin']}", "image": img(p["photo"], 800, 800),
+            "description": p["short"], "category": CAT[p["cat"]]["name"],
+            "review": {"@type": "Review", "author": {"@type": "Organization", "name": S["name"]},
+                       "reviewRating": {"@type": "Rating", "ratingValue": p.get("score", 8.5), "bestRating": 10, "worstRating": 0},
+                       "reviewBody": f"Best for: {p['best']}"}}
+
+def guide_cards(gs):
+    return "".join(f'<a href="{{R}}guides/{g["slug"]}/"><strong>{e(g["title"])}</strong><span>{e(g["meta"])}</span></a>' for g in gs)
 
 def crumbs(trail):
     sch = {"@context": "https://schema.org", "@type": "BreadcrumbList",
@@ -225,7 +238,7 @@ def crumbs(trail):
     return f'<nav class="crumbs wrap" aria-label="Breadcrumb">{links}</nav>', sch
 
 # ---------- Home ----------
-shelf = "".join(f'<a href="{{R}}{p["cat"]}/"><img src="{img(p["photo"],360,480)}" alt="{e(p["alt"])}" width="360" height="480" loading="eager"><span>{e(p["name"])}</span></a>' for p in PRODS[:6])
+shelf = "".join(f'<a href="{{R}}{p["cat"]}/"><img src="{img(p["photo"],360,480)}" alt="{e(p["alt"])}" width="360" height="480" loading="eager" fetchpriority="high"><span>{e(p["name"])}</span></a>' for p in PRODS[:6])
 blocks = ""
 for c in CATS:
     ps = [p for p in PRODS if p["cat"] == c["slug"]]
@@ -252,14 +265,16 @@ for c in CATS:
     cr, csch = crumbs([("Home", ""), (c["name"], c["slug"] + "/")])
     body = f"""{cr}<header class="page-head wrap"><h1>{e(c['title'])}</h1><p>{e(c['intro'])}</p><p class="note">★ = our GreatAtHome score out of 10 (<a href="{{R}}about/">how we score</a>). As an Amazon Associate I earn from qualifying purchases.</p></header>
 <section class="block wrap" style="padding-top:26px"><div class="items">{''.join(item_html(p, 'h2') for p in ps)}</div></section>"""
+    rel = [g for g in GUIDES if any(BY_ASIN[a]["cat"] == c["slug"] for a in g["items"])] or GUIDES[:3]
+    body += f'<section class="block wrap"><div class="block-head"><div><h2>Related buying guides</h2></div><a class="more" href="{{R}}guides/">All guides</a></div><div class="guide-links">{guide_cards(rel[:3])}</div></section>'
     page(c["slug"] + "/", f"{c['title']} ({S['updated'][:4]}) | GreatAtHome", c["meta"], body, c["slug"],
-         [csch, itemlist(c["title"], ps, BASE + c["slug"] + "/")], depth=1)
+         [csch, itemlist(c["title"], ps, BASE + c["slug"] + "/")], depth=1, og_image=img(ps[0]["photo"], 1200, 630) if ps else None)
 
 # ---------- Guides ----------
 for g in GUIDES:
     ps = [BY_ASIN[a] for a in g["items"]]
     cr, csch = crumbs([("Home", ""), ("Guides", "guides/"), (g["title"], f"guides/{g['slug']}/")])
-    picks = "".join(f"""<section class="pick"><img src="{img(p['photo'],800,500)}" alt="{e(p['alt'])}" width="800" height="500" loading="lazy">
+    picks = "".join(f"""<section class="pick" id="p-{p['asin']}"><img src="{img(p['photo'],800,500)}" alt="{e(p['alt'])}" width="800" height="500" loading="lazy">
 <div><h2>{i+1}. {e(p['name'])}</h2><p>{e(p['short'])}</p><ul style="margin:10px 0 0 18px">{''.join(f'<li>{e(x)}</li>' for x in p['points'])}</ul>
 <p><b>Best for:</b> {e(p['best'])}</p><p style="margin-top:14px"><a class="btn" style="width:auto" href="{amz(p['asin'])}" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon</a></p></div></section>""" for i, p in enumerate(ps))
     faq = "".join(f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in g["faq"])
@@ -271,16 +286,20 @@ for g in GUIDES:
     how = "".join(f'<section class="how"><h2>{e(h)}</h2><p>{e(t)}</p></section>' for h, t in g.get("sections", []))
     verdict = f'<section class="verdict"><h2>Our verdict</h2><p>{e(g["verdict"])}</p></section>' if g.get("verdict") else ""
     gdate = g.get("date", S["updated"])
+    gcats = list(dict.fromkeys(p["cat"] for p in ps))
+    others = sorted((x for x in GUIDES if x is not g), key=lambda x: -len(set(BY_ASIN[a]["cat"] for a in x["items"]) & set(gcats)))[:3]
+    related = (f'<section class="how"><h2>Keep browsing</h2><p>' + " · ".join(f'<a href="{{R}}{cs}/">{e(CAT[cs]["title"])}</a>' for cs in gcats) + '</p></section>'
+               + (f'<section class="how"><h2>More buying guides</h2><div class="guide-links" style="margin-top:14px">{guide_cards(others)}</div></section>' if others else ""))
     body = f"""{cr}<article class="guide wrap"><header class="page-head"><h1>{e(g['title'])}</h1><p>{e(g['intro'])}</p>
 <p class="note">Updated {gdate}. As an Amazon Associate I earn from qualifying purchases.</p></header>{table}{how}{picks}{verdict}
-<section class="faq"><h2>Questions</h2>{faq}</section></article>"""
+<section class="faq"><h2>Questions</h2>{faq}</section>{related}</article>"""
     url = BASE + f"guides/{g['slug']}/"
-    page(f"guides/{g['slug']}/", f"{g['title']} | GreatAtHome", g["meta"], body, "guides",
+    page(f"guides/{g['slug']}/", g.get("seo_title") or f"{g['title']} | GreatAtHome", g["meta"], body, "guides",
          [csch, itemlist(g["title"], ps, url),
           {"@context": "https://schema.org", "@type": "Article", "headline": g["title"], "description": g["meta"], "datePublished": gdate, "dateModified": S["updated"],
            "author": {"@type": "Organization", "name": S["name"]}, "publisher": {"@type": "Organization", "name": S["name"]}, "mainEntityOfPage": url, "image": img(ps[0]["photo"], 1200, 630)},
           {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in g["faq"]]}],
-         depth=2)
+         depth=2, og_image=img(ps[0]["photo"], 1200, 630), og_type="article")
 
 cr, csch = crumbs([("Home", ""), ("Guides", "guides/")])
 page("guides/", "Home & Kitchen Buying Guides | GreatAtHome", "Short, practical buying guides for kitchen gifts, home organization and small-space living.",
@@ -305,9 +324,11 @@ page("404.html", "Page not found | GreatAtHome", "This page does not exist.",
 (OUT / "style.css").write_text(re.sub(r"\n\s*", "", CSS))
 (OUT / "favicon.svg").write_text(LOGO.replace(' aria-hidden="true"', ' xmlns="http://www.w3.org/2000/svg"').replace('width="30" height="30"', 'width="32" height="32"'))
 (OUT / ".nojekyll").write_text("")
+LASTMOD = {f"guides/{g['slug']}/": g.get("date", S["updated"]) for g in GUIDES}
+LASTMOD.update({"about/": "2026-11-29", "privacy/": "2026-11-29"})
 urls = [""] + [c["slug"] + "/" for c in CATS] + ["guides/"] + [f"guides/{g['slug']}/" for g in GUIDES] + ["about/", "privacy/"]
 (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
-    "".join(f"<url><loc>{BASE}{u}</loc><lastmod>{S['updated']}</lastmod></url>\n" for u in urls) + "</urlset>\n")
+    "".join(f"<url><loc>{BASE}{u}</loc><lastmod>{LASTMOD.get(u, S['updated'])}</lastmod></url>\n" for u in urls) + "</urlset>\n")
 (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {BASE}sitemap.xml\n")
 for old in ["about.html", "privacy.html"]:
     (OUT / old).unlink(missing_ok=True)
