@@ -34,9 +34,6 @@ header.top{border-bottom:1px solid var(--line);background:var(--paper);position:
 header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
 .brand{font-family:"Young Serif",Georgia,serif;font-size:1.45rem;color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:10px}
 .brand svg{flex:none}.brand{color:#22252A}.wm{font-family:"Outfit",system-ui,sans-serif;font-weight:700;font-size:1.55rem;letter-spacing:-.03em}.wm b{font-weight:700;color:#E2725B}
-nav.main{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;min-width:0}
-nav.main a{white-space:nowrap;text-decoration:none;color:var(--soft);font-size:.92rem;padding:8px 10px;border-radius:8px}
-nav.main a:hover,nav.main a[aria-current]{color:var(--ink);background:#E6ECE7}
 h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;letter-spacing:-.01em;line-height:1.15}
 .hero{padding-top:56px;padding-bottom:8px}
 .hero h1{font-size:clamp(2.3rem,6vw,4.2rem);max-width:18ch}
@@ -129,7 +126,23 @@ footer.foot a{color:#F4F7F3;text-decoration:none;display:block;padding:3px 0}
 footer.foot .brand{color:#F4F7F3}
 @media (min-width:760px){article.guide .pick{grid-template-columns:280px minmax(0,1fr);align-items:start}}
 /* ---- Agent 11 redesign pass 1 ---- */
-nav.main{-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent);padding-right:18px}
+/* ---- Navigation (Agent 11): visible category bar on desktop, menu button on mobile ---- */
+header.top{background:#fff;box-shadow:0 1px 0 var(--line)}
+nav.cats-bar{border-top:1px solid var(--line);background:#fff}
+nav.cats-bar .wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding-top:10px;padding-bottom:10px;height:auto}
+nav.cats-bar a,.menu-panel a{display:inline-flex;align-items:center;gap:8px;text-decoration:none;color:#22252A;font-weight:600;font-size:.95rem;padding:9px 16px;border-radius:999px;background:#F2F4F2;border:1px solid var(--line);white-space:nowrap}
+nav.cats-bar a:hover,.menu-panel a:hover{background:#FCE9E4;border-color:#E2725B}
+nav.cats-bar a[aria-current],.menu-panel a[aria-current]{background:#22252A;color:#fff;border-color:#22252A}
+.ico{font-size:1.1rem;line-height:1}
+details.menu{display:none;position:static}
+details.menu summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:8px;background:#22252A;color:#fff;font-weight:700;font-size:.95rem;padding:10px 16px;border-radius:999px;min-height:44px}
+details.menu summary::-webkit-details-marker{display:none}
+details.menu summary .bars{display:inline-block;width:18px;height:2px;background:#fff;box-shadow:0 -6px 0 #fff,0 6px 0 #fff;margin:0 2px}
+details.menu[open] summary{background:#E2725B}
+.menu-panel{position:absolute;left:0;right:0;top:100%;background:#fff;border-top:1px solid var(--line);box-shadow:0 18px 30px -18px rgba(0,0,0,.35);padding:16px 22px 20px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.menu-panel a{justify-content:flex-start;padding:14px 14px;border-radius:14px;font-size:1rem;white-space:normal}
+nav.cats-bar a{font-size:.9rem;padding:7px 13px}nav.cats-bar a.home{display:none}
+@media (max-width:999px){nav.cats-bar{display:none}details.menu{display:block}}
 .btn{min-height:44px;box-shadow:0 2px 0 #C7922F}
 .btn::after{content:"→";margin-left:6px;font-weight:700}
 .trust{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:26px;list-style:none}
@@ -170,9 +183,11 @@ LOGO = '<svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true"><path
 FAVICON = '<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#E2725B"/><path d="M12 32 32 15l20 17" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 31v16a3 3 0 0 0 3 3h18a3 3 0 0 0 3-3V31" fill="none" stroke="#fff" stroke-width="7" stroke-linejoin="round"/><circle cx="32" cy="40" r="4" fill="#fff"/></svg>'
 WORD = '<span class="wm">great<b>at</b>home</span>'
 
+ICONS = {"kitchen": "🍳", "organization": "🧺", "furniture": "🛋️", "home-improvement": "🛠️", "pets": "🐾", "garden": "🌿", "guides": "📖", "": "🏠"}
+NAV_LINKS = [("Home", "", "")] + [(c["name"], f"{c['slug']}/", c["slug"]) for c in CATS] + [("Buying guides", "guides/", "guides")]
+
 def nav(active=""):
-    links = [("Home", "", "")] + [(c["name"], f"{c['slug']}/", c["slug"]) for c in CATS] + [("Guides", "guides/", "guides")]
-    return "".join(f'<a href="{{R}}{u}"{" aria-current=\"page\"" if k == active else ""}>{e(n)}</a>' for n, u, k in links)
+    return "".join(f'<a href="{{R}}{u}"{"" if u else " class=\"home\""}{" aria-current=\"page\"" if k == active else ""}><span class="ico" aria-hidden="true">{ICONS.get(k, "")}</span>{e(n)}</a>' for n, u, k in NAV_LINKS)
 
 TRACKER = r"""<script>
 /* Anonymous visit counter: no cookies, no personal data. Counts per day (UTC). */
@@ -231,8 +246,10 @@ def page(path, title, desc, body, active="", schema=None, depth=0, og_image=None
 <a class="skip" href="#content">Skip to content</a>
 <header class="top"><div class="wrap">
 <a class="brand" href="{R or './'}">{LOGO}{WORD}</a>
-<nav class="main" aria-label="Main">{nav(active).replace('{R}', R)}</nav>
-</div></header>
+<details class="menu"><summary aria-label="Open menu"><span class="bars" aria-hidden="true"></span>Menu</summary><nav class="menu-panel" aria-label="Categories">{nav(active).replace('{R}', R)}</nav></details>
+</div>
+<nav class="cats-bar" aria-label="Categories"><div class="wrap">{nav(active).replace('{R}', R)}</div></nav>
+</header>
 <main id="content">
 {body.replace('{R}', R)}
 </main>
@@ -242,6 +259,7 @@ def page(path, title, desc, body, active="", schema=None, depth=0, og_image=None
 <div><a href="{R}guides/">Buying guides</a><a href="{R}about/">About</a><a href="{R}privacy/">Privacy &amp; affiliate disclosure</a><a href="{S['pinterest']}" rel="noopener" target="_blank">Pinterest</a></div>
 <div><p>As an Amazon Associate I earn from qualifying purchases. Prices and availability change: check Amazon for the latest price.</p><p style="margin-top:8px">Photos: Unsplash.</p></div>
 </div></footer>
+<script>document.addEventListener("click",function(e){{var m=document.querySelector("details.menu[open]");if(m&&!m.contains(e.target))m.removeAttribute("open");}});</script>
 {TRACKER}
 <script async defer src="https://assets.pinterest.com/js/pinit.js" data-pin-hover="true" data-pin-tall="true"></script>
 </body>
