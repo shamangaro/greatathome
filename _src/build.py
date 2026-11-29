@@ -375,7 +375,7 @@ for g in GUIDES:
     cr, csch = crumbs([("Home", ""), ("Guides", "guides/"), (g["title"], f"guides/{g['slug']}/")])
     picks = "".join(f"""<section class="pick" id="p-{p['asin']}"><img src="{img(p['photo'],800,500)}" alt="{e(p['alt'])}" width="800" height="500" loading="lazy">
 <div><h2>{i+1}. {e(p['name'])}</h2><p>{e(p['short'])}</p><ul style="margin:10px 0 0 18px">{''.join(f'<li>{e(x)}</li>' for x in p['points'])}</ul>
-<p><b>Best for:</b> {e(p['best'])}</p><p style="margin-top:14px"><a class="btn" style="width:auto" href="{amz(p['asin'])}" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon</a></p></div></section>""" for i, p in enumerate(ps))
+<p><b>Best for:</b> {e(p['best'])}</p>{('<p><b>Keep in mind:</b> ' + e(g.get('limits', {}).get(p['asin'], '')) + '</p>') if g.get('limits', {}).get(p['asin']) else ''}<p style="margin-top:14px"><a class="btn" style="width:auto" href="{amz(p['asin'])}" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon</a></p></div></section>""" for i, p in enumerate(ps))
     faq = "".join(f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in g["faq"])
     # Optional comparison-article fields: table (bool), sections [[h2, text]], verdict (text)
     table = ""
