@@ -121,6 +121,27 @@ def nav(active=""):
     links = [("Home", "", "")] + [(c["name"], f"{c['slug']}/", c["slug"]) for c in CATS] + [("Guides", "guides/", "guides")]
     return "".join(f'<a href="{{R}}{u}"{" aria-current=\"page\"" if k == active else ""}>{e(n)}</a>' for n, u, k in links)
 
+TRACKER = r"""<script>
+/* Anonymous visit counter: no cookies, no personal data. Counts per day (UTC). */
+(function(){try{
+if(navigator.webdriver)return;
+var A="https://abacus.jasoncameron.dev/hit/greatathome/",d=new Date().toISOString().slice(0,10).replace(/-/g,"");
+function hit(k){try{fetch(A+k,{mode:"no-cors",keepalive:true});}catch(e){}}
+var path=location.pathname.replace(/^\/greatathome\/?/,"").replace(/index\.html$/,"").replace(/\/$/,"");
+var slug=(path||"home").replace(/[^A-Za-z0-9]+/g,"_").slice(0,40);
+hit("v-"+d);hit("p-"+slug+"-"+d);
+var ls=null;try{ls=localStorage;}catch(e){}
+if(ls&&ls.getItem("gah_day")!==d){ls.setItem("gah_day",d);hit("u-"+d);}
+var ss=null;try{ss=sessionStorage;}catch(e){}
+if(ss&&!ss.getItem("gah_s")){ss.setItem("gah_s","1");var r=document.referrer||"",src="direct";
+if(/pinterest|pin\.it/i.test(r)||/utm_source=pinterest/i.test(location.search))src="pinterest";
+else if(/google\./i.test(r))src="google";else if(/bing\.|duckduckgo|yahoo\./i.test(r))src="search";
+else if(r&&r.indexOf(location.host)<0)src="other";hit("s-"+src+"-"+d);}
+document.addEventListener("click",function(ev){var a=ev.target.closest&&ev.target.closest('a[href*="amazon.com"]');if(!a)return;
+var m=a.href.match(/\/dp\/([A-Z0-9]{10})/);hit("a-"+d);if(m)hit("ax-"+m[1]+"-"+d);},true);
+}catch(e){}})();
+</script>"""
+
 def page(path, title, desc, body, active="", schema=None, depth=0):
     R = "../" * depth
     canon = BASE + path
@@ -165,6 +186,7 @@ def page(path, title, desc, body, active="", schema=None, depth=0):
 <div><a href="{R}guides/">Buying guides</a><a href="{R}about/">About</a><a href="{R}privacy/">Privacy &amp; affiliate disclosure</a><a href="{S['pinterest']}" rel="noopener" target="_blank">Pinterest</a></div>
 <div><p>As an Amazon Associate I earn from qualifying purchases. Prices and availability change: check Amazon for the latest price.</p><p style="margin-top:8px">Photos: Unsplash.</p></div>
 </div></footer>
+{TRACKER}
 </body>
 </html>"""
     f = OUT / path / "index.html" if path and not path.endswith(".html") else OUT / (path or "index.html")
@@ -275,7 +297,7 @@ page("privacy/", "Privacy & Affiliate Disclosure | GreatAtHome", "GreatAtHome pr
      """<div class="wrap prose"><header class="page-head"><h1>Privacy &amp; affiliate disclosure</h1></header>
 <h2>Affiliate disclosure</h2><p>GreatAtHome is a participant in the Amazon Services LLC Associates Program, an affiliate advertising program designed to provide a means for sites to earn advertising fees by advertising and linking to Amazon.com. As an Amazon Associate I earn from qualifying purchases.</p>
 <p>Prices and availability are accurate as of the date and time shown on Amazon and are subject to change.</p>
-<h2>Privacy</h2><p>This site does not collect personal information and sets no cookies of its own. Fonts load from Google Fonts and photos from Unsplash. When you click through to Amazon, Amazon's privacy policy and cookies apply, including the cookies used to credit referrals.</p></div>""", "", depth=1)
+<h2>Privacy</h2><p>This site does not collect personal information and sets no cookies of its own. We count page views and clicks anonymously (no cookies, no IP or personal data stored by us) with a simple public counter, so we know which pages are useful. Fonts load from Google Fonts and photos from Unsplash. When you click through to Amazon, Amazon's privacy policy and cookies apply, including the cookies used to credit referrals.</p></div>""", "", depth=1)
 page("404.html", "Page not found | GreatAtHome", "This page does not exist.",
      '<div class="wrap prose"><header class="page-head"><h1>This page moved or never existed.</h1><p>Browse the latest finds from the <a href="/greatathome/">home page</a>.</p></header></div>', "", depth=0)
 
