@@ -374,6 +374,101 @@
       "alt": "Pulled-out kitchen drawer with dividers holding muffin pans and cutting boards upright",
       "score": 9.1,
       "badge": "Highly rated"
+    },
+    {
+      "cat": "kitchen",
+      "asin": "B00007G309",
+      "name": "KitchenAid Artisan 5-Qt Tilt-Head Stand Mixer",
+      "short": "The classic stand mixer for bread dough, cookies and cakes, with a tilt-up head so the bowl goes on and off in a second.",
+      "points": [
+        "5-quart stainless steel bowl",
+        "Tilt-head design for easy bowl access",
+        "10 speeds, works with KitchenAid attachments"
+      ],
+      "best": "Regular bakers",
+      "photo": "photo-1758565810987-ca8d617ea7be",
+      "alt": "Black stand mixer on a kitchen counter next to an open cookbook and eggs",
+      "score": 9.4,
+      "badge": "Best seller",
+      "bsr": "#12 in Kitchen Small Appliances",
+      "bought_past_month": null,
+      "checked": "2026-11-29"
+    },
+    {
+      "cat": "kitchen",
+      "asin": "B009VUHLHA",
+      "name": "KitchenAid 5-Speed Ultra Power Hand Mixer",
+      "short": "A light hand mixer for whipping cream, mixing batter and mashing, without pulling out a big machine.",
+      "points": [
+        "5 speeds",
+        "Lockable swivel cord",
+        "Stainless steel turbo beaters"
+      ],
+      "best": "Quick everyday mixing",
+      "photo": "photo-1638792958866-9b3f787ec709",
+      "alt": "Hand mixer beating batter in a clear glass bowl",
+      "score": 9.0,
+      "badge": "Best seller",
+      "bsr": "#26 in Kitchen & Dining",
+      "bought_past_month": null,
+      "checked": "2026-11-29"
+    },
+    {
+      "cat": "kitchen",
+      "asin": "B00MVWGQX0",
+      "name": "Cuisinart PerfecTemp 14-Cup Programmable Coffee Maker",
+      "short": "A big-batch drip coffee maker you can program the night before, so coffee is ready when you wake up.",
+      "points": [
+        "14-cup glass carafe",
+        "Programmable brewing",
+        "PerfecTemp hotter brewing"
+      ],
+      "best": "Families and heavy coffee drinkers",
+      "photo": "photo-1570222094114-d054a817e56b",
+      "alt": "Drip coffee maker on a kitchen counter next to a grinder and bags of coffee",
+      "score": 8.9,
+      "badge": "Best seller",
+      "bsr": "#7 in Kitchen Small Appliances",
+      "bought_past_month": null,
+      "checked": "2026-11-29"
+    },
+    {
+      "cat": "kitchen",
+      "asin": "B079NJTL29",
+      "name": "Cuisinart Smart Stick Variable Speed Hand Blender",
+      "short": "Blend soups right in the pot, make smoothies in the cup and whip cream, then rinse the shaft and put it away.",
+      "points": [
+        "300-watt motor with variable speed",
+        "8-inch stainless steel blending shaft",
+        "Comes with chopper, whisk and measuring cup"
+      ],
+      "best": "Soups, sauces and smoothies",
+      "photo": "photo-1789304140045-da02e20ee089",
+      "alt": "Immersion blender and whisk attachment standing on a kitchen counter",
+      "score": 8.8,
+      "badge": "Highly rated",
+      "bsr": "#19 in Kitchen Small Appliances",
+      "bought_past_month": null,
+      "checked": "2026-11-29"
+    },
+    {
+      "cat": "kitchen",
+      "asin": "B085DV8T75",
+      "name": "Owala FreeSip Insulated Water Bottle, 24 oz",
+      "short": "The water bottle everyone is carrying: sip through the built-in straw or tilt back and drink from the wide spout.",
+      "points": [
+        "Insulated stainless steel",
+        "FreeSip spout with built-in straw",
+        "Push-button lid that locks"
+      ],
+      "best": "Work, gym and school",
+      "photo": "photo-1625708458528-802ec79b1ed8",
+      "alt": "Three colorful metal water bottles lying on a white surface",
+      "score": 9.3,
+      "badge": "Trending",
+      "bsr": "#2 in Kitchen & Dining",
+      "bought_past_month": null,
+      "checked": "2026-11-29"
     }
   ],
   "guides": [
