@@ -1,0 +1,28 @@
+name: IndexNow ping
+# After every GitHub Pages deploy, tell Bing, Yandex, Seznam, Naver (IndexNow) about all sitemap URLs.
+on:
+  workflow_run:
+    workflows: ["pages-build-deployment"]
+    types: [completed]
+  workflow_dispatch:
+  schedule:
+    - cron: "17 9 * * 3"
+jobs:
+  ping:
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Submit sitemap URLs to IndexNow
+        run: |
+          set -e
+          BASE="https://shamangaro.github.io/greatathome/"
+          KEY=$(curl -fsSL "https://raw.githubusercontent.com/${{ github.repository }}/main/_src/products.json" | python3 -c "import json,sys;print(json.load(sys.stdin)['site'].get('indexnow',''))")
+          [ -n "$KEY" ] || { echo "no key"; exit 0; }
+          sleep 30
+          curl -fsS "${BASE}${KEY}.txt" >/dev/null
+          URLS=$(curl -fsSL "${BASE}sitemap.xml" | grep -o '<loc>[^<]*</loc>' | sed 's/<\/\?loc>//g' | python3 -c "import json,sys;print(json.dumps([l.strip() for l in sys.stdin if l.strip()]))")
+          BODY=$(python3 -c "import json,sys;print(json.dumps({'host':'shamangaro.github.io','key':sys.argv[1],'keyLocation':sys.argv[2]+sys.argv[1]+'.txt','urlList':json.loads(sys.argv[3])}))" "$KEY" "$BASE" "$URLS")
+          echo "$BODY"
+          CODE=$(curl -s -o /tmp/r.txt -w "%{http_code}" -X POST "https://api.indexnow.org/indexnow" -H "Content-Type: application/json; charset=utf-8" -d "$BODY")
+          echo "IndexNow HTTP $CODE"; cat /tmp/r.txt || true
+          case "$CODE" in 200|202) ;; *) exit 1;; esac
