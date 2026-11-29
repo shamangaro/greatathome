@@ -143,10 +143,11 @@ var m=a.href.match(/\/dp\/([A-Z0-9]{10})/);hit("a-"+d);if(m)hit("ax-"+m[1]+"-"+d
 }catch(e){}})();
 </script>"""
 
-def page(path, title, desc, body, active="", schema=None, depth=0, og_image=None, og_type="website"):
+def page(path, title, desc, body, active="", schema=None, depth=0, og_image=None, og_type="website", published=None):
     R = "../" * depth
     canon = BASE + path
     verify = "".join(f'<meta name="{k}" content="{e(S[f])}">\n' for f, k in (("gsc", "google-site-verification"), ("bing", "msvalidate.01"), ("pinterest_verify", "p:domain_verify")) if S.get(f))
+    art = (f'<meta property="article:published_time" content="{published}">\n<meta property="article:modified_time" content="{S["updated"]}">\n<meta property="article:author" content="{S["name"]}">\n') if og_type == "article" and published else ""
     ld = "".join(f'<script type="application/ld+json">{json.dumps(s, ensure_ascii=False)}</script>' for s in (schema or []))
     doc = f"""<!DOCTYPE html>
 <html lang="en">
@@ -163,7 +164,7 @@ def page(path, title, desc, body, active="", schema=None, depth=0, og_image=None
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{canon}">
 <meta property="og:image" content="{og_image or img(PRODS[0]['photo'],1200,630)}">
-<meta name="twitter:card" content="summary_large_image">
+{art}<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#2F5D50">
 <link rel="icon" href="{R}favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -189,6 +190,7 @@ def page(path, title, desc, body, active="", schema=None, depth=0, og_image=None
 <div><p>As an Amazon Associate I earn from qualifying purchases. Prices and availability change: check Amazon for the latest price.</p><p style="margin-top:8px">Photos: Unsplash.</p></div>
 </div></footer>
 {TRACKER}
+<script async defer src="https://assets.pinterest.com/js/pinit.js" data-pin-hover="true" data-pin-tall="true"></script>
 </body>
 </html>"""
     f = OUT / path / "index.html" if path and not path.endswith(".html") else OUT / (path or "index.html")
@@ -299,7 +301,7 @@ for g in GUIDES:
           {"@context": "https://schema.org", "@type": "Article", "headline": g["title"], "description": g["meta"], "datePublished": gdate, "dateModified": S["updated"],
            "author": {"@type": "Organization", "name": S["name"]}, "publisher": {"@type": "Organization", "name": S["name"]}, "mainEntityOfPage": url, "image": img(ps[0]["photo"], 1200, 630)},
           {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in g["faq"]]}],
-         depth=2, og_image=img(ps[0]["photo"], 1200, 630), og_type="article")
+         depth=2, og_image=img(ps[0]["photo"], 1200, 630), og_type="article", published=gdate)
 
 cr, csch = crumbs([("Home", ""), ("Guides", "guides/")])
 page("guides/", "Home & Kitchen Buying Guides | GreatAtHome", "Short, practical buying guides for kitchen gifts, home organization and small-space living.",
