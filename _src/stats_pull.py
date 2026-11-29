@@ -11,12 +11,13 @@ for day in sys.argv[1:]:
             group = ln[2:]; data[group] = {}; continue
         key = ln.rsplit("/", 1)[1]
         val = None
-        for _ in range(3):
+        for _ in range(5):
             try:
                 with urllib.request.urlopen(urllib.request.Request(ln, headers={"User-Agent": "stats-reader"}), timeout=20) as r:
                     val = max(0, int(json.load(r).get("value", 0))); break
             except Exception:
-                time.sleep(2)
+                time.sleep(4)
+        time.sleep(0.3)
         name = key[: -(len(day) + 1)]  # strip -DAY
         if val:  # keep files small: only non-zero
             data[group][name] = val
