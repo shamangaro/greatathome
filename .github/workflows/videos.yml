@@ -16,7 +16,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
-      - run: pip install --quiet pillow
+      - run: pip install --quiet pillow numpy edge-tts
       - run: python3 _src/make_video.py --queue _src/videos.json
       - name: Commit new videos
         run: |
