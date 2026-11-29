@@ -526,6 +526,101 @@
       "bsr": "#17 in Power Tools",
       "bought_past_month": null,
       "checked": "2026-11-29"
+    },
+    {
+      "cat": "home-improvement",
+      "asin": "B00IJ0ALYS",
+      "name": "DEWALT 20V MAX Cordless Drill and Impact Driver Combo Kit",
+      "short": "The two tools every home needs: a drill for holes and an impact driver for long screws, sharing the same batteries.",
+      "points": [
+        "Drill/driver plus impact driver",
+        "2 batteries, charger and bag included",
+        "3-year limited warranty"
+      ],
+      "best": "First real tool kit",
+      "photo": "photo-1770763233593-74dfd0da7bf0",
+      "alt": "Yellow and black 20V cordless drill on a workbench next to a tape measure",
+      "score": 9.5,
+      "badge": "Best seller",
+      "bsr": "#2 in Power Tools",
+      "bought_past_month": null,
+      "checked": "2026-11-29"
+    },
+    {
+      "cat": "home-improvement",
+      "asin": "B07FKBDNNQ",
+      "name": "SKIL 5-Inch Random Orbital Sander",
+      "short": "Smooths furniture, doors and shelves before painting, and catches most of the dust in its own box.",
+      "points": [
+        "Random orbital action for a smooth finish",
+        "Cyclonic dust box",
+        "Includes 3 sanding sheets"
+      ],
+      "best": "Furniture refinishing",
+      "photo": "photo-1561297331-a9c00b9c2c44",
+      "alt": "Person sanding a light wooden tabletop with a power sander",
+      "score": 8.9,
+      "badge": "Best seller",
+      "bsr": "#12 in Power Tools",
+      "bought_past_month": null,
+      "checked": "2026-11-29"
+    },
+    {
+      "cat": "home-improvement",
+      "asin": "B07457BXJW",
+      "name": "DEWALT 20V MAX Brushless Angle Grinder, 4.5-Inch (Tool Only)",
+      "short": "Cuts metal, removes rust and grinds welds without a cord, using the same 20V batteries as other DEWALT tools.",
+      "points": [
+        "Brushless motor",
+        "Paddle switch and kickback brake",
+        "Tool only, battery sold separately"
+      ],
+      "best": "Metal work and rust removal",
+      "photo": "photo-1530939027401-cca9976c77f7",
+      "alt": "Worker in a hard hat using an angle grinder with a shower of sparks",
+      "score": 9.1,
+      "badge": "Highly rated",
+      "bsr": "#20 in Power Tools",
+      "bought_past_month": null,
+      "checked": "2026-11-29"
+    },
+    {
+      "cat": "pets",
+      "asin": "B07P6DQMQ4",
+      "name": "Best Friends by Sheri Original Calming Donut Bed, Medium",
+      "short": "A round, fluffy bed with a raised rim that lets anxious dogs and cats curl up and feel safe.",
+      "points": [
+        "Shag faux fur",
+        "Machine-washable",
+        "Water-resistant base"
+      ],
+      "best": "Anxious dogs and cats up to 45 lbs",
+      "photo": "photo-1657414066378-12c1523b9701",
+      "alt": "Small fluffy dog curled up in a soft round dog bed",
+      "score": 9.0,
+      "badge": "Best seller",
+      "bsr": "#30 in Dog Beds",
+      "bought_past_month": null,
+      "checked": "2026-11-29"
+    },
+    {
+      "cat": "garden",
+      "asin": "B003TFE7ZM",
+      "name": "Flexzilla Garden Hose, 5/8 in. x 50 ft.",
+      "short": "A light, flexible hose that does not kink or stiffen in the cold, so watering the yard is quick and easy.",
+      "points": [
+        "Flexible hybrid polymer",
+        "Drinking water safe",
+        "Leak-free connections"
+      ],
+      "best": "Everyday yard watering",
+      "photo": "photo-1485627658391-1365e4e0dbfe",
+      "alt": "Hand holding a garden hose watering green plants",
+      "score": 8.9,
+      "badge": "Best seller",
+      "bsr": "#29 in Lawn & Garden",
+      "bought_past_month": null,
+      "checked": "2026-11-29"
     }
   ],
   "guides": [
