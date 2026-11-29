@@ -34,7 +34,7 @@ header.top{border-bottom:1px solid var(--line);background:var(--paper);position:
 header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
 .brand{font-family:"Young Serif",Georgia,serif;font-size:1.45rem;color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:10px}
 .brand svg{flex:none}
-nav.main{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav.main{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;min-width:0}
 nav.main a{white-space:nowrap;text-decoration:none;color:var(--soft);font-size:.92rem;padding:8px 10px;border-radius:8px}
 nav.main a:hover,nav.main a[aria-current]{color:var(--ink);background:#E6ECE7}
 h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;letter-spacing:-.01em;line-height:1.15}
@@ -92,6 +92,14 @@ article.guide .pick{display:grid;grid-template-columns:1fr;gap:18px;padding:34px
 article.guide .pick img{border-radius:12px;aspect-ratio:16/10;object-fit:cover}
 article.guide h2{font-size:1.7rem}
 article.guide p{margin-top:10px}
+.cmp-wrap{overflow-x:auto;margin:26px 0 6px}
+table.cmp{width:100%;border-collapse:collapse;font-size:.92rem;min-width:520px}
+table.cmp th,table.cmp td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+table.cmp th{font-weight:600;color:var(--soft);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em}
+table.cmp a{white-space:nowrap}
+article.guide .how{padding:26px 0;border-top:1px solid var(--line)}
+article.guide .verdict{background:var(--forest);color:#F4F7F3;border-radius:14px;padding:24px;margin:30px 0 0}
+article.guide .verdict h2{color:inherit}
 .faq{margin-top:30px}
 .faq details{border-top:1px solid var(--line);padding:16px 0}
 .faq summary{cursor:pointer;font-weight:600}
@@ -233,13 +241,21 @@ for g in GUIDES:
 <div><h2>{i+1}. {e(p['name'])}</h2><p>{e(p['short'])}</p><ul style="margin:10px 0 0 18px">{''.join(f'<li>{e(x)}</li>' for x in p['points'])}</ul>
 <p><b>Best for:</b> {e(p['best'])}</p><p style="margin-top:14px"><a class="btn" style="width:auto" href="{amz(p['asin'])}" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon</a></p></div></section>""" for i, p in enumerate(ps))
     faq = "".join(f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in g["faq"])
+    # Optional comparison-article fields: table (bool), sections [[h2, text]], verdict (text)
+    table = ""
+    if g.get("table"):
+        rows = "".join(f'<tr><td><b>{e(p["name"])}</b></td><td>{e(p["best"])}</td><td>{p["score"]}/10</td><td><a href="{amz(p["asin"])}" target="_blank" rel="nofollow sponsored noopener">See on Amazon</a></td></tr>' for p in ps)
+        table = f'<div class="cmp-wrap"><table class="cmp"><thead><tr><th>Product</th><th>Best for</th><th>GreatAtHome score</th><th></th></tr></thead><tbody>{rows}</tbody></table></div>'
+    how = "".join(f'<section class="how"><h2>{e(h)}</h2><p>{e(t)}</p></section>' for h, t in g.get("sections", []))
+    verdict = f'<section class="verdict"><h2>Our verdict</h2><p>{e(g["verdict"])}</p></section>' if g.get("verdict") else ""
+    gdate = g.get("date", S["updated"])
     body = f"""{cr}<article class="guide wrap"><header class="page-head"><h1>{e(g['title'])}</h1><p>{e(g['intro'])}</p>
-<p class="note">Updated {S['updated']}. As an Amazon Associate I earn from qualifying purchases.</p></header>{picks}
+<p class="note">Updated {gdate}. As an Amazon Associate I earn from qualifying purchases.</p></header>{table}{how}{picks}{verdict}
 <section class="faq"><h2>Questions</h2>{faq}</section></article>"""
     url = BASE + f"guides/{g['slug']}/"
     page(f"guides/{g['slug']}/", f"{g['title']} | GreatAtHome", g["meta"], body, "guides",
          [csch, itemlist(g["title"], ps, url),
-          {"@context": "https://schema.org", "@type": "Article", "headline": g["title"], "description": g["meta"], "datePublished": S["updated"], "dateModified": S["updated"],
+          {"@context": "https://schema.org", "@type": "Article", "headline": g["title"], "description": g["meta"], "datePublished": gdate, "dateModified": S["updated"],
            "author": {"@type": "Organization", "name": S["name"]}, "publisher": {"@type": "Organization", "name": S["name"]}, "mainEntityOfPage": url, "image": img(ps[0]["photo"], 1200, 630)},
           {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in g["faq"]]}],
          depth=2)
