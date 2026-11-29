@@ -33,10 +33,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--brass);outline-offs
 header.top{border-bottom:1px solid var(--line);background:var(--paper);position:sticky;top:0;z-index:5}
 header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
 .brand{font-family:"Young Serif",Georgia,serif;font-size:1.45rem;color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:10px}
-.brand svg{flex:none}
-nav.main{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;min-width:0}
-nav.main a{white-space:nowrap;text-decoration:none;color:var(--soft);font-size:.92rem;padding:8px 10px;border-radius:8px}
-nav.main a:hover,nav.main a[aria-current]{color:var(--ink);background:#E6ECE7}
+.brand svg{flex:none}.brand{color:#22252A}.wm{font-family:"Outfit",system-ui,sans-serif;font-weight:700;font-size:1.55rem;letter-spacing:-.03em}.wm b{font-weight:700;color:#E2725B}
 h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;letter-spacing:-.01em;line-height:1.15}
 .hero{padding-top:56px;padding-bottom:8px}
 .hero h1{font-size:clamp(2.3rem,6vw,4.2rem);max-width:18ch}
@@ -101,6 +98,21 @@ table.cmp a{white-space:nowrap}
 article.guide .how{padding:26px 0;border-top:1px solid var(--line)}
 article.guide .verdict{background:var(--forest);color:#F4F7F3;border-radius:14px;padding:24px;margin:30px 0 0}
 article.guide .verdict h2{color:inherit}
+.quick{background:var(--white);border-radius:14px;padding:20px 20px 8px;margin:22px 0 6px;box-shadow:0 1px 0 var(--line),0 8px 24px -18px rgba(30,43,37,.45)}
+.quick h2{font-size:1.3rem}
+.quick ol{list-style:none;margin:10px 0 0;counter-reset:q}
+.quick li{display:grid;grid-template-columns:minmax(0,1fr);gap:4px 14px;padding:12px 0;border-top:1px solid var(--line);counter-increment:q}
+.quick li>a:first-child{text-decoration:none;color:var(--ink)}
+.quick li>a:first-child::before{content:counter(q) ". ";color:var(--forest);font-weight:700}
+.quick li span{font-size:.88rem;color:var(--soft)}
+.quick .btn{width:auto;justify-self:start;padding:8px 16px;font-size:.85rem}
+@media (min-width:760px){.quick li{grid-template-columns:minmax(0,1fr) auto;align-items:center}.quick .btn{grid-row:1/3;grid-column:2}}
+.sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:6;display:flex;align-items:center;gap:12px;justify-content:space-between;background:var(--ink);color:#F4F7F3;padding:10px 16px calc(10px + env(safe-area-inset-bottom))}
+.sticky-cta span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:.9rem}
+.sticky-cta small{display:block;font-size:.7rem;opacity:.75;text-transform:uppercase;letter-spacing:.05em}
+.sticky-cta .btn{width:auto;flex:none;padding:9px 16px}
+@media (max-width:759px){body:has(.sticky-cta) footer.foot{padding-bottom:84px}}
+@media (min-width:760px){.sticky-cta{display:none}}
 .faq{margin-top:30px}
 .faq details{border-top:1px solid var(--line);padding:16px 0}
 .faq summary{cursor:pointer;font-weight:600}
@@ -113,14 +125,69 @@ footer.foot .wrap{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,mi
 footer.foot a{color:#F4F7F3;text-decoration:none;display:block;padding:3px 0}
 footer.foot .brand{color:#F4F7F3}
 @media (min-width:760px){article.guide .pick{grid-template-columns:280px minmax(0,1fr);align-items:start}}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+/* ---- Agent 11 redesign pass 1 ---- */
+/* ---- Navigation (Agent 11): visible category bar on desktop, menu button on mobile ---- */
+header.top{background:#fff;box-shadow:0 1px 0 var(--line)}
+nav.cats-bar{border-top:1px solid var(--line);background:#fff}
+nav.cats-bar .wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding-top:10px;padding-bottom:10px;height:auto}
+nav.cats-bar a,.menu-panel a{display:inline-flex;align-items:center;gap:8px;text-decoration:none;color:#22252A;font-weight:600;font-size:.95rem;padding:9px 16px;border-radius:999px;background:#F2F4F2;border:1px solid var(--line);white-space:nowrap}
+nav.cats-bar a:hover,.menu-panel a:hover{background:#FCE9E4;border-color:#E2725B}
+nav.cats-bar a[aria-current],.menu-panel a[aria-current]{background:#22252A;color:#fff;border-color:#22252A}
+.ico{font-size:1.1rem;line-height:1}
+details.menu{display:none;position:static}
+details.menu summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:8px;background:#22252A;color:#fff;font-weight:700;font-size:.95rem;padding:10px 16px;border-radius:999px;min-height:44px}
+details.menu summary::-webkit-details-marker{display:none}
+details.menu summary .bars{display:inline-block;width:18px;height:2px;background:#fff;box-shadow:0 -6px 0 #fff,0 6px 0 #fff;margin:0 2px}
+details.menu[open] summary{background:#E2725B}
+.menu-panel{position:absolute;left:0;right:0;top:100%;background:#fff;border-top:1px solid var(--line);box-shadow:0 18px 30px -18px rgba(0,0,0,.35);padding:16px 22px 20px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.menu-panel a{justify-content:flex-start;padding:14px 14px;border-radius:14px;font-size:1rem;white-space:normal}
+nav.cats-bar a{font-size:.9rem;padding:7px 13px}nav.cats-bar a.home{display:none}
+@media (max-width:999px){nav.cats-bar{display:none}details.menu{display:block}}
+.btn{min-height:44px;box-shadow:0 2px 0 #C7922F}
+.btn::after{content:"→";margin-left:6px;font-weight:700}
+.trust{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:26px;list-style:none}
+.trust li{background:var(--white);border-radius:12px;padding:12px 14px;font-size:.86rem;color:var(--soft);line-height:1.35;box-shadow:0 1px 0 var(--line)}
+.trust b{display:block;color:var(--ink);font-size:.95rem}
+@media (min-width:760px){.trust{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.pod{display:grid;grid-template-columns:minmax(0,1fr);background:var(--white);border-radius:20px;overflow:hidden;margin-top:30px;box-shadow:0 1px 0 var(--line),0 18px 40px -26px rgba(30,43,37,.55)}
+.pod .ph img{aspect-ratio:4/3;object-fit:cover;width:100%;height:100%}
+.pod .pb{padding:22px 20px 24px;display:flex;flex-direction:column;gap:10px}
+.pod .kicker{font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--forest)}
+.pod h2{font-size:clamp(1.5rem,3.4vw,2.2rem)}
+.pod p{color:var(--soft)}
+.pod ul{list-style:none;font-size:.95rem}
+.pod li{padding:6px 0 6px 22px;position:relative;border-top:1px solid var(--line)}
+.pod li::before{content:"✓";position:absolute;left:2px;color:var(--forest);font-weight:700}
+.pod .btn{width:auto;align-self:flex-start;padding:12px 22px;font-size:1rem}
+@media (min-width:760px){.pod{grid-template-columns:1.1fr 1fr}.pod .pb{padding:34px 34px 34px 30px;justify-content:center}}
+.cats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.cats a{position:relative;display:block;border-radius:14px;overflow:hidden;color:#fff;text-decoration:none;aspect-ratio:4/3;background:var(--forest)}
+.cats img{width:100%;height:100%;object-fit:cover;transition:transform .3s}
+.cats a:hover img{transform:scale(1.04)}
+.cats span{position:absolute;inset:auto 0 0 0;padding:28px 12px 10px;background:linear-gradient(transparent,rgba(20,30,25,.82));font-weight:700;font-size:.98rem;line-height:1.2}
+.cats small{display:block;font-weight:400;font-size:.78rem;opacity:.85}
+@media (min-width:760px){.cats{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.cats a{aspect-ratio:16/9}}
+.bestfor{display:inline-block;align-self:flex-start;background:#E6ECE7;color:var(--forest);font-size:.74rem;font-weight:700;padding:3px 9px;border-radius:999px;margin-top:8px}
+table.cmp td.ti{width:76px}
+table.cmp td.ti img{width:64px;height:64px;object-fit:cover;border-radius:10px}
+table.cmp tr.top{background:#FBF4E4}
+table.cmp .tp{display:inline-block;background:var(--brass);color:var(--ink);font-size:.7rem;font-weight:700;padding:2px 8px;border-radius:999px;margin-bottom:4px}
+table.cmp td .btn{width:auto;padding:8px 14px;font-size:.82rem}
+@media (max-width:759px){.item .btn::after{display:none}.item .btn .hm{display:none}table.cmp{min-width:0}table.cmp thead,table.cmp td:nth-child(3){display:none}table.cmp td{padding:10px 6px}table.cmp td a{white-space:normal}table.cmp td a.btn{white-space:nowrap;padding:8px 12px}table.cmp td .btn::after{display:none}table.cmp td.ti{width:52px}table.cmp td.ti img{width:48px;height:48px}}
+.why{background:#E6ECE7;border-radius:14px;padding:18px 20px;margin:22px 0 6px;font-size:.92rem;color:var(--soft)}
+.why b{color:var(--ink)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.cats img{transition:none}}
 """
 
-LOGO = '<svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 15 16 5l12 10v12a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1z" fill="#2F5D50"/><rect x="9" y="19" width="14" height="3" rx="1" fill="#E3B04B"/></svg>'
+LOGO = '<svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true"><path d="M8 30 32 10l24 20" fill="none" stroke="#E2725B" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M18 30v20a4 4 0 0 0 4 4h20a4 4 0 0 0 4-4V30" fill="none" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/><circle cx="32" cy="41" r="4.5" fill="#E2725B"/></svg>'
+FAVICON = '<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#E2725B"/><path d="M12 32 32 15l20 17" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 31v16a3 3 0 0 0 3 3h18a3 3 0 0 0 3-3V31" fill="none" stroke="#fff" stroke-width="7" stroke-linejoin="round"/><circle cx="32" cy="40" r="4" fill="#fff"/></svg>'
+WORD = '<span class="wm">great<b>at</b>home</span>'
+
+ICONS = {"kitchen": "🍳", "organization": "🧺", "furniture": "🛋️", "home-improvement": "🛠️", "pets": "🐾", "garden": "🌿", "guides": "📖", "": "🏠"}
+NAV_LINKS = [("Home", "", "")] + [(c["name"], f"{c['slug']}/", c["slug"]) for c in CATS] + [("Buying guides", "guides/", "guides")]
 
 def nav(active=""):
-    links = [("Home", "", "")] + [(c["name"], f"{c['slug']}/", c["slug"]) for c in CATS] + [("Guides", "guides/", "guides")]
-    return "".join(f'<a href="{{R}}{u}"{" aria-current=\"page\"" if k == active else ""}>{e(n)}</a>' for n, u, k in links)
+    return "".join(f'<a href="{{R}}{u}"{"" if u else " class=\"home\""}{" aria-current=\"page\"" if k == active else ""}><span class="ico" aria-hidden="true">{ICONS.get(k, "")}</span>{e(n)}</a>' for n, u, k in NAV_LINKS)
 
 TRACKER = r"""<script>
 /* Anonymous visit counter: no cookies, no personal data. Counts per day (UTC). */
@@ -170,25 +237,29 @@ def page(path, title, desc, body, active="", schema=None, depth=0, og_image=None
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://images.unsplash.com">
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Young+Serif&display=swap" rel="stylesheet">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Outfit:wght@700&family=Young+Serif&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Outfit:wght@700&family=Young+Serif&display=swap" rel="stylesheet"></noscript>
 <link rel="stylesheet" href="{R}style.css">
 {ld}
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
 <header class="top"><div class="wrap">
-<a class="brand" href="{R or './'}">{LOGO}GreatAtHome</a>
-<nav class="main" aria-label="Main">{nav(active).replace('{R}', R)}</nav>
-</div></header>
+<a class="brand" href="{R or './'}">{LOGO}{WORD}</a>
+<details class="menu"><summary aria-label="Open menu"><span class="bars" aria-hidden="true"></span>Menu</summary><nav class="menu-panel" aria-label="Categories">{nav(active).replace('{R}', R)}</nav></details>
+</div>
+<nav class="cats-bar" aria-label="Categories"><div class="wrap">{nav(active).replace('{R}', R)}</div></nav>
+</header>
 <main id="content">
 {body.replace('{R}', R)}
 </main>
 <footer class="foot"><div class="wrap">
-<div><a class="brand" href="{R or './'}">{LOGO}GreatAtHome</a><p style="margin-top:10px">Best-selling Amazon finds for the kitchen, home, pets and plants. Updated regularly.</p></div>
+<div><a class="brand" href="{R or './'}">{LOGO}{WORD}</a><p style="margin-top:10px">Best-selling Amazon finds for the kitchen, home, pets and plants. Updated regularly.</p></div>
 <div>{''.join(f'<a href="{R}{c["slug"]}/">{e(c["name"])}</a>' for c in CATS)}</div>
 <div><a href="{R}guides/">Buying guides</a><a href="{R}about/">About</a><a href="{R}privacy/">Privacy &amp; affiliate disclosure</a><a href="{S['pinterest']}" rel="noopener" target="_blank">Pinterest</a></div>
 <div><p>As an Amazon Associate I earn from qualifying purchases. Prices and availability change: check Amazon for the latest price.</p><p style="margin-top:8px">Photos: Unsplash.</p></div>
 </div></footer>
+<script>document.addEventListener("click",function(e){{var m=document.querySelector("details.menu[open]");if(m&&!m.contains(e.target))m.removeAttribute("open");}});</script>
 {TRACKER}
 <script async defer src="https://assets.pinterest.com/js/pinit.js" data-pin-hover="true" data-pin-tall="true"></script>
 </body>
@@ -213,8 +284,8 @@ def item_html(p, h="h3"):
 <{h}>{e(p['name'])}</{h}>
 <p>{e(p['short'])}</p>
 <ul>{pts}</ul>
-<p class="best"><b>Best for:</b> {e(p['best'])}</p>
-<div class="cta"><a class="btn" href="{amz(p['asin'])}" target="_blank" rel="nofollow sponsored noopener">View on Amazon</a></div>
+<span class="bestfor">Best for: {e(p['best'])}</span>
+<div class="cta"><a class="btn" href="{amz(p['asin'])}" target="_blank" rel="nofollow sponsored noopener">Check price<span class="hm"> on Amazon</span></a></div>
 </div>
 </article>"""
 
@@ -239,6 +310,22 @@ def crumbs(trail):
     links = " / ".join(f'<a href="{{R}}{u}">{e(n)}</a>' if i < len(trail) - 1 else e(n) for i, (n, u) in enumerate(trail))
     return f'<nav class="crumbs wrap" aria-label="Breadcrumb">{links}</nav>', sch
 
+# ---------- Product of the day ----------
+def pick_pod():
+    """site.pod (ASIN) > ASIN in daily/product-of-day.md (project file, top section) > rotating top-scored pick by date."""
+    a = S.get("pod", "")
+    if a in BY_ASIN: return BY_ASIN[a]
+    for f in (Path("/mnt/project-files/daily/product-of-day.md"), SRC / "product-of-day.md"):
+        try:
+            top = f.read_text().split("## History")[0]
+            for m in re.findall(r"\b(B0[A-Z0-9]{8})\b", top):
+                if m in BY_ASIN: return BY_ASIN[m]
+        except OSError: pass
+    import datetime
+    best = sorted(PRODS, key=lambda p: -p.get("score", 0))[:14]
+    return best[datetime.date.fromisoformat(S["updated"]).toordinal() % len(best)]
+POD = pick_pod()
+
 # ---------- Home ----------
 shelf = "".join(f'<a href="{{R}}{p["cat"]}/"><img src="{img(p["photo"],360,480)}" alt="{e(p["alt"])}" width="360" height="480" loading="eager" fetchpriority="high"><span>{e(p["name"])}</span></a>' for p in PRODS[:6])
 blocks = ""
@@ -248,12 +335,22 @@ for c in CATS:
     blocks += f"""<section class="block wrap" aria-labelledby="h-{c['slug']}"><div class="block-head"><div><h2 id="h-{c['slug']}">{e(c['name'])}</h2><p>{e(c['intro'])}</p></div><a class="more" href="{{R}}{c['slug']}/">All {e(c['name'].lower())} finds</a></div>
 <div class="items">{''.join(item_html(p) for p in ps[:4])}</div></section>"""
 guides_html = "".join(f'<a href="{{R}}guides/{g["slug"]}/"><strong>{e(g["title"])}</strong><span>{e(g["meta"])}</span></a>' for g in GUIDES)
+pod = POD
+pod_html = f"""<section class="pod" aria-labelledby="pod-h"><div class="ph"><img src="{img(pod['photo'],900,675)}" alt="{e(pod['alt'])}" width="900" height="675" fetchpriority="high"></div>
+<div class="pb"><span class="kicker">Product of the day</span><h2 id="pod-h">{e(pod['name'])}</h2>{stars(pod.get('score', 8.5))}<p>{e(pod['short'])}</p>
+<ul>{''.join(f'<li>{e(x)}</li>' for x in pod['points'])}</ul><span class="bestfor">Best for: {e(pod['best'])}</span>
+<a class="btn" href="{amz(pod['asin'])}" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon</a>
+<a href="{{R}}{pod['cat']}/" style="font-size:.9rem">More {e(CAT[pod['cat']]['name'].lower())} finds</a></div></section>"""
+cat_tiles = "".join(f'<a href="{{R}}{c["slug"]}/"><img src="{img(ps[0]["photo"],480,360)}" alt="" width="480" height="360" loading="lazy" decoding="async"><span>{e(c["name"])}<small>{len(ps)} picks</small></span></a>'
+                    for c in CATS for ps in [[p for p in PRODS if p["cat"] == c["slug"]]] if ps)
 home = f"""<section class="hero wrap">
 <h1>Things that make home a little easier.</h1>
 <p class="lede">We read the Amazon best-seller and trending lists every week and keep only the popular, highly rated products that fix a real problem at home.</p>
-<div class="shelf"><div class="row">{shelf}</div></div>
+<ul class="trust"><li><b>Best sellers only</b>Thousands bought every month</li><li><b>Checked weekly</b>Products that drop are removed</li><li><b>Our own score</b><a href="{{R}}about/">How we pick</a></li><li><b>No sponsored spots</b>Nobody pays to be listed</li></ul>
+{pod_html}
 <p class="note">As an Amazon Associate I earn from qualifying purchases, at no extra cost to you.</p>
 </section>
+<section class="block wrap" aria-labelledby="h-cats"><div class="block-head"><div><h2 id="h-cats">Shop by room</h2></div></div><div class="cats">{cat_tiles}</div></section>
 <section class="block wrap"><div class="block-head"><div><h2>Buying guides</h2><p>Short guides that compare a few great options so you can decide fast.</p></div></div><div class="guide-links">{guides_html}</div></section>
 {blocks}"""
 page("", "GreatAtHome: Best Amazon Home & Kitchen Finds", "Hand-picked best-selling Amazon finds for the kitchen, home organization, small-space furniture, DIY, pets and indoor plants.", home, "",
@@ -283,8 +380,8 @@ for g in GUIDES:
     # Optional comparison-article fields: table (bool), sections [[h2, text]], verdict (text)
     table = ""
     if g.get("table"):
-        rows = "".join(f'<tr><td><b>{e(p["name"])}</b></td><td>{e(p["best"])}</td><td>{p["score"]}/10</td><td><a href="{amz(p["asin"])}" target="_blank" rel="nofollow sponsored noopener">See on Amazon</a></td></tr>' for p in ps)
-        table = f'<div class="cmp-wrap"><table class="cmp"><thead><tr><th>Product</th><th>Best for</th><th>GreatAtHome score</th><th></th></tr></thead><tbody>{rows}</tbody></table></div>'
+        rows = "".join(f'<tr{" class=\"top\"" if i == 0 else ""}><td class="ti"><img src="{img(p["photo"],128,128)}" alt="" width="64" height="64" loading="lazy"></td><td>{"<span class=\"tp\">Top pick</span><br>" if i == 0 else ""}<a href="#p-{p["asin"]}" style="color:var(--ink)"><b>{e(p["name"])}</b></a></td><td>{e(p["best"])}</td><td>{p["score"]}/10</td><td><a class="btn" href="{amz(p["asin"])}" target="_blank" rel="nofollow sponsored noopener">Check price</a></td></tr>' for i, p in enumerate(ps))
+        table = f'<div class="cmp-wrap"><table class="cmp"><thead><tr><th></th><th>Product</th><th>Best for</th><th>Our score</th><th></th></tr></thead><tbody>{rows}</tbody></table></div>'
     how = "".join(f'<section class="how"><h2>{e(h)}</h2><p>{e(t)}</p></section>' for h, t in g.get("sections", []))
     verdict = f'<section class="verdict"><h2>Our verdict</h2><p>{e(g["verdict"])}</p></section>' if g.get("verdict") else ""
     gdate = g.get("date", S["updated"])
@@ -292,9 +389,16 @@ for g in GUIDES:
     others = sorted((x for x in GUIDES if x is not g), key=lambda x: -len(set(BY_ASIN[a]["cat"] for a in x["items"]) & set(gcats)))[:3]
     related = (f'<section class="how"><h2>Keep browsing</h2><p>' + " · ".join(f'<a href="{{R}}{cs}/">{e(CAT[cs]["title"])}</a>' for cs in gcats) + '</p></section>'
                + (f'<section class="how"><h2>More buying guides</h2><div class="guide-links" style="margin-top:14px">{guide_cards(others)}</div></section>' if others else ""))
+    # Conversion: quick picks above the fold (when no comparison table) + sticky mobile CTA for the top pick
+    quick = "" if g.get("table") else ('<section class="quick"><h2>Quick picks</h2><ol>' + "".join(
+        f'<li><a href="#p-{p["asin"]}"><b>{e(p["name"])}</b></a><span>Best for: {e(p["best"])}</span>'
+        f'<a class="btn" href="{amz(p["asin"])}" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon</a></li>' for p in ps) + '</ol></section>')
+    top = ps[0]
+    sticky = (f'<div class="sticky-cta" role="complementary" aria-label="Top pick"><span><small>Top pick</small>{e(top["name"])}</span>'
+              f'<a class="btn" href="{amz(top["asin"])}" target="_blank" rel="nofollow sponsored noopener">Check price</a></div>')
     body = f"""{cr}<article class="guide wrap"><header class="page-head"><h1>{e(g['title'])}</h1><p>{e(g['intro'])}</p>
-<p class="note">Updated {gdate}. As an Amazon Associate I earn from qualifying purchases.</p></header>{table}{how}{picks}{verdict}
-<section class="faq"><h2>Questions</h2>{faq}</section>{related}</article>"""
+<p class="note">Updated {gdate}. As an Amazon Associate I earn from qualifying purchases.</p></header>{quick}<aside class="why"><b>Why trust this list:</b> every pick is a proven Amazon best seller bought thousands of times a month, re-checked every week, and scored by us. No brand paid to be here. <a href="{{R}}about/">How we pick</a></aside>{table}{how}{picks}{verdict}
+<section class="faq"><h2>Questions</h2>{faq}</section>{related}</article>{sticky}"""
     url = BASE + f"guides/{g['slug']}/"
     page(f"guides/{g['slug']}/", g.get("seo_title") or f"{g['title']} | GreatAtHome", g["meta"], body, "guides",
          [csch, itemlist(g["title"], ps, url),
@@ -324,7 +428,7 @@ page("404.html", "Page not found | GreatAtHome", "This page does not exist.",
 
 # ---------- Assets ----------
 (OUT / "style.css").write_text(re.sub(r"\n\s*", "", CSS))
-(OUT / "favicon.svg").write_text(LOGO.replace(' aria-hidden="true"', ' xmlns="http://www.w3.org/2000/svg"').replace('width="30" height="30"', 'width="32" height="32"'))
+(OUT / "favicon.svg").write_text(FAVICON)
 (OUT / ".nojekyll").write_text("")
 LASTMOD = {f"guides/{g['slug']}/": g.get("date", S["updated"]) for g in GUIDES}
 LASTMOD.update({"about/": "2026-11-29", "privacy/": "2026-11-29"})
