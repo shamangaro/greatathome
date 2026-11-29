@@ -4,50 +4,53 @@
     "base": "https://shamangaro.github.io/greatathome/",
     "tag": "hausrecipes-20",
     "pinterest": "https://www.pinterest.com/GreatAtHome",
-    "updated": "2026-11-29"
+    "updated": "2026-11-29",
+    "gsc": "",
+    "bing": "",
+    "pinterest_verify": ""
   },
   "categories": [
     {
       "slug": "kitchen",
       "name": "Kitchen",
-      "title": "Best Amazon Kitchen Gadgets & Tools",
+      "title": "Best Kitchen Gadgets on Amazon That Save Time",
       "intro": "Kitchen tools that save time every day: air fryers, knives, scales and small gadgets with thousands of happy buyers.",
-      "meta": "The best-selling Amazon kitchen gadgets and tools, hand-picked from top-rated products with thousands of reviews."
+      "meta": "The best-selling Amazon kitchen gadgets that save time every day: air fryers, blenders, knife sets and scales, hand-picked and scored by GreatAtHome."
     },
     {
       "slug": "organization",
       "name": "Organization",
-      "title": "Home Organization Finds on Amazon",
+      "title": "Best Home Organization Products on Amazon",
       "intro": "Bins, cubes and organizers that turn a messy pantry, closet or shelf into a calm space.",
-      "meta": "Popular Amazon home organization products for pantries, closets and shelves, picked from best-sellers."
+      "meta": "Popular Amazon home organization products for pantries, closets, cabinets and shelves: bins, cubes, drawers and pull-out organizers that stay tidy."
     },
     {
       "slug": "furniture",
       "name": "Furniture",
-      "title": "Small-Space Furniture Finds",
+      "title": "Small Space Furniture Ideas for Apartments",
       "intro": "Furniture that works hard in small rooms: shelves, lamps and storage that do two jobs at once.",
-      "meta": "Best-selling Amazon furniture for small spaces: shelving, storage and lighting ideas for apartments."
+      "meta": "Small space furniture ideas for apartments: shelf floor lamps, rolling TV stands and bedside lamps from Amazon best-sellers that do two jobs at once."
     },
     {
       "slug": "home-improvement",
       "name": "DIY & Tools",
-      "title": "DIY Tools Every Home Needs",
+      "title": "Easy DIY Home Upgrades and Tools",
       "intro": "Reliable tools for hanging shelves, building furniture and fixing things on the weekend.",
-      "meta": "Top-rated DIY and home improvement tools on Amazon for everyday projects around the house."
+      "meta": "Easy DIY home upgrades and tools from Amazon best-sellers: peel and stick tile, rechargeable under cabinet lights and a cordless drill kit for weekend projects."
     },
     {
       "slug": "pets",
       "name": "Pets",
-      "title": "Pet Products Cats and Dogs Love",
+      "title": "Cat and Dog Essentials Pets Love",
       "intro": "Simple pet essentials that keep pets happy and your furniture safe.",
-      "meta": "Best-selling Amazon pet products for cats and dogs, picked from highly rated items."
+      "meta": "Best-selling Amazon cat and dog essentials: automatic cat feeder, washable dog crate bed and scratching post, picked from highly rated pet products."
     },
     {
       "slug": "garden",
       "name": "Plants & Garden",
-      "title": "Indoor Plant and Garden Finds",
+      "title": "Indoor Plant Stands, Grow Lights and Garden Finds",
       "intro": "Stands, lights and gear that help plants thrive indoors all year round.",
-      "meta": "Popular Amazon indoor plant stands, grow lights and garden finds for plant lovers."
+      "meta": "Indoor plant stands with grow lights, seed starter trays and solar motion lights: popular Amazon garden finds for plant lovers, scored by GreatAtHome."
     }
   ],
   "products": [
@@ -410,7 +413,8 @@
           "Do solar lights work in winter?",
           "They still charge on cloudy days, but they get less sunlight in winter, so place the panel where it gets the most direct sun."
         ]
-      ]
+      ],
+      "seo_title": "Easy Lighting Upgrades, No Electrician Needed | GreatAtHome"
     },
     {
       "slug": "practical-kitchen-gifts",
