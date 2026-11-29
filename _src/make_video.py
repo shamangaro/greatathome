@@ -3,7 +3,7 @@
 
 Free and offline: one Unsplash photo of the product type (the product's site photo),
 smooth Ken Burns motion, three text scenes (hook -> 3 points -> score + CTA),
-silent AAC track for compatibility. Frames are drawn with Pillow, encoded with ffmpeg.
+own synthesized background music + free neural voiceover (edge-tts). Frames are drawn with Pillow, encoded with ffmpeg.
 
 Queue (used by the GitHub Action, renders entries whose MP4 is missing):
   python3 _src/make_video.py --queue _src/videos.json
@@ -14,7 +14,7 @@ Output: videos/<slug>.mp4 and videos/<slug>.jpg (cover)
   -> https://shamangaro.github.io/greatathome/videos/<slug>.mp4
 Rules: Unsplash photos only. No Amazon images, logos, prices or stars.
 """
-import argparse, json, math, re, subprocess, sys
+import argparse, json, math, re, subprocess, sys, tempfile
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFilter
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -157,7 +157,93 @@ def cta_layer(name, score, best, cta):
     return ov
 
 
-def render(prod, hook, subtitle="", cta="Tap to see it", out_slug=None):
+# ---------------------------------------------------------------- audio
+# Music: our own synthesized soft pad + pluck (no third-party track, no copyright claims).
+# Voice: free neural TTS via edge-tts when the network allows it (GitHub Action); otherwise music only.
+SR = 44100
+VOICE = "en-US-AriaNeural"
+
+
+def music_bed(path, dur=DUR + 0.5, bpm=96, seed=0):
+    import numpy as np, wave
+    t = np.arange(int(dur * SR)) / SR
+    prog = [[261.63, 329.63, 392.00], [196.00, 246.94, 293.66], [220.00, 261.63, 329.63], [174.61, 220.00, 261.63]]
+    bar = 4 * 60 / bpm
+    out = np.zeros_like(t)
+    for i in range(int(dur / bar) + 1):
+        ch = prog[(i + seed) % 4]
+        s, e = int(i * bar * SR), min(int((i + 1) * bar * SR) + SR // 4, len(t))
+        if s >= len(t):
+            break
+        tt = t[s:e] - t[s]
+        env = np.minimum(1, tt / 0.6) * np.exp(-tt * 0.35)
+        pad = sum(np.sin(2 * np.pi * f * tt) + 0.3 * np.sin(4 * np.pi * f * tt) for f in ch)
+        out[s:e] += 0.12 * env * pad
+        out[s:e] += 0.18 * np.exp(-tt * 3) * np.sin(2 * np.pi * ch[0] / 2 * tt)  # soft bass
+        for k in range(8):  # pluck arpeggio, eighth notes
+            ps = s + int(k * bar / 8 * SR)
+            if ps >= len(t):
+                break
+            pe = min(ps + int(0.5 * SR), len(t)); pt = t[ps:pe] - t[ps]
+            f = ch[k % 3] * 2
+            out[ps:pe] += 0.10 * np.exp(-pt * 7) * np.sin(2 * np.pi * f * pt)
+    fade = np.minimum(1, np.minimum(t / 0.8, (dur - t) / 1.2))
+    out = out * fade
+    out = out / (np.abs(out).max() + 1e-9) * 0.6
+    st = np.stack([out, np.roll(out, 300)], 1)
+    with wave.open(str(path), "wb") as w:
+        w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR)
+        w.writeframes((st * 32767).astype("<i2").tobytes())
+
+
+def voice_lines(hook, prod, cta_voice):
+    """(start_s, window_s, text) per scene."""
+    pts = ". ".join(p.rstrip(".") for p in prod["points"][:3]) + "."
+    return [(0.25, S1 - 0.35, hook.rstrip(".!") + "."),
+            (S1 + 0.25, S2 - 0.4, pts),
+            (S1 + S2 + 0.25, S3 - 0.5, cta_voice)]
+
+
+def tts(text, path):
+    try:
+        r = subprocess.run(["edge-tts", "--voice", VOICE, "--rate", "+8%", "--text", text, "--write-media", str(path)],
+                           capture_output=True, timeout=60)
+        return r.returncode == 0 and path.exists() and path.stat().st_size > 1000
+    except Exception:
+        return False
+
+
+def dur_of(p):
+    return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(p)],
+                                capture_output=True, text=True).stdout.strip() or 0)
+
+
+def mux_audio(silent, mp4, tmp, lines):
+    music = tmp / "m.wav"; music_bed(music)
+    inputs, filt, labels = ["-i", str(silent), "-i", str(music)], [], []
+    n = 2
+    for i, (st, win, text) in enumerate(lines):
+        vp = tmp / f"vo{i}.mp3"
+        if not tts(text, vp):
+            continue
+        d = dur_of(vp)
+        tempo = min(max(d / win, 1.0), 1.6) if d > win else 1.0
+        inputs += ["-i", str(vp)]
+        filt.append(f"[{n}:a]atempo={tempo:.3f},aresample={SR},adelay={int(st*1000)}|{int(st*1000)},volume=1.6[v{i}]")
+        labels.append(f"[v{i}]"); n += 1
+    if labels:  # duck music under the voice
+        filt.append(f"[1:a]volume=0.22[m]")
+        filt.append(f"{''.join(labels)}amix=inputs={len(labels)}:normalize=0[vo]")
+        filt.append("[m][vo]amix=inputs=2:normalize=0,alimiter=limit=0.9[a]")
+    else:
+        filt.append("[1:a]volume=0.5,alimiter=limit=0.9[a]")
+    print(f"  audio: music + {len(labels)} voice line(s)")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *inputs, "-filter_complex", ";".join(filt),
+                    "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "128k", "-ar", str(SR),
+                    "-t", f"{DUR:.2f}", "-movflags", "+faststart", str(mp4)], check=True)
+
+
+def render(prod, hook, subtitle="", cta="Tap to see it", out_slug=None, cta_voice="Find it at the link in the description."):
     photo = load_photo(prod["photo"])
     big = cover(photo, 1.0)
     hk, pts = hook_layer(hook, subtitle), point_layers(prod["points"])
@@ -190,10 +276,11 @@ def render(prod, hook, subtitle="", cta="Tap to see it", out_slug=None):
     OUT.mkdir(exist_ok=True)
     slug = out_slug or slugify(hook)
     mp4 = OUT / f"{slug}.mp4"
+    tmp = Path(tempfile.mkdtemp())
+    silent = tmp / "v.mp4"
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
-           "-r", str(FPS), "-i", "-", "-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo",
-           "-shortest", "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-pix_fmt", "yuv420p",
-           "-profile:v", "high", "-movflags", "+faststart", "-c:a", "aac", "-b:a", "96k", str(mp4)]
+           "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-pix_fmt", "yuv420p",
+           "-profile:v", "high", str(silent)]
     ff = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     n = int(DUR * FPS)
     cover_frame = None
@@ -210,6 +297,8 @@ def render(prod, hook, subtitle="", cta="Tap to see it", out_slug=None):
     ff.stdin.close()
     if ff.wait():
         sys.exit("ffmpeg failed")
+    lines = voice_lines(hook, prod, cta_voice)
+    mux_audio(silent, mp4, tmp, lines)
     cover_frame.save(OUT / f"{slug}.jpg", "JPEG", quality=88, optimize=True, progressive=True)
     print(f"videos/{slug}.mp4  ->  https://shamangaro.github.io/greatathome/videos/{slug}.mp4")
     return mp4
@@ -237,7 +326,8 @@ def main():
         slug = e.get("slug") or slugify(e["hook"])
         if (OUT / f"{slug}.mp4").exists() and not o.force:
             continue
-        render(prod, e["hook"], e.get("subtitle", ""), e.get("cta") or "Tap to see it", slug)
+        render(prod, e["hook"], e.get("subtitle", ""), e.get("cta") or "Tap to see it", slug,
+               e.get("voice_cta") or "Find it at the link in the description.")
         made += 1
     print(f"rendered {made} new video(s)")
 
