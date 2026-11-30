@@ -449,5 +449,171 @@
     }
    }
   ]
+ },
+ {
+  "slug": "stand-mixer-gift-for-mom-story",
+  "asin": "B00007G309",
+  "style": "story",
+  "format": "problem story",
+  "voice": "en-US-JennyNeural",
+  "rate": "+6%",
+  "bpm": 108,
+  "music_seed": 1,
+  "scenes": [
+   {
+    "photo": "photo-1638792958866-9b3f787ec709",
+    "say": "Does Mom still mix bread dough by hand every weekend?"
+   },
+   {
+    "photo": "photo-1638792958866-9b3f787ec709",
+    "say": "Her arms are tired before the oven is even hot.",
+    "focus": [
+     0.3,
+     0.6
+    ]
+   },
+   {
+    "photo": "photo-1758565810987-ca8d617ea7be",
+    "say": "This KitchenAid Artisan stand mixer does the heavy work for her."
+   },
+   {
+    "photo": "photo-1758565810987-ca8d617ea7be",
+    "say": "The five quart bowl fits a double batch of cookie dough.",
+    "focus": [
+     0.4,
+     0.4
+    ]
+   },
+   {
+    "photo": "photo-1758565810987-ca8d617ea7be",
+    "say": "Tilt the head back and add ingredients without the mess.",
+    "focus": [
+     0.6,
+     0.55
+    ]
+   },
+   {
+    "photo": "photo-1753091122032-ddfb454849cc",
+    "say": "Ten speeds, from slow folding to fluffy whipped cream."
+   },
+   {
+    "photo": "photo-1758565810987-ca8d617ea7be",
+    "say": "One honest note: it's heavy, so give it a permanent spot on the counter.",
+    "focus": [
+     0.5,
+     0.7
+    ]
+   }
+  ],
+  "cta_photo": "photo-1618849055082-7dadebf017b6",
+  "cta_say": "Tap our channel name for the link. Follow for more home finds!"
+ },
+ {
+  "slug": "stop-cat-scratching-couch-story",
+  "asin": "B07G3SLKQ8",
+  "style": "story",
+  "format": "3 mistakes",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+4%",
+  "bpm": 118,
+  "music_seed": 3,
+  "scenes": [
+   {
+    "photo": "photo-1759165440303-40ef25cc6053",
+    "say": "Three mistakes that keep your cat scratching the couch."
+   },
+   {
+    "photo": "photo-1714646828046-9f555ebc9d62",
+    "say": "Mistake one: yelling. Scratching is normal. Cats need it for healthy claws."
+   },
+   {
+    "photo": "photo-1759165440303-40ef25cc6053",
+    "say": "Mistake two: a short, wobbly post. This one is almost three feet tall, on a heavy wood base.",
+    "focus": [
+     0.4,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1759165440303-40ef25cc6053",
+    "say": "Sisal rope and jute give claws the rough feel they want.",
+    "focus": [
+     0.6,
+     0.4
+    ]
+   },
+   {
+    "photo": "photo-1749703832001-e5ec7e4a81bc",
+    "say": "Mistake three: hiding the post in a corner. Put it right next to the couch."
+   },
+   {
+    "photo": "photo-1765110278433-7b0d294a1104",
+    "say": "Honest tip: some cats need a little catnip on it the first week."
+   },
+   {
+    "photo": "photo-1759165440303-40ef25cc6053",
+    "say": "Then praise every scratch on the post, not the sofa.",
+    "focus": [
+     0.5,
+     0.65
+    ]
+   }
+  ],
+  "cta_photo": "photo-1759165440303-40ef25cc6053",
+  "cta_say": "Tap our channel name for the link. Follow for more home finds!"
+ },
+ {
+  "slug": "electric-pressure-washer-patio-story",
+  "asin": "B0BVGSX46M",
+  "style": "story",
+  "format": "myth vs fact",
+  "voice": "en-US-EmmaNeural",
+  "rate": "+5%",
+  "bpm": 100,
+  "music_seed": 0,
+  "scenes": [
+   {
+    "photo": "photo-1724026822916-3da5df1260f8",
+    "say": "Myth: you need a gas pressure washer to clean a patio."
+   },
+   {
+    "photo": "photo-1742093325645-a48a96f82c84",
+    "say": "Fact: for most patios, decks and cars, electric is enough."
+   },
+   {
+    "photo": "photo-1724026822916-3da5df1260f8",
+    "say": "This Westinghouse electric pressure washer goes up to twenty-five hundred P S I.",
+    "focus": [
+     0.4,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1777750050088-c6052531a1e0",
+    "say": "Myth: more pressure is always better. Fact: the right nozzle matters more."
+   },
+   {
+    "photo": "photo-1724026822916-3da5df1260f8",
+    "say": "It comes with five quick-connect nozzles and an onboard soap tank.",
+    "focus": [
+     0.6,
+     0.6
+    ]
+   },
+   {
+    "photo": "photo-1485627658391-1365e4e0dbfe",
+    "say": "Honest fact: on a big driveway, electric is slower than gas."
+   },
+   {
+    "photo": "photo-1724026822916-3da5df1260f8",
+    "say": "But for a patio, deck or car, it's quieter, and it needs no fuel.",
+    "focus": [
+     0.5,
+     0.35
+    ]
+   }
+  ],
+  "cta_photo": "photo-1724026822916-3da5df1260f8",
+  "cta_say": "Tap our channel name for the link. Follow for more home finds!"
  }
 ]
