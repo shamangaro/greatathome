@@ -326,6 +326,13 @@ def main():
         slug = e.get("slug") or slugify(e["hook"])
         if (OUT / f"{slug}.mp4").exists() and not o.force:
             continue
+        if e.get("style") == "list":
+            from make_list import render_list
+            if o.photo:
+                e = dict(e, scenes=[dict(s, photo=o.photo) for s in e["scenes"]])
+            render_list(prod, e, slug)
+            made += 1
+            continue
         if e.get("style") == "story":
             from make_story import render_story
             if o.photo:

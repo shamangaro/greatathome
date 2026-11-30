@@ -5,7 +5,7 @@ name: Render videos
 on:
   push:
     branches: [main]
-    paths: ["_src/videos.json", "_src/make_video.py", "_src/make_story.py"]
+    paths: ["_src/videos.json", "_src/make_video.py", "_src/make_story.py", "_src/make_list.py"]
   workflow_dispatch:
 permissions:
   contents: write

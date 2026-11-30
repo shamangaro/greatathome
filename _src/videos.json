@@ -134,5 +134,320 @@
   ],
   "cta_photo": "photo-1607975218250-7faaf3e36bbf",
   "cta_say": "The link is in the description. Follow for more home finds!"
+ },
+ {
+  "slug": "best-kitchen-gifts-for-mom-2026",
+  "asin": "B00007G309",
+  "style": "list",
+  "format": "top list",
+  "title": "Best Kitchen Gifts for Mom 2026",
+  "voice": "en-US-GuyNeural",
+  "rate": "+2%",
+  "bpm": 92,
+  "music_seed": 2,
+  "scenes": [
+   {
+    "photo": "photo-1618849055082-7dadebf017b6",
+    "chapter": "Intro",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "say": "Shopping for a mom who basically runs the kitchen? Here are five kitchen gifts she will actually use every week, not another gadget for the back of a drawer.",
+    "card": {
+     "type": "title",
+     "text": "Best Kitchen Gifts for Mom 2026",
+     "sub": "Holiday buyer's guide"
+    }
+   },
+   {
+    "photo": "photo-1758565810987-ca8d617ea7be",
+    "focus": [
+     0.6,
+     0.45
+    ],
+    "say": "We count down from five to one. For each gift, you'll hear who it's really for, what makes it good, and one honest thing to keep in mind before you buy."
+   },
+   {
+    "photo": "photo-1753091122032-ddfb454849cc",
+    "chapter": "How we picked",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "say": "How we picked: every gift here is a popular best-seller that we already feature on GreatAtHome. We looked for things a home cook uses every week, that are easy to clean and simple to learn, whether she is a beginner or has cooked for thirty years.",
+    "card": {
+     "type": "points",
+     "items": [
+      "Popular Amazon best-sellers",
+      "Used every week, not once a year",
+      "Easy to clean and easy to learn"
+     ],
+     "head": "How we picked"
+    }
+   },
+   {
+    "photo": "photo-1715733448307-9a5010aaafbb",
+    "chapter": "#5 Crock-Pot 7-Quart Slow Cooker",
+    "focus": [
+     0.55,
+     0.5
+    ],
+    "say": "Number five: the Crock-Pot seven-quart oval slow cooker. This one is for the mom with busy weeknights. Ten minutes of prep in the morning, and dinner is ready when everyone gets home.",
+    "card": {
+     "type": "number",
+     "n": 5,
+     "asin": "B003OAJGJO"
+    }
+   },
+   {
+    "photo": "photo-1715733448307-9a5010aaafbb",
+    "focus": [
+     0.4,
+     0.45
+    ],
+    "say": "Seven quarts feeds a family of eight or more, so it handles chili, pot roast and big batches for the freezer. It has high, low and warm settings, and the stoneware lifts out, so it goes straight to the table and then into the sink.",
+    "card": {
+     "type": "points",
+     "items": [
+      "7-quart capacity, serves 8+",
+      "High, low and warm settings",
+      "Removable stoneware for serving"
+     ]
+    }
+   },
+   {
+    "photo": "photo-1715733448307-9a5010aaafbb",
+    "focus": [
+     0.65,
+     0.55
+    ],
+    "say": "Keep in mind: this is the manual model, so there is no timer. Someone has to switch it off, or to warm, when the food is done. If she is out all day, that matters.",
+    "card": {
+     "type": "limit",
+     "text": "This is a manual slow cooker, so there is no timer: someone has to switch it off or to warm when the food is done."
+    }
+   },
+   {
+    "photo": "photo-1789304140045-da02e20ee089",
+    "chapter": "#4 Cuisinart Smart Stick Hand Blender",
+    "focus": [
+     0.55,
+     0.5
+    ],
+    "say": "Number four: the Cuisinart Smart Stick hand blender. It's for the mom who makes soups, sauces and smoothies, and hates washing a big blender afterwards.",
+    "card": {
+     "type": "number",
+     "n": 4,
+     "asin": "B079NJTL29"
+    }
+   },
+   {
+    "photo": "photo-1789304140045-da02e20ee089",
+    "focus": [
+     0.4,
+     0.45
+    ],
+    "say": "She blends right in the pot, so a soup goes from chunky to smooth in under a minute. The three hundred watt motor has variable speed, and it comes with a chopper, a whisk and a measuring cup, so it covers a lot of small jobs.",
+    "card": {
+     "type": "points",
+     "items": [
+      "300-watt motor with variable speed",
+      "8-inch stainless steel blending shaft",
+      "Comes with chopper, whisk and measuring cup"
+     ]
+    }
+   },
+   {
+    "photo": "photo-1789304140045-da02e20ee089",
+    "focus": [
+     0.65,
+     0.55
+    ],
+    "say": "Keep in mind: a stick blender is great for soups and smoothies, but it isn't made for big batches or tough jobs like crushing lots of ice. It works next to a full blender, not instead of one.",
+    "card": {
+     "type": "limit",
+     "text": "A stick blender is great for soups and smoothies, but it is not made for big batches or tough jobs like a full blender."
+    }
+   },
+   {
+    "photo": "photo-1618849055082-7dadebf017b6",
+    "chapter": "#3 Cosori Electric Kettle",
+    "focus": [
+     0.55,
+     0.5
+    ],
+    "say": "Number three: the Cosori one point seven liter electric kettle. A small gift that gets used every single day, especially if she drinks tea or makes pour-over coffee.",
+    "card": {
+     "type": "number",
+     "n": 3,
+     "asin": "B08PP48979"
+    }
+   },
+   {
+    "photo": "photo-1618849055082-7dadebf017b6",
+    "focus": [
+     0.4,
+     0.45
+    ],
+    "say": "It boils faster than a pot on the stove, the water never touches plastic, and the wide opening makes it easy to clean. It's a safe pick when you're not sure what she already has.",
+    "card": {
+     "type": "points",
+     "items": [
+      "1.7-liter capacity",
+      "No plastic contact with water",
+      "Wide opening for easy cleaning"
+     ]
+    }
+   },
+   {
+    "photo": "photo-1618849055082-7dadebf017b6",
+    "focus": [
+     0.65,
+     0.55
+    ],
+    "say": "Keep in mind: it only boils water. If she wants brewed coffee at the push of a button, the next pick is the better gift.",
+    "card": {
+     "type": "limit",
+     "text": "It only boils water, so it will not replace a coffee maker for someone who wants brewed coffee at the push of a button."
+    }
+   },
+   {
+    "photo": "photo-1570222094114-d054a817e56b",
+    "chapter": "#2 Cuisinart 14-Cup Coffee Maker",
+    "focus": [
+     0.55,
+     0.5
+    ],
+    "say": "Number two: the Cuisinart PerfecTemp fourteen cup programmable coffee maker. This is for the first one up in the morning, and for homes where the coffee pot is never empty.",
+    "card": {
+     "type": "number",
+     "n": 2,
+     "asin": "B00MVWGQX0"
+    }
+   },
+   {
+    "photo": "photo-1570222094114-d054a817e56b",
+    "focus": [
+     0.4,
+     0.45
+    ],
+    "say": "She can set it the night before and wake up to fresh coffee. It brews hotter than many basic machines, and the fourteen cup carafe covers the whole family or a holiday brunch.",
+    "card": {
+     "type": "points",
+     "items": [
+      "14-cup glass carafe",
+      "Programmable brewing",
+      "PerfecTemp hotter brewing"
+     ]
+    }
+   },
+   {
+    "photo": "photo-1570222094114-d054a817e56b",
+    "focus": [
+     0.65,
+     0.55
+    ],
+    "say": "Keep in mind: fourteen cups is more than a solo coffee drinker needs. It shines in busy households and on big mornings.",
+    "card": {
+     "type": "limit",
+     "text": "A 14-cup drip machine is more than a solo coffee drinker needs; it shines for families and big mornings."
+    }
+   },
+   {
+    "photo": "photo-1758565810987-ca8d617ea7be",
+    "chapter": "#1 KitchenAid Artisan Stand Mixer",
+    "focus": [
+     0.55,
+     0.5
+    ],
+    "say": "And number one: the KitchenAid Artisan five quart tilt-head stand mixer. If she bakes bread, cookies or cakes, this is the gift most bakers dream about.",
+    "card": {
+     "type": "number",
+     "n": 1,
+     "asin": "B00007G309"
+    }
+   },
+   {
+    "photo": "photo-1758565810987-ca8d617ea7be",
+    "focus": [
+     0.4,
+     0.45
+    ],
+    "say": "The five quart steel bowl handles a double batch of cookie dough, the tilt head makes adding ingredients easy, and ten speeds go from slow folding to whipped cream. It also works with KitchenAid attachments, like a pasta roller, so it grows with her cooking.",
+    "card": {
+     "type": "points",
+     "items": [
+      "5-quart stainless steel bowl",
+      "Tilt-head design for easy bowl access",
+      "10 speeds, works with KitchenAid attachments"
+     ]
+    }
+   },
+   {
+    "photo": "photo-1638792958866-9b3f787ec709",
+    "focus": [
+     0.65,
+     0.55
+    ],
+    "say": "Keep in mind: it's a full-size, heavy machine, so it needs a permanent spot on the counter. If she only bakes a few times a year, a simple hand mixer is the smarter, smaller gift.",
+    "card": {
+     "type": "limit",
+     "text": "It is a full-size stand mixer, so it needs a spot on the counter or a strong shelf. Best for people who bake often."
+    }
+   },
+   {
+    "photo": "photo-1766746842414-e7a999ca83ce",
+    "chapter": "Which gift fits her",
+    "focus": [
+     0.6,
+     0.5
+    ],
+    "say": "Quick recap, to match the gift to how she cooks. For a baker, the stand mixer. For the first one up in the morning, the coffee maker or the kettle. If she makes soups and sauces, the hand blender. And for busy weeknights, the slow cooker.",
+    "card": {
+     "type": "points",
+     "items": [
+      "Baker: the stand mixer",
+      "Early riser: coffee maker or kettle",
+      "Soups and sauces: hand blender",
+      "Busy weeknights: slow cooker"
+     ],
+     "head": "Which gift fits her?"
+    }
+   },
+   {
+    "photo": "photo-1618849055082-7dadebf017b6",
+    "focus": [
+     0.7,
+     0.4
+    ],
+    "say": "One tip before you order: Amazon holiday shipping dates change by item and by address, so check the delivery date on the product page."
+   },
+   {
+    "photo": "photo-1758565810987-ca8d617ea7be",
+    "chapter": "Our verdict",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "say": "Our verdict: for a big gift, the KitchenAid stand mixer is the one. For something she will use every single morning, pick the Cuisinart coffee maker or the Cosori kettle.",
+    "card": {
+     "type": "verdict",
+     "text": "Big gift: KitchenAid Artisan stand mixer. Everyday gift: Cuisinart coffee maker or Cosori kettle."
+    }
+   },
+   {
+    "photo": "photo-1570222094114-d054a817e56b",
+    "focus": [
+     0.6,
+     0.5
+    ],
+    "say": "Links for all five gifts are in the description, along with our full written guide. If this helped, subscribe for a new home find every day. Happy holidays!",
+    "card": {
+     "type": "cta",
+     "text": "Links for all five gifts are in the description, plus our full written guide."
+    }
+   }
+  ]
  }
 ]
