@@ -182,7 +182,7 @@ def render_story(prod, e, slug):
     t = 0.0
     for i, s in enumerate(scenes):
         vp = tmp / f"vo{i}.mp3"
-        s["vo"] = vp if tts(s["say"], vp) else None
+        s["vo"] = vp if tts(s["say"], vp, e.get("voice"), e.get("rate")) else None
         vd = dur_of(vp) if s["vo"] else 0.36 * len(s["say"].split()) + 0.4
         s["vd"] = vd
         s["dur"] = max(2.6, vd + (1.4 if s.get("cta") else 0.45))
@@ -243,7 +243,8 @@ def render_story(prod, e, slug):
         sys.exit("ffmpeg failed")
 
     # audio: upbeat music ducked under the voice lines
-    music = tmp / "m.wav"; upbeat_music(music, total + 0.3, seed=sum(map(ord, slug)) % 4)
+    music = tmp / "m.wav"; upbeat_music(music, total + 0.3, bpm=int(e.get("bpm", 112)),
+                                          seed=int(e.get("music_seed", sum(map(ord, slug)) % 4)))
     inputs, filt, labels, k = ["-i", str(silent), "-i", str(music)], [], [], 2
     for i, s in enumerate(scenes):
         if not s["vo"]:
