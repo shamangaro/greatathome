@@ -4,11 +4,12 @@
     "base": "https://shamangaro.github.io/greatathome/",
     "tag": "hausrecipes-20",
     "pinterest": "https://www.pinterest.com/GreatAtHome",
-    "updated": "2026-11-29",
+    "updated": "2026-11-30",
     "gsc": "",
     "bing": "",
     "pinterest_verify": "",
-    "indexnow": "b10efe4746b66daaec929e5c1e3e06f2"
+    "indexnow": "b10efe4746b66daaec929e5c1e3e06f2",
+    "pod": "B00007G309"
   },
   "categories": [
     {
@@ -1099,6 +1100,44 @@
       "bsr": "#1 in Patio Furniture & Accessories",
       "bought_past_month": null,
       "checked": "2026-11-29"
+    },
+    {
+      "cat": "kitchen",
+      "asin": "B000N4WN08",
+      "name": "Lodge Essential Enamel Cast Iron Dutch Oven, 6 Quart",
+      "short": "A heavy enameled cast iron pot for soups, stews, braises and no-knead bread, from stovetop to oven to table.",
+      "points": [
+        "6-quart enameled cast iron pot with lid",
+        "Goes from stovetop to oven",
+        "Enamel interior, no seasoning needed"
+      ],
+      "best": "Cozy soups, stews and home-baked bread",
+      "photo": "photo-1766746842414-e7a999ca83ce",
+      "alt": "Black cast iron Dutch oven with lid on a stovetop",
+      "score": 9.2,
+      "badge": "Gift pick",
+      "bsr": "Amazon best seller per third-party sources (rank not re-verified 30/11)",
+      "bought_past_month": null,
+      "checked": "2026-11-30"
+    },
+    {
+      "cat": "kitchen",
+      "asin": "B07JVD78TT",
+      "name": "Breville Bambino Plus Espresso Machine (BES500BSS)",
+      "short": "A compact home espresso machine that heats up fast and froths milk automatically for lattes and cappuccinos.",
+      "points": [
+        "Fast heat-up for quick morning shots",
+        "Automatic steam wand for milk froth",
+        "Compact footprint for small counters"
+      ],
+      "best": "Coffee lovers who want cafe drinks at home",
+      "photo": "photo-1531937465322-9909ce13f8ca",
+      "alt": "Silver espresso machine on a counter",
+      "score": 9.3,
+      "badge": "Gift pick",
+      "bsr": "Popular best seller per third-party sources (rank not re-verified 30/11)",
+      "bought_past_month": null,
+      "checked": "2026-11-30"
     }
   ],
   "guides": [
