@@ -2,14 +2,16 @@
  "amazon_by_asin": {},
  "day": "20261130",
  "pages": {
-  "p-home": 1
+  "p-home": 1,
+  "p-home_improvement": 1
  },
- "read_at": "2026-11-30T01:47:49Z",
+ "read_at": "2026-11-30T04:31:23Z",
  "sources": {
-  "s-direct": 1
+  "s-direct": 1,
+  "s-pinterest": 1
  },
  "totals": {
-  "u": 1,
-  "v": 1
+  "u": 2,
+  "v": 2
  }
 }
