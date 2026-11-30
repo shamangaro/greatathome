@@ -1,9 +1,9 @@
 name: Daily site stats
-# Free: reads the anonymous visit counters (yesterday + today, UTC) and commits _stats/<day>.json.
+# Free, hourly: reads the anonymous visit counters (yesterday + today, UTC) and commits _stats/<day>.json.
 # Agent 8 reads these files at 21:13 Casablanca.
 on:
   schedule:
-    - cron: "3 20 * * *"
+    - cron: "11 * * * *"
     - cron: "7 1 * * *"
   workflow_dispatch:
 permissions:
