@@ -204,9 +204,9 @@ def voice_lines(hook, prod, cta_voice):
             (S1 + S2 + 0.25, S3 - 0.5, cta_voice)]
 
 
-def tts(text, path):
+def tts(text, path, voice=None, rate=None):
     try:
-        r = subprocess.run(["edge-tts", "--voice", VOICE, "--rate", "+8%", "--text", text, "--write-media", str(path)],
+        r = subprocess.run(["edge-tts", "--voice", voice or VOICE, "--rate", rate or "+8%", "--text", text, "--write-media", str(path)],
                            capture_output=True, timeout=60)
         return r.returncode == 0 and path.exists() and path.stat().st_size > 1000
     except Exception:
