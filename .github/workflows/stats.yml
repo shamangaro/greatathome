@@ -1,10 +1,10 @@
-name: Daily site stats
-# Free, hourly: reads the anonymous visit counters (yesterday + today, UTC) and commits _stats/<day>.json.
-# Agent 8 reads these files at 21:13 Casablanca.
+name: Weekly site stats
+# Free, once a week (Sunday 19:07 UTC, before Agent 8's weekly review at 19:43 Casablanca):
+# reads the anonymous visit counters for the last 8 UTC days and commits _stats/<day>.json.
+# Can also be started by hand (workflow_dispatch).
 on:
   schedule:
-    - cron: "11 * * * *"
-    - cron: "7 1 * * *"
+    - cron: "7 19 * * 0"
   workflow_dispatch:
 permissions:
   contents: write
@@ -14,7 +14,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python3 _src/stats_pull.py $(date -u -d yesterday +%Y%m%d) $(date -u +%Y%m%d)
+      - run: python3 _src/stats_pull.py $(for i in 7 6 5 4 3 2 1 0; do date -u -d "$i days ago" +%Y%m%d; done)
       - run: python3 _src/yt_pull.py || true
       - name: Commit stats
         run: |
@@ -22,5 +22,5 @@ jobs:
           if git diff --cached --quiet; then echo "no change"; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Daily site stats"
+          git commit -m "Weekly site stats"
           for i in 1 2 3; do git pull --rebase -q origin main && git push origin HEAD:main && break; sleep 5; done
