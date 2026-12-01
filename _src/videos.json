@@ -615,5 +615,184 @@
   ],
   "cta_photo": "photo-1724026822916-3da5df1260f8",
   "cta_say": "Tap our channel name for the link. Follow for more home finds!"
+ },
+ {
+  "slug": "dual-vs-single-basket-air-fryer-2026",
+  "asin": "B0B15Q3HCQ",
+  "style": "list",
+  "format": "X vs Y comparison",
+  "title": "Dual Basket vs Single Basket Air Fryer: Ninja DualZone vs Cosori TurboBlaze",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "+0%",
+  "bpm": 104,
+  "music_seed": 3,
+  "scenes": [
+   {
+    "photo": "photo-1712302741063-ef5451faaa1e",
+    "chapter": "Intro",
+    "say": "Dual basket or single basket? If you are buying an air fryer this season, this is the first choice you have to make. Today we put two popular best-sellers side by side, so you can pick the right one for your kitchen in a few minutes.",
+    "card": {
+     "type": "title",
+     "text": "Dual Basket vs Single Basket Air Fryer",
+     "sub": "Ninja DualZone vs Cosori TurboBlaze"
+    }
+   },
+   {
+    "photo": "photo-1774074645537-f72f70d40d12",
+    "say": "On one side, the Ninja Foodi DualZone, a ten-quart machine with two baskets. On the other, the Cosori TurboBlaze, a six-quart single basket. Both are great. They are just great for different people."
+   },
+   {
+    "photo": "photo-1753091122032-ddfb454849cc",
+    "chapter": "How to choose",
+    "say": "Before we compare, ask yourself three quick questions. How many people do you usually cook for? Do you often cook a main and a side at the same time? And how much counter space can you really give up?",
+    "card": {
+     "type": "points",
+     "head": "Ask yourself",
+     "items": [
+      "How many people you cook for",
+      "Main and side at the same time?",
+      "How much counter space you have"
+     ]
+    }
+   },
+   {
+    "photo": "photo-1715733448307-9a5010aaafbb",
+    "say": "Keep your answers in mind. By the end of this video, they will point you straight to one of these two machines."
+   },
+   {
+    "photo": "photo-1712302741063-ef5451faaa1e",
+    "chapter": "A: Ninja Foodi DualZone 10 Qt",
+    "say": "Option A: the Ninja Foodi DualZone, ten quarts. Its big idea is two independent baskets, so you can cook two different foods, at two different settings, at the same time.",
+    "card": {
+     "type": "number",
+     "n": 1,
+     "label": "A",
+     "asin": "B0B15Q3HCQ"
+    }
+   },
+   {
+    "photo": "photo-1712302741063-ef5451faaa1e",
+    "focus": [
+     0.6,
+     0.5
+    ],
+    "say": "It has six cooking functions, and a feature called Smart Finish, which syncs both baskets so they finish together. Chicken in one basket, fries in the other, and everything is hot at the same moment.",
+    "card": {
+     "type": "points",
+     "head": "Why people like it",
+     "items": [
+      "10 quarts, two independent baskets",
+      "6 cooking functions",
+      "Smart Finish: both baskets finish together"
+     ]
+    }
+   },
+   {
+    "photo": "photo-1766746842414-e7a999ca83ce",
+    "say": "The honest limit: a ten-quart, two-basket air fryer takes up real counter space. In a small kitchen or an apartment, measure your counter before you buy.",
+    "card": {
+     "type": "limit",
+     "head": "Keep in mind",
+     "text": "Takes up real counter space in a small kitchen"
+    }
+   },
+   {
+    "photo": "photo-1774074645537-f72f70d40d12",
+    "chapter": "B: Cosori TurboBlaze 6 Qt",
+    "say": "Option B: the Cosori TurboBlaze, six quarts. This one is all about quick, simple weeknight dinners with one basket.",
+    "card": {
+     "type": "number",
+     "n": 2,
+     "label": "B",
+     "asin": "B0C33CHG99"
+    }
+   },
+   {
+    "photo": "photo-1774074645537-f72f70d40d12",
+    "focus": [
+     0.6,
+     0.5
+    ],
+    "say": "It has nine functions and a wide temperature range, from ninety to four hundred fifty degrees Fahrenheit. The basket has a PFAS-free ceramic coating, and it is dishwasher safe, so cleanup is easy.",
+    "card": {
+     "type": "points",
+     "head": "Why people like it",
+     "items": [
+      "9 functions, 90 to 450°F",
+      "PFAS-free ceramic coating",
+      "Dishwasher-safe basket"
+     ]
+    }
+   },
+   {
+    "photo": "photo-1618849055082-7dadebf017b6",
+    "say": "The honest limit: one basket means one food at a time. For a big family, or a main and a side together, you may need to cook in batches.",
+    "card": {
+     "type": "limit",
+     "head": "Keep in mind",
+     "text": "One basket: one food at a time, batches for big families"
+    }
+   },
+   {
+    "photo": "photo-1753091122032-ddfb454849cc",
+    "chapter": "Head to head",
+    "say": "Now, head to head. Capacity: the Ninja wins, with ten quarts against six. Cooking two foods at once: the Ninja again, thanks to its two baskets and Smart Finish.",
+    "card": {
+     "type": "points",
+     "head": "Head to head",
+     "items": [
+      "Capacity: Ninja (10 qt vs 6 qt)",
+      "Two foods at once: Ninja",
+      "Small counters: Cosori",
+      "Easy cleanup: Cosori"
+     ]
+    }
+   },
+   {
+    "photo": "photo-1715733448307-9a5010aaafbb",
+    "say": "Small counters: the Cosori, because a single six-quart basket is more compact. Range of settings and easy cleanup: also the Cosori, with nine functions and a dishwasher-safe, PFAS-free basket."
+   },
+   {
+    "photo": "photo-1712302741063-ef5451faaa1e",
+    "chapter": "Who should buy which",
+    "say": "So who should buy which? Choose the Ninja DualZone if you cook for a family, and you want the main and the side ready at the same time.",
+    "card": {
+     "type": "verdict",
+     "head": "Pick the Ninja if",
+     "items": [
+      "You cook for a family",
+      "You want main and side together"
+     ]
+    }
+   },
+   {
+    "photo": "photo-1774074645537-f72f70d40d12",
+    "say": "Choose the Cosori TurboBlaze if you cook for one to three people, you want quick weeknight dinners, and you care about easy cleanup and saving counter space.",
+    "card": {
+     "type": "verdict",
+     "head": "Pick the Cosori if",
+     "items": [
+      "You cook for 1 to 3 people",
+      "Quick weeknight dinners",
+      "Easy cleanup, less counter space"
+     ]
+    }
+   },
+   {
+    "photo": "photo-1766746842414-e7a999ca83ce",
+    "chapter": "Verdict",
+    "say": "Our verdict: there is no wrong choice here, only the wrong size for your kitchen. Big household, go dual basket. Small household or small kitchen, go single basket. Both are popular best-sellers we feature on GreatAtHome."
+   },
+   {
+    "photo": "photo-1618849055082-7dadebf017b6",
+    "chapter": "Links",
+    "say": "Links to both air fryers, and our full guides, are in the description. If this helped, subscribe for more honest home picks. Thanks for watching.",
+    "card": {
+     "type": "cta",
+     "head": "Links in the description",
+     "text": "GreatAtHome: honest picks for your home"
+    }
+   }
+  ]
  }
 ]

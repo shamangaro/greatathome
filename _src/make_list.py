@@ -72,7 +72,7 @@ def card_layer(card, P, title):
     elif t == "number":
         p = P[card["asin"]]
         nf = font(SERIF, 230)
-        mv.text_shadow(d, (x - 6, 150), f"#{card['n']}", nf, fill=BRASS)
+        mv.text_shadow(d, (x - 6, 150), card.get("label", f"#{card['n']}"), nf, fill=BRASS)
         y = 430
         for ln in wrap(d, p["name"], font(SERIF, 64), maxw)[:3]:
             mv.text_shadow(d, (x, y), ln, font(SERIF, 64)); y += 76
