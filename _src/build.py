@@ -37,20 +37,20 @@ header.top .wrap{display:flex;align-items:center;justify-content:space-between;h
 h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;letter-spacing:-.01em;line-height:1.15}
 .hero{padding-top:56px;padding-bottom:8px}
 .hero h1{font-size:clamp(2.3rem,6vw,4.2rem);max-width:18ch}
-.hero h1.ht{position:relative;overflow:hidden;padding:0 0 .12em}
+.hero h1.ht{position:relative;overflow:hidden;padding:0 0 .3em}
 .ht .ht-t{display:block}
 .ht .cart,.ht .puff{display:none}
 @media (prefers-reduced-motion:no-preference){
 .ht .ht-t{animation:htReveal 1.6s linear .3s both}
-.ht .cart{display:block;position:absolute;left:-1.2em;bottom:.08em;width:1.1em;height:.95em;color:#E2725B;animation:htDrive 1.6s linear .3s both,htFade .35s ease-in 1.9s forwards;pointer-events:none}
-.ht .cart svg{width:100%;height:100%;display:block;animation:htBump .16s ease-in-out .3s 10 alternate}
-.ht .puff{display:block;position:absolute;bottom:.06em;left:var(--x);width:.6em;height:.6em;border-radius:50%;background:radial-gradient(circle at 40% 40%,rgba(140,128,116,.7),rgba(140,128,116,.25) 45%,rgba(140,128,116,0) 70%);opacity:0;animation:htPuff 1.4s ease-out var(--d) forwards;pointer-events:none}
+.ht .cart{display:block;position:absolute;left:-1.9em;bottom:.02em;width:1.75em;height:1.63em;color:#E2725B;animation:htDrive 1.6s linear .3s both,htFade .35s ease-in 1.9s forwards;pointer-events:none}
+.ht .cart svg{width:100%;height:100%;display:block;overflow:visible;animation:htBump .16s ease-in-out .3s 10 alternate}
+.ht .puff{display:block;position:absolute;bottom:.06em;left:var(--x);width:.95em;height:.95em;border-radius:50%;background:radial-gradient(circle at 40% 40%,rgba(140,128,116,.7),rgba(140,128,116,.25) 45%,rgba(140,128,116,0) 70%);opacity:0;animation:htPuff 1.4s ease-out var(--d) forwards;pointer-events:none}
 }
 @keyframes htReveal{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
-@keyframes htDrive{from{left:-1.2em}to{left:100%}}
+@keyframes htDrive{from{left:-1.9em}to{left:100%}}
 @keyframes htFade{to{opacity:0}}
-@keyframes htBump{from{transform:translateY(0) rotate(0)}to{transform:translateY(-.04em) rotate(-3deg)}}
-@keyframes htPuff{0%{opacity:0;transform:translate(0,0) scale(.3)}25%{opacity:.9}100%{opacity:0;transform:translate(-.35em,-.45em) scale(2.6)}}
+@keyframes htBump{from{transform:translateY(0) rotate(0)}to{transform:translateY(-.06em) rotate(-3deg)}}
+@keyframes htPuff{0%{opacity:0;transform:translate(0,0) scale(.3)}25%{opacity:.9}100%{opacity:0;transform:translate(-.5em,-.7em) scale(2.6)}}
 .hero p.lede{font-size:1.15rem;color:var(--soft);max-width:56ch;margin-top:18px}
 .shelf{position:relative;margin-top:38px;padding-bottom:18px}
 .shelf::after{content:"";position:absolute;left:-8px;right:-8px;bottom:0;height:14px;background:linear-gradient(var(--wood),#9C7148);border-radius:3px;box-shadow:0 10px 18px -10px rgba(60,40,20,.55)}
@@ -358,7 +358,7 @@ pod_html = f"""<section class="pod" aria-labelledby="pod-h"><div class="ph"><img
 cat_tiles = "".join(f'<a href="{{R}}{c["slug"]}/"><img src="{img(ps[0]["photo"],480,360)}" alt="" width="480" height="360" loading="lazy" decoding="async"><span>{e(c["name"])}<small>{len(ps)} picks</small></span></a>'
                     for c in CATS for ps in [[p for p in PRODS if p["cat"] == c["slug"]]] if ps)
 home = f"""<section class="hero wrap">
-<h1 class="ht"><span class="ht-t">Things that make home a little easier.</span><span class="puff" style="--x:0%;--d:0.47s"></span><span class="puff" style="--x:8%;--d:0.59s"></span><span class="puff" style="--x:16%;--d:0.70s"></span><span class="puff" style="--x:24%;--d:0.81s"></span><span class="puff" style="--x:32%;--d:0.93s"></span><span class="puff" style="--x:40%;--d:1.04s"></span><span class="puff" style="--x:48%;--d:1.16s"></span><span class="puff" style="--x:56%;--d:1.27s"></span><span class="puff" style="--x:64%;--d:1.39s"></span><span class="puff" style="--x:72%;--d:1.50s"></span><span class="puff" style="--x:80%;--d:1.61s"></span><span class="puff" style="--x:88%;--d:1.73s"></span><span class="cart" aria-hidden="true"><svg viewBox="0 0 48 40" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4h7l5 22h24l5-16H12"/><path d="M16 15h24M18 21h19" stroke-width="2.5" opacity=".6"/><circle cx="18" cy="34" r="3.5" fill="currentColor"/><circle cx="34" cy="34" r="3.5" fill="currentColor"/></svg></span></h1>
+<h1 class="ht"><span class="ht-t">Things that make home a little easier.</span><span class="puff" style="--x:0%;--d:0.47s"></span><span class="puff" style="--x:8%;--d:0.59s"></span><span class="puff" style="--x:16%;--d:0.70s"></span><span class="puff" style="--x:24%;--d:0.81s"></span><span class="puff" style="--x:32%;--d:0.93s"></span><span class="puff" style="--x:40%;--d:1.04s"></span><span class="puff" style="--x:48%;--d:1.16s"></span><span class="puff" style="--x:56%;--d:1.27s"></span><span class="puff" style="--x:64%;--d:1.39s"></span><span class="puff" style="--x:72%;--d:1.50s"></span><span class="puff" style="--x:80%;--d:1.61s"></span><span class="puff" style="--x:88%;--d:1.73s"></span><span class="cart" aria-hidden="true"><svg viewBox="0 -6 60 56"><g transform="translate(34 16) scale(1.4) translate(-34 -16)"><rect x="16" y="4" width="13" height="12" rx="1.5" fill="#C89B6D"/><path d="M16 9h13" stroke="#A97D50" stroke-width="1.6"/><rect x="30.5" y="0" width="6" height="16" rx="2" fill="#4F9D69"/><rect x="32" y="-2" width="3" height="4" rx="1" fill="#3B7A51"/><path d="M37 16c0-6 3-10 7-10s6 4 6 10z" fill="#F2E3C6"/><path d="M41 7c-1-3 1-5 3-5" stroke="#7FB24A" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="51.5" cy="12" r="4" fill="#D9463A"/><path d="M51.5 8c0-2 1-3 2-3" stroke="#3B7A51" stroke-width="1.4" fill="none"/></g><path d="M12 14h44l-6 20H17z" fill="#E2725B" fill-opacity=".22"/><g fill="none" stroke="#E2725B" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5h7l8 29h33l6-20H12"/><path d="M15 21h38M16 27.5h35" stroke-width="2" opacity=".7"/><path d="M17 34l-2 5h34"/></g><circle cx="19" cy="44" r="4" fill="#22252A"/><circle cx="45" cy="44" r="4" fill="#22252A"/><circle cx="19" cy="44" r="1.5" fill="#fff"/><circle cx="45" cy="44" r="1.5" fill="#fff"/></svg></span></h1>
 <p class="lede">We read the Amazon best-seller and trending lists every week and keep only the popular, highly rated products that fix a real problem at home.</p>
 <ul class="trust"><li><b>Best sellers only</b>Thousands bought every month</li><li><b>Checked weekly</b>Products that drop are removed</li><li><b>Our own score</b><a href="{{R}}about/">How we pick</a></li><li><b>No sponsored spots</b>Nobody pays to be listed</li></ul>
 {pod_html}
