@@ -37,20 +37,20 @@ header.top .wrap{display:flex;align-items:center;justify-content:space-between;h
 h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;letter-spacing:-.01em;line-height:1.15}
 .hero{padding-top:56px;padding-bottom:8px}
 .hero h1{font-size:clamp(2.3rem,6vw,4.2rem);max-width:18ch}
-.hero h1.ht{position:relative;overflow:hidden;padding:0 0 .3em}
+.hero{overflow-x:clip}.hero h1.ht{position:relative;padding:.2em 0 .35em}
 .ht .ht-t{display:block}
 .ht .cart,.ht .puff{display:none}
 @media (prefers-reduced-motion:no-preference){
 .ht .ht-t{animation:htReveal 1.6s linear .3s both}
-.ht .cart{display:block;position:absolute;left:-1.9em;bottom:.02em;width:1.75em;height:1.63em;color:#E2725B;animation:htDrive 1.6s linear .3s both,htFade .35s ease-in 1.9s forwards;pointer-events:none}
+.ht .cart{display:block;position:absolute;left:-2.9em;bottom:0;width:2.6em;height:2.4em;color:#E2725B;animation:htDrive 1.6s linear .3s both,htFade .35s ease-in 1.9s forwards;pointer-events:none}
 .ht .cart svg{width:100%;height:100%;display:block;overflow:visible;animation:htBump .16s ease-in-out .3s 10 alternate}
-.ht .puff{display:block;position:absolute;bottom:.06em;left:var(--x);width:.95em;height:.95em;border-radius:50%;background:radial-gradient(circle at 40% 40%,rgba(140,128,116,.7),rgba(140,128,116,.25) 45%,rgba(140,128,116,0) 70%);opacity:0;animation:htPuff 1.4s ease-out var(--d) forwards;pointer-events:none}
+.ht .puff{display:block;position:absolute;bottom:.06em;left:var(--x);width:1.5em;height:1.5em;border-radius:50%;background:radial-gradient(circle at 40% 40%,rgba(140,128,116,.7),rgba(140,128,116,.25) 45%,rgba(140,128,116,0) 70%);opacity:0;animation:htPuff 1.4s ease-out var(--d) forwards;pointer-events:none}
 }
 @keyframes htReveal{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
-@keyframes htDrive{from{left:-1.9em}to{left:100%}}
+@keyframes htDrive{from{left:-2.9em}to{left:100%}}
 @keyframes htFade{to{opacity:0}}
 @keyframes htBump{from{transform:translateY(0) rotate(0)}to{transform:translateY(-.06em) rotate(-3deg)}}
-@keyframes htPuff{0%{opacity:0;transform:translate(0,0) scale(.3)}25%{opacity:.9}100%{opacity:0;transform:translate(-.5em,-.7em) scale(2.6)}}
+@keyframes htPuff{0%{opacity:0;transform:translate(0,0) scale(.3)}25%{opacity:.9}100%{opacity:0;transform:translate(-.8em,-1em) scale(2.4)}}
 .hero p.lede{font-size:1.15rem;color:var(--soft);max-width:56ch;margin-top:18px}
 .shelf{position:relative;margin-top:38px;padding-bottom:18px}
 .shelf::after{content:"";position:absolute;left:-8px;right:-8px;bottom:0;height:14px;background:linear-gradient(var(--wood),#9C7148);border-radius:3px;box-shadow:0 10px 18px -10px rgba(60,40,20,.55)}
@@ -192,6 +192,8 @@ table.cmp td .btn{width:auto;padding:8px 14px;font-size:.82rem}
 .why b{color:var(--ink)}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.cats img{transition:none}}
 """
+import hashlib
+CSS_V = hashlib.md5(CSS.encode()).hexdigest()[:8]
 
 LOGO = '<svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true"><path d="M8 30 32 10l24 20" fill="none" stroke="#E2725B" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M18 30v20a4 4 0 0 0 4 4h20a4 4 0 0 0 4-4V30" fill="none" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/><circle cx="32" cy="41" r="4.5" fill="#E2725B"/></svg>'
 FAVICON = '<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#E2725B"/><path d="M12 32 32 15l20 17" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 31v16a3 3 0 0 0 3 3h18a3 3 0 0 0 3-3V31" fill="none" stroke="#fff" stroke-width="7" stroke-linejoin="round"/><circle cx="32" cy="40" r="4" fill="#fff"/></svg>'
@@ -253,7 +255,7 @@ def page(path, title, desc, body, active="", schema=None, depth=0, og_image=None
 <link rel="preconnect" href="https://images.unsplash.com">
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Outfit:wght@700&family=Young+Serif&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Outfit:wght@700&family=Young+Serif&display=swap" rel="stylesheet"></noscript>
-<link rel="stylesheet" href="{R}style.css">
+<link rel="stylesheet" href="{R}style.css?v={CSS_V}">
 {ld}
 </head>
 <body>
