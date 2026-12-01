@@ -794,5 +794,175 @@
     }
    }
   ]
+ },
+ {
+  "slug": "espresso-machine-beginner-mistakes-story",
+  "asin": "B07JVD78TT",
+  "style": "story",
+  "format": "3 mistakes",
+  "voice": "en-US-AriaNeural",
+  "rate": "+4%",
+  "bpm": 118,
+  "music_seed": 1,
+  "scenes": [
+   {
+    "photo": "photo-1531937465322-9909ce13f8ca",
+    "say": "First espresso machine as a gift? Avoid these three mistakes."
+   },
+   {
+    "photo": "photo-1753091122032-ddfb454849cc",
+    "say": "Mistake one: forgetting the coffee. You need a grinder, or pre-ground espresso."
+   },
+   {
+    "photo": "photo-1531937465322-9909ce13f8ca",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "say": "Mistake two: a pro machine for a beginner. The Breville Bambino Plus heats fast and froths milk for you."
+   },
+   {
+    "photo": "photo-1570222094114-d054a817e56b",
+    "say": "Lattes at home, no barista skills needed."
+   },
+   {
+    "photo": "photo-1531937465322-9909ce13f8ca",
+    "focus": [
+     0.6,
+     0.6
+    ],
+    "say": "Mistake three: ignoring the counter. This one is compact."
+   },
+   {
+    "photo": "photo-1753091122032-ddfb454849cc",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "say": "Honest note: the drip tray is small and fills fast. Not for espresso purists."
+   },
+   {
+    "photo": "photo-1531937465322-9909ce13f8ca",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "say": "For a coffee lover who wants cafe drinks at home, a great pick."
+   }
+  ],
+  "cta_photo": "photo-1531937465322-9909ce13f8ca",
+  "cta_say": "Tap our channel name for the link. Follow for more home finds!"
+ },
+ {
+  "slug": "dutch-oven-one-pot-gift-story",
+  "asin": "B000N4WN08",
+  "style": "story",
+  "format": "problem story",
+  "voice": "en-US-GuyNeural",
+  "rate": "-2%",
+  "bpm": 88,
+  "music_seed": 2,
+  "scenes": [
+   {
+    "photo": "photo-1715733448307-9a5010aaafbb",
+    "say": "She loves to cook, but her kitchen is full of pots that each do one job."
+   },
+   {
+    "photo": "photo-1766746842414-e7a999ca83ce",
+    "say": "This is the one pot that does soup, stew, and even no-knead bread."
+   },
+   {
+    "photo": "photo-1766746842414-e7a999ca83ce",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "say": "The Lodge Essential enamel Dutch oven. Six quarts of heavy cast iron, with a lid."
+   },
+   {
+    "photo": "photo-1618849055082-7dadebf017b6",
+    "say": "Brown the meat on the stove, then move the whole pot into the oven."
+   },
+   {
+    "photo": "photo-1766746842414-e7a999ca83ce",
+    "focus": [
+     0.6,
+     0.6
+    ],
+    "say": "The enamel inside means no seasoning, and it goes straight to the table."
+   },
+   {
+    "photo": "photo-1715733448307-9a5010aaafbb",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "say": "Honest note: cast iron is heavy, so lifting a full pot takes two hands."
+   },
+   {
+    "photo": "photo-1766746842414-e7a999ca83ce",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "say": "For cozy winter cooking, it's a gift she'll use for years."
+   }
+  ],
+  "cta_photo": "photo-1766746842414-e7a999ca83ce",
+  "cta_say": "Tap our channel name for the link. Follow for more home finds!"
+ },
+ {
+  "slug": "orthopedic-dog-bed-older-dog-story",
+  "asin": "B089RGDQBB",
+  "style": "story",
+  "format": "before/after",
+  "voice": "en-US-JennyNeural",
+  "rate": "+0%",
+  "bpm": 96,
+  "music_seed": 3,
+  "scenes": [
+   {
+    "photo": "photo-1618307987789-79e5930f902e",
+    "say": "Before: an older dog who turns and turns, and just can't get comfortable."
+   },
+   {
+    "photo": "photo-1581888227599-779811939961",
+    "say": "Thin flat beds give big and senior dogs almost no support."
+   },
+   {
+    "photo": "photo-1779247751222-34671afa1be5",
+    "say": "After: the Bedsure orthopedic dog sofa bed."
+   },
+   {
+    "photo": "photo-1779247751222-34671afa1be5",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "say": "Orthopedic support, with bolster sides to rest a tired head on."
+   },
+   {
+    "photo": "photo-1657414066378-12c1523b9701",
+    "say": "The cover comes off for the washing machine, and the lining is waterproof."
+   },
+   {
+    "photo": "photo-1581888227599-779811939961",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "say": "Honest note: measure your dog first. Big dogs that sprawl may need the next size up."
+   },
+   {
+    "photo": "photo-1779247751222-34671afa1be5",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "say": "For large and senior dogs, it's an easy upgrade."
+   }
+  ],
+  "cta_photo": "photo-1779247751222-34671afa1be5",
+  "cta_say": "Tap our channel name for the link. Follow for more home finds!"
  }
 ]
