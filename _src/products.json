@@ -4,12 +4,12 @@
     "base": "https://shamangaro.github.io/greatathome/",
     "tag": "hausrecipes-20",
     "pinterest": "https://www.pinterest.com/GreatAtHome",
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "gsc": "",
     "bing": "",
     "pinterest_verify": "",
     "indexnow": "b10efe4746b66daaec929e5c1e3e06f2",
-    "pod": "B00007G309"
+    "pod": "B07JVD78TT"
   },
   "categories": [
     {
@@ -1138,6 +1138,25 @@
       "bsr": "Popular best seller per third-party sources (rank not re-verified 30/11)",
       "bought_past_month": null,
       "checked": "2026-11-30"
+    },
+    {
+      "cat": "kitchen",
+      "asin": "B0D3VQ2YLG",
+      "name": "BlendJet 2 Portable Blender, 16 oz",
+      "short": "A cordless USB-C rechargeable blender that mixes smoothies and shakes right in the cup, at home, at work or at the gym.",
+      "points": [
+        "Cordless, USB-C rechargeable",
+        "Blends and serves in the same 16 oz jar",
+        "Self-cleaning with a little soap and water"
+      ],
+      "best": "Smoothie fans and a stocking-stuffer gift",
+      "photo": "photo-1573613442206-fbbc2a5c487f",
+      "alt": "Woman drinking a green smoothie from a single-serve portable blender outdoors",
+      "score": 8.6,
+      "badge": "Gift pick",
+      "bsr": "Popular gift per third-party sources (rank not re-verified 01/12)",
+      "bought_past_month": null,
+      "checked": "2026-12-01"
     }
   ],
   "guides": [
