@@ -4,12 +4,12 @@
     "base": "https://shamangaro.github.io/greatathome/",
     "tag": "hausrecipes-20",
     "pinterest": "https://www.pinterest.com/GreatAtHome",
-    "updated": "2026-12-01",
+    "updated": "2026-12-02",
     "gsc": "",
     "bing": "",
     "pinterest_verify": "",
     "indexnow": "b10efe4746b66daaec929e5c1e3e06f2",
-    "pod": "B07JVD78TT"
+    "pod": "B009VUHLHA"
   },
   "categories": [
     {
@@ -1157,6 +1157,44 @@
       "bsr": "Popular gift per third-party sources (rank not re-verified 01/12)",
       "bought_past_month": null,
       "checked": "2026-12-01"
+    },
+    {
+      "cat": "kitchen",
+      "asin": "B00006JSUB",
+      "name": "Lodge Pre-Seasoned Cast Iron Skillet, 12 Inch",
+      "short": "The classic cast iron pan that sears steaks, bakes cornbread and goes from stovetop to oven or campfire, and lasts for decades.",
+      "points": [
+        "Pre-seasoned and ready to use",
+        "Works on stovetop, in the oven and over a fire",
+        "Assist handle for easier lifting"
+      ],
+      "best": "A small gift for anyone who cooks",
+      "photo": "photo-1603038124597-2c5c207edf47",
+      "alt": "Black cast iron pan cooking over a fire",
+      "score": 9.1,
+      "badge": "Gift pick",
+      "bsr": "Long-time Amazon best seller per third-party sources (rank not re-verified 02/12)",
+      "bought_past_month": null,
+      "checked": "2026-12-02"
+    },
+    {
+      "cat": "kitchen",
+      "asin": "B0000YWF5E",
+      "name": "Chemex Classic Pour-Over Glass Coffeemaker, 6-Cup",
+      "short": "A simple glass pour-over brewer with a wood collar that makes clean, smooth coffee and looks good on any counter.",
+      "points": [
+        "Non-porous glass, no flavors left behind",
+        "Brews up to 6 cups",
+        "No electricity, no machine to clean"
+      ],
+      "best": "Coffee lovers and a small gift",
+      "photo": "photo-1574359172160-c7ae4fadcacc",
+      "alt": "Clear glass pour-over coffee decanter filled with coffee",
+      "score": 8.8,
+      "badge": "Gift pick",
+      "bsr": "Popular pour-over brewer per third-party sources (rank not re-verified 02/12)",
+      "bought_past_month": null,
+      "checked": "2026-12-02"
     }
   ],
   "guides": [
