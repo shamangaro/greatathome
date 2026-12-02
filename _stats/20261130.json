@@ -1,17 +1,29 @@
 {
- "amazon_by_asin": {},
+ "amazon_by_asin": {
+  "ax-B0FD4CF9WJ": 1
+ },
  "day": "20261130",
  "pages": {
-  "p-home": 1,
-  "p-home_improvement": 1
+  "p-furniture": 2,
+  "p-guides_best_cozy_home_gifts": 3,
+  "p-guides_best_gifts_for_home_cooks_who_hav": 6,
+  "p-guides_best_gifts_for_new_homeowners": 4,
+  "p-guides_best_home_and_yard_gifts_for_him": 2,
+  "p-guides_best_home_gifts_for_her": 3,
+  "p-guides_best_kitchen_gifts_for_mom": 10,
+  "p-home": 4,
+  "p-home_improvement": 1,
+  "p-kitchen": 1,
+  "p-organization": 3
  },
- "read_at": "2026-11-30T15:32:39Z",
+ "read_at": "2026-12-02T22:22:45Z",
  "sources": {
-  "s-direct": 1,
-  "s-pinterest": 1
+  "s-direct": 26,
+  "s-pinterest": 3
  },
  "totals": {
-  "u": 2,
-  "v": 2
+  "a": 1,
+  "u": 26,
+  "v": 35
  }
 }
