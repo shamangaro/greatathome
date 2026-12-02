@@ -964,5 +964,179 @@
   ],
   "cta_photo": "photo-1779247751222-34671afa1be5",
   "cta_say": "Tap our channel name for the link. Follow for more home finds!"
+ },
+ {
+  "slug": "hand-mixer-holiday-cookies-myth-story",
+  "asin": "B009VUHLHA",
+  "style": "story",
+  "format": "myth vs fact",
+  "voice": "en-US-EmmaNeural",
+  "rate": "+3%",
+  "bpm": 110,
+  "music_seed": 0,
+  "scenes": [
+   {
+    "photo": "photo-1638792958866-9b3f787ec709",
+    "say": "Myth: you need a big stand mixer to bake holiday cookies."
+   },
+   {
+    "photo": "photo-1758565810987-ca8d617ea7be",
+    "say": "Fact: for cookie dough and frosting, a hand mixer does the job."
+   },
+   {
+    "photo": "photo-1638792958866-9b3f787ec709",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "say": "The KitchenAid five-speed hand mixer has stainless turbo beaters."
+   },
+   {
+    "photo": "photo-1753091122032-ddfb454849cc",
+    "say": "And it tucks into a drawer in a small kitchen."
+   },
+   {
+    "photo": "photo-1638792958866-9b3f787ec709",
+    "focus": [
+     0.6,
+     0.6
+    ],
+    "say": "Honest fact: the speed control is sensitive, so go slowly."
+   },
+   {
+    "photo": "photo-1758565810987-ca8d617ea7be",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "say": "And heavy bread dough? That still needs a stand mixer."
+   },
+   {
+    "photo": "photo-1638792958866-9b3f787ec709",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "say": "For the holiday baker, it's an easy gift."
+   }
+  ],
+  "cta_photo": "photo-1638792958866-9b3f787ec709",
+  "cta_say": "Tap our channel name for the link. Follow for more home finds!"
+ },
+ {
+  "slug": "cast-iron-skillet-beginner-mistakes-story",
+  "asin": "B00006JSUB",
+  "style": "story",
+  "format": "3 mistakes",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+2%",
+  "bpm": 100,
+  "music_seed": 1,
+  "scenes": [
+   {
+    "photo": "photo-1603038124597-2c5c207edf47",
+    "say": "New to cast iron? Three mistakes beginners make."
+   },
+   {
+    "photo": "photo-1766746842414-e7a999ca83ce",
+    "say": "Mistake one: thinking you must season it first."
+   },
+   {
+    "photo": "photo-1603038124597-2c5c207edf47",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "say": "The Lodge twelve-inch skillet comes pre-seasoned and ready to cook."
+   },
+   {
+    "photo": "photo-1715733448307-9a5010aaafbb",
+    "say": "Mistake two: leaving it wet. Dry it, then wipe on a little oil."
+   },
+   {
+    "photo": "photo-1603038124597-2c5c207edf47",
+    "focus": [
+     0.6,
+     0.6
+    ],
+    "say": "Mistake three: keeping it on the stove. It goes in the oven, too."
+   },
+   {
+    "photo": "photo-1766746842414-e7a999ca83ce",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "say": "Honest note: it's heavy, so use the assist handle."
+   },
+   {
+    "photo": "photo-1603038124597-2c5c207edf47",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "say": "Treat it right, and it lasts for decades."
+   }
+  ],
+  "cta_photo": "photo-1603038124597-2c5c207edf47",
+  "cta_say": "Tap our channel name for the link. Follow for more home finds!"
+ },
+ {
+  "slug": "pour-over-coffee-at-home-story",
+  "asin": "B0000YWF5E",
+  "style": "story",
+  "format": "problem story",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "-3%",
+  "bpm": 84,
+  "music_seed": 2,
+  "scenes": [
+   {
+    "photo": "photo-1570222094114-d054a817e56b",
+    "say": "His morning coffee always tastes a little bitter."
+   },
+   {
+    "photo": "photo-1574359172160-c7ae4fadcacc",
+    "say": "The fix can be simple: slow pour-over coffee."
+   },
+   {
+    "photo": "photo-1574359172160-c7ae4fadcacc",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "say": "The Chemex Classic is a glass pour-over brewer that makes up to six cups."
+   },
+   {
+    "photo": "photo-1618849055082-7dadebf017b6",
+    "say": "Hot water, a filter, and a slow pour. No machine to clean."
+   },
+   {
+    "photo": "photo-1574359172160-c7ae4fadcacc",
+    "focus": [
+     0.6,
+     0.6
+    ],
+    "say": "The glass keeps no old flavors, so each cup tastes clean."
+   },
+   {
+    "photo": "photo-1618849055082-7dadebf017b6",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "say": "Honest note: it's glass, so handle it with care. And it uses its own paper filters."
+   },
+   {
+    "photo": "photo-1574359172160-c7ae4fadcacc",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "say": "For a coffee lover, it's a small gift that looks great."
+   }
+  ],
+  "cta_photo": "photo-1574359172160-c7ae4fadcacc",
+  "cta_say": "Tap our channel name for the link. Follow for more home finds!"
  }
 ]
