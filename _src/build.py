@@ -66,7 +66,7 @@ section.block{padding-top:56px;padding-bottom:8px}
 .block-head a.more{font-weight:600;text-decoration:none;white-space:nowrap}
 .items{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
 .item{display:flex;flex-direction:column;background:var(--white);border-radius:16px;overflow:hidden;box-shadow:0 1px 0 var(--line),0 8px 24px -18px rgba(30,43,37,.45)}
-.ph{position:relative}
+.ph{position:relative;display:block}a.plink{color:inherit;text-decoration:none}a.plink:hover{text-decoration:underline}a.pimg{display:block}
 .item img{aspect-ratio:1/1;object-fit:cover;background:#E3E9E4;width:100%;height:auto}
 .badge{position:absolute;left:10px;top:10px;background:var(--forest);color:#fff;font-size:.72rem;font-weight:700;padding:4px 9px;border-radius:999px}
 .badge.b-gift,.badge.b-trending{background:var(--brass);color:var(--ink)}
@@ -294,10 +294,10 @@ def item_html(p, h="h3"):
     bcls = "b-" + b.split()[0].lower() if b else ""
     badge = f'<span class="badge {bcls}">{e(b)}</span>' if b else ""
     return f"""<article class="item" id="p-{p['asin']}">
-<div class="ph">{badge}<img src="{img(p['photo'],600,600)}" alt="{e(p['alt'])}" width="600" height="600" loading="lazy" decoding="async"></div>
+<a class="ph" href="{amz(p['asin'])}" target="_blank" rel="nofollow sponsored noopener">{badge}<img src="{img(p['photo'],600,600)}" alt="{e(p['alt'])}" width="600" height="600" loading="lazy" decoding="async"></a>
 <div class="ib">
 {stars(p.get('score', 8.5))}
-<{h}>{e(p['name'])}</{h}>
+<{h}><a class="plink" href="{amz(p['asin'])}" target="_blank" rel="nofollow sponsored noopener">{e(p['name'])}</a></{h}>
 <p>{e(p['short'])}</p>
 <ul>{pts}</ul>
 <span class="bestfor">Best for: {e(p['best'])}</span>
@@ -352,7 +352,7 @@ for c in CATS:
 <div class="items">{''.join(item_html(p) for p in ps[:4])}</div></section>"""
 guides_html = "".join(f'<a href="{{R}}guides/{g["slug"]}/"><strong>{e(g["title"])}</strong><span>{e(g["meta"])}</span></a>' for g in GUIDES)
 pod = POD
-pod_html = f"""<section class="pod" aria-labelledby="pod-h"><div class="ph"><img src="{img(pod['photo'],900,675)}" alt="{e(pod['alt'])}" width="900" height="675" fetchpriority="high"></div>
+pod_html = f"""<section class="pod" aria-labelledby="pod-h"><a class="ph" href="{amz(pod['asin'])}" target="_blank" rel="nofollow sponsored noopener"><img src="{img(pod['photo'],900,675)}" alt="{e(pod['alt'])}" width="900" height="675" fetchpriority="high"></a>
 <div class="pb"><span class="kicker">Product of the day</span><h2 id="pod-h">{e(pod['name'])}</h2>{stars(pod.get('score', 8.5))}<p>{e(pod['short'])}</p>
 <ul>{''.join(f'<li>{e(x)}</li>' for x in pod['points'])}</ul><span class="bestfor">Best for: {e(pod['best'])}</span>
 <a class="btn" href="{amz(pod['asin'])}" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon</a>
@@ -389,8 +389,8 @@ for c in CATS:
 for g in GUIDES:
     ps = [BY_ASIN[a] for a in g["items"]]
     cr, csch = crumbs([("Home", ""), ("Guides", "guides/"), (g["title"], f"guides/{g['slug']}/")])
-    picks = "".join(f"""<section class="pick" id="p-{p['asin']}"><img src="{img(p['photo'],800,500)}" alt="{e(p['alt'])}" width="800" height="500" loading="lazy">
-<div><h2>{i+1}. {e(p['name'])}</h2><p>{e(p['short'])}</p><ul style="margin:10px 0 0 18px">{''.join(f'<li>{e(x)}</li>' for x in p['points'])}</ul>
+    picks = "".join(f"""<section class="pick" id="p-{p['asin']}"><a class="pimg" href="{amz(p['asin'])}" target="_blank" rel="nofollow sponsored noopener"><img src="{img(p['photo'],800,500)}" alt="{e(p['alt'])}" width="800" height="500" loading="lazy"></a>
+<div><h2>{i+1}. <a class="plink" href="{amz(p['asin'])}" target="_blank" rel="nofollow sponsored noopener">{e(p['name'])}</a></h2><p>{e(p['short'])}</p><ul style="margin:10px 0 0 18px">{''.join(f'<li>{e(x)}</li>' for x in p['points'])}</ul>
 <p><b>Best for:</b> {e(p['best'])}</p>{('<p><b>Keep in mind:</b> ' + e(g.get('limits', {}).get(p['asin'], '')) + '</p>') if g.get('limits', {}).get(p['asin']) else ''}<p style="margin-top:14px"><a class="btn" style="width:auto" href="{amz(p['asin'])}" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon</a></p></div></section>""" for i, p in enumerate(ps))
     faq = "".join(f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in g["faq"])
     # Optional comparison-article fields: table (bool), sections [[h2, text]], verdict (text)
@@ -413,7 +413,7 @@ for g in GUIDES:
     sticky = (f'<div class="sticky-cta" role="complementary" aria-label="Top pick"><span><small>Top pick</small>{e(top["name"])}</span>'
               f'<a class="btn" href="{amz(top["asin"])}" target="_blank" rel="nofollow sponsored noopener">Check price</a></div>')
     body = f"""{cr}<article class="guide wrap"><header class="page-head"><h1>{e(g['title'])}</h1><p>{e(g['intro'])}</p>
-<p class="note">Updated {gdate}. As an Amazon Associate I earn from qualifying purchases.</p></header>{quick}<aside class="why"><b>Why trust this list:</b> every pick is a proven Amazon best seller bought thousands of times a month, re-checked every week, and scored by us. No brand paid to be here. <a href="{{R}}about/">How we pick</a></aside>{table}{how}{picks}{verdict}
+<p class="note">Updated {gdate}. As an Amazon Associate I earn from qualifying purchases.</p></header>{quick}{table}<aside class="why"><b>Why trust this list:</b> every pick is a proven Amazon best seller bought thousands of times a month, re-checked every week, and scored by us. No brand paid to be here. <a href="{{R}}about/">How we pick</a></aside>{how}{picks}{verdict}
 <section class="faq"><h2>Questions</h2>{faq}</section>{related}</article>{sticky}"""
     url = BASE + f"guides/{g['slug']}/"
     page(f"guides/{g['slug']}/", g.get("seo_title") or f"{g['title']} | GreatAtHome", g["meta"], body, "guides",
