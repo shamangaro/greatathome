@@ -4,12 +4,12 @@
     "base": "https://shamangaro.github.io/greatathome/",
     "tag": "hausrecipes-20",
     "pinterest": "https://www.pinterest.com/GreatAtHome",
-    "updated": "2026-12-02",
+    "updated": "2026-12-03",
     "gsc": "",
     "bing": "",
     "pinterest_verify": "",
     "indexnow": "b10efe4746b66daaec929e5c1e3e06f2",
-    "pod": "B009VUHLHA"
+    "pod": "B08PP48979"
   },
   "categories": [
     {
@@ -1195,6 +1195,25 @@
       "bsr": "Popular pour-over brewer per third-party sources (rank not re-verified 02/12)",
       "bought_past_month": null,
       "checked": "2026-12-02"
+    },
+    {
+      "cat": "organization",
+      "asin": "B07TBBL1C2",
+      "name": "OXO Good Grips 10-Piece POP Food Storage Container Set",
+      "short": "Airtight, stackable pantry containers with a push-button seal that keep pasta, cereal, flour and snacks fresh and turn a messy pantry into neat rows.",
+      "points": [
+        "10 airtight containers in mixed sizes",
+        "Push-button lid seals and opens with one hand",
+        "Square shapes stack and save shelf space"
+      ],
+      "best": "A New Year pantry reset",
+      "photo": "photo-1546611723-b1c17708a946",
+      "alt": "Airtight pantry storage jars lined up on a shelf",
+      "score": 9.0,
+      "badge": "New Year reset",
+      "bsr": "Popular Amazon pantry organizer per third-party sources (rank not re-verified 03/12)",
+      "bought_past_month": null,
+      "checked": "2026-12-03"
     }
   ],
   "guides": [
