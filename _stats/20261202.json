@@ -4,15 +4,15 @@
  "pages": {
   "p-guides": 1,
   "p-guides_best_home_gifts_for_her": 3,
-  "p-home": 6,
-  "p-organization": 3
+  "p-home": 7,
+  "p-organization": 6
  },
- "read_at": "2026-12-02T22:25:13Z",
+ "read_at": "2026-12-03T11:56:44Z",
  "sources": {
-  "s-direct": 7
+  "s-direct": 9
  },
  "totals": {
   "u": 6,
-  "v": 13
+  "v": 17
  }
 }
