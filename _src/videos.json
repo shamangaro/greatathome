@@ -1138,5 +1138,217 @@
   ],
   "cta_photo": "photo-1574359172160-c7ae4fadcacc",
   "cta_say": "Tap our channel name for the link. Follow for more home finds!"
+ },
+ {
+  "slug": "kitchen-gift-myths-2026",
+  "asin": "B009VUHLHA",
+  "style": "list",
+  "format": "myth vs fact",
+  "title": "Kitchen Gift Myths 2026: 5 Things to Know Before You Buy",
+  "voice": "en-US-AriaNeural",
+  "rate": "+1%",
+  "bpm": 98,
+  "music_seed": 0,
+  "scenes": [
+   {
+    "photo": "photo-1758565810987-ca8d617ea7be",
+    "chapter": "Intro",
+    "say": "Shopping for a kitchen gift this year? Before you buy, let's clear up five common myths. Each one can lead you to the wrong gift, or to spending on something that stays in the box.",
+    "card": {
+     "type": "title",
+     "text": "Kitchen Gift Myths 2026",
+     "sub": "5 things to know before you buy"
+    }
+   },
+   {
+    "photo": "photo-1715733448307-9a5010aaafbb",
+    "say": "For each myth, you'll get the fact, one gift that fits, and one honest thing to keep in mind."
+   },
+   {
+    "photo": "photo-1638792958866-9b3f787ec709",
+    "chapter": "Myth 1: You need a stand mixer",
+    "say": "Myth number one: you need a big stand mixer to bake.",
+    "card": {
+     "type": "title",
+     "text": "You need a stand mixer to bake",
+     "sub": "Myth #1"
+    }
+   },
+   {
+    "photo": "photo-1638792958866-9b3f787ec709",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "say": "Fact: for cookie dough, cake batter and whipped cream, a hand mixer does the job, and it fits in a drawer. The KitchenAid five-speed hand mixer has stainless turbo beaters and a lockable swivel cord.",
+    "card": {
+     "type": "number",
+     "n": 1,
+     "label": "Fact",
+     "asin": "B009VUHLHA"
+    }
+   },
+   {
+    "photo": "photo-1758565810987-ca8d617ea7be",
+    "say": "Keep in mind: heavy bread dough is still a stand mixer job. If they bake bread every week, a stand mixer is the better gift.",
+    "card": {
+     "type": "limit",
+     "text": "Heavy bread dough needs a stand mixer"
+    }
+   },
+   {
+    "photo": "photo-1603038124597-2c5c207edf47",
+    "chapter": "Myth 2: Cast iron is too much work",
+    "say": "Myth number two: cast iron is too much work.",
+    "card": {
+     "type": "title",
+     "text": "Cast iron is too much work",
+     "sub": "Myth #2"
+    }
+   },
+   {
+    "photo": "photo-1603038124597-2c5c207edf47",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "say": "Fact: the Lodge twelve-inch skillet comes pre-seasoned and ready to cook. It works on the stovetop, in the oven, and even over a fire, and it can last for decades.",
+    "card": {
+     "type": "number",
+     "n": 2,
+     "label": "Fact",
+     "asin": "B00006JSUB"
+    }
+   },
+   {
+    "photo": "photo-1766746842414-e7a999ca83ce",
+    "say": "Keep in mind: it is heavy, and it needs hand washing and drying to keep its seasoning. Two minutes of care after dinner, that's all.",
+    "card": {
+     "type": "limit",
+     "text": "Heavy; hand wash and dry it"
+    }
+   },
+   {
+    "photo": "photo-1531937465322-9909ce13f8ca",
+    "chapter": "Myth 3: An espresso machine is all you need",
+    "say": "Myth number three: an espresso machine is all you need for cafe drinks.",
+    "card": {
+     "type": "title",
+     "text": "An espresso machine is all you need",
+     "sub": "Myth #3"
+    }
+   },
+   {
+    "photo": "photo-1531937465322-9909ce13f8ca",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "say": "Fact: the machine is only half of it. The Breville Bambino Plus heats up fast and has an automatic steam wand, so frothing milk is easy, even for a beginner.",
+    "card": {
+     "type": "number",
+     "n": 3,
+     "label": "Fact",
+     "asin": "B07JVD78TT"
+    }
+   },
+   {
+    "photo": "photo-1753091122032-ddfb454849cc",
+    "say": "Keep in mind: you still need ground coffee and some practice to pull good shots. Add a bag of good espresso coffee to the gift.",
+    "card": {
+     "type": "limit",
+     "text": "Needs ground coffee and some practice"
+    }
+   },
+   {
+    "photo": "photo-1618849055082-7dadebf017b6",
+    "chapter": "Myth 4: All electric kettles are the same",
+    "say": "Myth number four: all electric kettles are the same.",
+    "card": {
+     "type": "title",
+     "text": "All electric kettles are the same",
+     "sub": "Myth #4"
+    }
+   },
+   {
+    "photo": "photo-1618849055082-7dadebf017b6",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "say": "Fact: look at what touches the water. The Cosori one point seven liter kettle has no plastic contact with the water, and a wide opening that makes cleaning easy.",
+    "card": {
+     "type": "number",
+     "n": 4,
+     "label": "Fact",
+     "asin": "B08PP48979"
+    }
+   },
+   {
+    "photo": "photo-1574359172160-c7ae4fadcacc",
+    "say": "It's a great match for tea lovers and pour-over coffee. Keep in mind: it only boils water, so it won't replace a coffee maker for someone who wants coffee at the push of a button.",
+    "card": {
+     "type": "limit",
+     "text": "Only boils water; not a coffee maker"
+    }
+   },
+   {
+    "photo": "photo-1712302741063-ef5451faaa1e",
+    "chapter": "Myth 5: A bigger air fryer is always better",
+    "say": "Myth number five: a bigger air fryer is always better.",
+    "card": {
+     "type": "title",
+     "text": "A bigger air fryer is always better",
+     "sub": "Myth #5"
+    }
+   },
+   {
+    "photo": "photo-1774074645537-f72f70d40d12",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "say": "Fact: for one to three people, a six-quart basket is often enough. The Cosori TurboBlaze has nine cooking functions, from ninety to four hundred fifty degrees, and a dishwasher-safe basket.",
+    "card": {
+     "type": "number",
+     "n": 5,
+     "label": "Fact",
+     "asin": "B0C33CHG99"
+    }
+   },
+   {
+    "photo": "photo-1712302741063-ef5451faaa1e",
+    "say": "Keep in mind: one basket means one food at a time. For a big family, a dual-basket model may fit better.",
+    "card": {
+     "type": "limit",
+     "text": "One basket: one food at a time"
+    }
+   },
+   {
+    "photo": "photo-1570222094114-d054a817e56b",
+    "chapter": "Quick recap",
+    "say": "Quick recap. Small kitchen baker: the hand mixer. Someone who loves to cook: the cast iron skillet. Coffee lover: the espresso machine. Tea drinker: the kettle. Quick weeknight dinners: the air fryer.",
+    "card": {
+     "type": "verdict",
+     "head": "Best for",
+     "items": [
+      "Small-kitchen baker: hand mixer",
+      "Loves to cook: cast iron skillet",
+      "Coffee lover: espresso machine",
+      "Tea drinker: electric kettle",
+      "Quick dinners: air fryer"
+     ]
+    }
+   },
+   {
+    "photo": "photo-1758565810987-ca8d617ea7be",
+    "chapter": "Links",
+    "say": "Links for every product are in the description. Subscribe for daily home finds. Thanks for watching.",
+    "card": {
+     "type": "cta",
+     "text": "Links for every product are in the description"
+    }
+   }
+  ]
  }
 ]
