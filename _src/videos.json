@@ -1350,5 +1350,179 @@
     }
    }
   ]
+ },
+ {
+  "slug": "electric-kettle-buying-mistakes-story",
+  "asin": "B08PP48979",
+  "style": "story",
+  "format": "3 mistakes",
+  "voice": "en-US-JennyNeural",
+  "rate": "+3%",
+  "bpm": 106,
+  "music_seed": 3,
+  "scenes": [
+   {
+    "photo": "photo-1618849055082-7dadebf017b6",
+    "say": "Buying an electric kettle? Skip these three mistakes."
+   },
+   {
+    "photo": "photo-1570222094114-d054a817e56b",
+    "say": "Mistake one: ignoring what touches the water."
+   },
+   {
+    "photo": "photo-1618849055082-7dadebf017b6",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "say": "In the Cosori kettle, the water never touches plastic inside."
+   },
+   {
+    "photo": "photo-1574359172160-c7ae4fadcacc",
+    "say": "Mistake two: a narrow lid. A wide opening makes cleaning easy."
+   },
+   {
+    "photo": "photo-1618849055082-7dadebf017b6",
+    "focus": [
+     0.6,
+     0.6
+    ],
+    "say": "Mistake three: paying for features you won't use."
+   },
+   {
+    "photo": "photo-1574359172160-c7ae4fadcacc",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "say": "Honest note: it only boils. No temperature presets for green tea."
+   },
+   {
+    "photo": "photo-1618849055082-7dadebf017b6",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "say": "For everyday tea, it's a cozy winter gift."
+   }
+  ],
+  "cta_photo": "photo-1618849055082-7dadebf017b6",
+  "cta_say": "Tap our channel name for the link. Follow for more home finds!"
+ },
+ {
+  "slug": "pantry-organization-before-after-story",
+  "asin": "B07TBBL1C2",
+  "style": "story",
+  "format": "before/after",
+  "voice": "en-US-GuyNeural",
+  "rate": "+0%",
+  "bpm": 94,
+  "music_seed": 1,
+  "scenes": [
+   {
+    "photo": "photo-1786396798357-ac8ba6704d89",
+    "say": "Before: half-open bags, stale cereal, and boxes you can't see."
+   },
+   {
+    "photo": "photo-1782097551734-c03eec55c538",
+    "say": "After: neat airtight rows you can see at a glance."
+   },
+   {
+    "photo": "photo-1546611723-b1c17708a946",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "say": "The OXO POP set has ten airtight containers in mixed sizes."
+   },
+   {
+    "photo": "photo-1772475385491-f3cf64d4131a",
+    "say": "Push the button to seal. Push again to open, with one hand."
+   },
+   {
+    "photo": "photo-1546611723-b1c17708a946",
+    "focus": [
+     0.6,
+     0.6
+    ],
+    "say": "Square shapes stack, so they save shelf space."
+   },
+   {
+    "photo": "photo-1782097551734-c03eec55c538",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "say": "Honest note: measure your shelves first. Tall ones need room."
+   },
+   {
+    "photo": "photo-1546611723-b1c17708a946",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "say": "A simple New Year pantry reset."
+   }
+  ],
+  "cta_photo": "photo-1546611723-b1c17708a946",
+  "cta_say": "Tap our channel name for the link. Follow for more home finds!"
+ },
+ {
+  "slug": "metal-bed-frame-no-box-spring-story",
+  "asin": "B0B8VQLN6Y",
+  "style": "story",
+  "format": "problem story",
+  "voice": "en-US-AriaNeural",
+  "rate": "-1%",
+  "bpm": 90,
+  "music_seed": 2,
+  "scenes": [
+   {
+    "photo": "photo-1631048499455-4f9e26f23b9f",
+    "say": "New mattress, and now the store says you need a box spring too."
+   },
+   {
+    "photo": "photo-1606764248618-b62cb9ed6474",
+    "say": "With a metal platform frame, you don't."
+   },
+   {
+    "photo": "photo-1606764248618-b62cb9ed6474",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "say": "The NEW JETO frame is heavy-duty steel. No box spring needed."
+   },
+   {
+    "photo": "photo-1745370059301-f72023994de9",
+    "say": "At fourteen inches tall, it leaves room for storage boxes underneath."
+   },
+   {
+    "photo": "photo-1606764248618-b62cb9ed6474",
+    "focus": [
+     0.6,
+     0.6
+    ],
+    "say": "That's free storage space in a small bedroom."
+   },
+   {
+    "photo": "photo-1611668190893-5131136df0a8",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "say": "Honest note: it's a simple frame. You assemble it yourself, and it's about function, not looks."
+   },
+   {
+    "photo": "photo-1606764248618-b62cb9ed6474",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "say": "For a solid, simple bedroom setup, it works."
+   }
+  ],
+  "cta_photo": "photo-1606764248618-b62cb9ed6474",
+  "cta_say": "Tap our channel name for the link. Follow for more home finds!"
  }
 ]
