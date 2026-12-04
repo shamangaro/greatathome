@@ -4,12 +4,12 @@
     "base": "https://shamangaro.github.io/greatathome/",
     "tag": "hausrecipes-20",
     "pinterest": "https://www.pinterest.com/GreatAtHome",
-    "updated": "2026-12-03",
+    "updated": "2026-12-04",
     "gsc": "",
     "bing": "",
     "pinterest_verify": "",
     "indexnow": "b10efe4746b66daaec929e5c1e3e06f2",
-    "pod": "B08PP48979"
+    "pod": "B00IJ0ALYS"
   },
   "categories": [
     {
@@ -1214,6 +1214,25 @@
       "bsr": "Popular Amazon pantry organizer per third-party sources (rank not re-verified 03/12)",
       "bought_past_month": null,
       "checked": "2026-12-03"
+    },
+    {
+      "cat": "organization",
+      "asin": "B076N6DLFJ",
+      "name": "Rubbermaid Brilliance Pantry Food Storage Container Set, 8-Count",
+      "short": "Clear, airtight pantry canisters in mixed sizes for flour, sugar, cereal and snacks, so you can see what you have at a glance.",
+      "points": [
+        "8 airtight containers in mixed sizes",
+        "Clear, shatter-resistant and stackable",
+        "Latching lids keep food fresh"
+      ],
+      "best": "A New Year pantry reset on a budget",
+      "photo": "photo-1590311824865-bac58a024e51",
+      "alt": "Clear pantry storage jars lined up on a white shelf",
+      "score": 8.8,
+      "badge": "New Year reset",
+      "bsr": "Popular Amazon pantry organizer per third-party sources (rank not re-verified 04/12)",
+      "bought_past_month": null,
+      "checked": "2026-12-04"
     }
   ],
   "guides": [
