@@ -1704,5 +1704,179 @@
     }
    }
   ]
+ },
+ {
+  "slug": "drill-vs-impact-driver-myth-story",
+  "asin": "B00IJ0ALYS",
+  "style": "story",
+  "format": "myth vs fact",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "-2%",
+  "bpm": 100,
+  "music_seed": 0,
+  "scenes": [
+   {
+    "photo": "photo-1723902499918-7b0ab395b409",
+    "say": "No shelves up since you moved in?"
+   },
+   {
+    "photo": "photo-1770763233593-74dfd0da7bf0",
+    "say": "Myth: one drill does every job."
+   },
+   {
+    "photo": "photo-1572981779307-38b8cabb2407",
+    "say": "Fact: long screws make a drill stall."
+   },
+   {
+    "photo": "photo-1770763233593-74dfd0da7bf0",
+    "say": "An impact driver sinks them easily.",
+    "focus": [
+     0.45,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1770763233593-74dfd0da7bf0",
+    "say": "The DEWALT kit has both, on shared batteries.",
+    "focus": [
+     0.6,
+     0.45
+    ]
+   },
+   {
+    "photo": "photo-1714646828046-9f555ebc9d62",
+    "say": "Honest note: the batteries are compact. Big jobs mean swapping."
+   },
+   {
+    "photo": "photo-1770763233593-74dfd0da7bf0",
+    "say": "For shelves and a TV mount, it's plenty. So, those shelves?",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   }
+  ],
+  "cta_photo": "photo-1770763233593-74dfd0da7bf0",
+  "cta_say": "Drill or impact driver? Tell me in the comments."
+ },
+ {
+  "slug": "dremel-rotary-tool-before-after-story",
+  "asin": "B01M1SJNVU",
+  "style": "story",
+  "format": "before/after",
+  "voice": "en-US-GuyNeural",
+  "rate": "+2%",
+  "bpm": 96,
+  "music_seed": 3,
+  "scenes": [
+   {
+    "photo": "photo-1771039753521-fad683e5e091",
+    "say": "Old dresser looking tired?"
+   },
+   {
+    "photo": "photo-1771039753521-fad683e5e091",
+    "say": "Before: rough edges and dull handles.",
+    "focus": [
+     0.5,
+     0.6
+    ]
+   },
+   {
+    "photo": "photo-1530939027401-cca9976c77f7",
+    "say": "You don't need a big grinder."
+   },
+   {
+    "photo": "photo-1502343019212-cc6a09783255",
+    "say": "The Dremel 4300 sands right into corners."
+   },
+   {
+    "photo": "photo-1502343019212-cc6a09783255",
+    "say": "Swap the tip, and it polishes handles too.",
+    "focus": [
+     0.6,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1502343019212-cc6a09783255",
+    "say": "Honest note: it's corded, and bits wear out.",
+    "focus": [
+     0.4,
+     0.45
+    ]
+   },
+   {
+    "photo": "photo-1771039753521-fad683e5e091",
+    "say": "After: clean and shiny. Got one that looks tired?",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   }
+  ],
+  "cta_photo": "photo-1502343019212-cc6a09783255",
+  "cta_say": "What would you restore first? Tell me in the comments."
+ },
+ {
+  "slug": "orbital-sander-beginner-mistakes-story",
+  "asin": "B07FKBDNNQ",
+  "style": "story",
+  "format": "3 mistakes",
+  "voice": "en-US-JennyNeural",
+  "rate": "-1%",
+  "bpm": 88,
+  "music_seed": 1,
+  "scenes": [
+   {
+    "photo": "photo-1561297331-a9c00b9c2c44",
+    "say": "Still seeing swirl marks after sanding?"
+   },
+   {
+    "photo": "photo-1561297331-a9c00b9c2c44",
+    "say": "Mistake one: pressing hard. Let the sander work.",
+    "focus": [
+     0.45,
+     0.55
+    ]
+   },
+   {
+    "photo": "photo-1771039753521-fad683e5e091",
+    "say": "Mistake two: fine paper first. Start coarse."
+   },
+   {
+    "photo": "photo-1561297331-a9c00b9c2c44",
+    "say": "Mistake three: ignoring dust. It hides scratches.",
+    "focus": [
+     0.6,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1561297331-a9c00b9c2c44",
+    "say": "This SKIL orbital sander catches dust in its own box.",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   {
+    "photo": "photo-1771039753521-fad683e5e091",
+    "say": "Honest note: only three sheets included. Buy a pack.",
+    "focus": [
+     0.5,
+     0.6
+    ]
+   },
+   {
+    "photo": "photo-1561297331-a9c00b9c2c44",
+    "say": "Fix these three, and no more swirl marks.",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  ],
+  "cta_photo": "photo-1561297331-a9c00b9c2c44",
+  "cta_say": "Which mistake have you made? Tell me in the comments."
  }
 ]
