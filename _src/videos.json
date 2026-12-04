@@ -1524,5 +1524,185 @@
   ],
   "cta_photo": "photo-1606764248618-b62cb9ed6474",
   "cta_say": "Tap our channel name for the link. Follow for more home finds!"
+ },
+ {
+  "slug": "pet-problems-at-home-fixes-2026",
+  "asin": "B07G3SLKQ8",
+  "style": "list",
+  "format": "problem/fix demo",
+  "title": "Cat Scratching the Couch? 4 Pet Problems at Home and Simple Fixes (2026)",
+  "voice": "en-US-JennyNeural",
+  "rate": "+0%",
+  "bpm": 92,
+  "music_seed": 1,
+  "scenes": [
+   {
+    "photo": "photo-1759165440303-40ef25cc6053",
+    "chapter": "Intro",
+    "say": "Cat scratching your couch again? You're not alone. Today: four common pet problems at home, and a simple fix for each one.",
+    "card": {
+     "type": "title",
+     "text": "4 Pet Problems at Home",
+     "sub": "and simple fixes"
+    }
+   },
+   {
+    "photo": "photo-1581888227599-779811939961",
+    "say": "For each fix, you'll hear who it's for, why it works, and one honest thing to know before you buy."
+   },
+   {
+    "photo": "photo-1759165440303-40ef25cc6053",
+    "chapter": "Problem 1: Cat scratching the couch",
+    "say": "Problem one: your cat scratches the couch, the chair, the rug. Scolding rarely works. Cats need to scratch.",
+    "card": {
+     "type": "title",
+     "text": "My cat scratches the couch",
+     "sub": "Problem #1"
+    }
+   },
+   {
+    "photo": "photo-1759165440303-40ef25cc6053",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "say": "The fix: give them a better target, right next to the sofa. The Amazon Basics scratching post is wrapped in sisal rope and jute, on a heavy wood base, and it's about thirty-five inches tall.",
+    "card": {
+     "type": "number",
+     "n": 1,
+     "label": "Fix",
+     "asin": "B07G3SLKQ8"
+    }
+   },
+   {
+    "photo": "photo-1618307987789-79e5930f902e",
+    "say": "Keep in mind: it's a single post, not a climbing tower. Put it where the cat already scratches, and give it a few days.",
+    "card": {
+     "type": "limit",
+     "text": "A single post, not a climbing tower"
+    }
+   },
+   {
+    "photo": "photo-1765110278433-7b0d294a1104",
+    "chapter": "Problem 2: Meals on long workdays",
+    "say": "Problem two: long workdays, and a cat that's hungry and loud at five in the morning.",
+    "card": {
+     "type": "title",
+     "text": "Long workdays, hungry cat",
+     "sub": "Problem #2"
+    }
+   },
+   {
+    "photo": "photo-1765110278433-7b0d294a1104",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "say": "The fix: an automatic feeder. The VOLUAS four-liter feeder serves up to four meals a day with portion control. It plugs in, with a battery backup, and you can record a ten-second meal call in your own voice.",
+    "card": {
+     "type": "number",
+     "n": 2,
+     "label": "Fix",
+     "asin": "B09LD2CD1L"
+    }
+   },
+   {
+    "photo": "photo-1697422836692-043e0fee1fd5",
+    "say": "Keep in mind: it serves dry food only, and your cat still needs fresh water and daily check-ins.",
+    "card": {
+     "type": "limit",
+     "text": "Dry food only; still check in daily"
+    }
+   },
+   {
+    "photo": "photo-1581888227599-779811939961",
+    "chapter": "Problem 3: An older dog can't get comfy",
+    "say": "Problem three: an older or big dog who turns and turns, and can't settle on a thin flat bed.",
+    "card": {
+     "type": "title",
+     "text": "My older dog can't get comfortable",
+     "sub": "Problem #3"
+    }
+   },
+   {
+    "photo": "photo-1779247751222-34671afa1be5",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "say": "The fix: real support. The Bedsure orthopedic sofa bed has bolster sides to rest a tired head on, a removable washable cover, a waterproof lining, and a non-slip bottom.",
+    "card": {
+     "type": "number",
+     "n": 3,
+     "label": "Fix",
+     "asin": "B089RGDQBB"
+    }
+   },
+   {
+    "photo": "photo-1581888227599-779811939961",
+    "say": "Keep in mind: this is the large size, made for big and senior dogs, so it takes up real floor space.",
+    "card": {
+     "type": "limit",
+     "text": "Large size: takes real floor space"
+    }
+   },
+   {
+    "photo": "photo-1657414066378-12c1523b9701",
+    "chapter": "Problem 4: An anxious pet",
+    "say": "Problem four: an anxious dog or cat that paces, hides, or can't relax.",
+    "card": {
+     "type": "title",
+     "text": "My pet is anxious and restless",
+     "sub": "Problem #4"
+    }
+   },
+   {
+    "photo": "photo-1657414066378-12c1523b9701",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "say": "The fix: a round, cozy spot to curl up in. The Best Friends by Sheri calming donut bed has soft shag faux fur, a raised rim, a water-resistant base, and it's machine washable.",
+    "card": {
+     "type": "number",
+     "n": 4,
+     "label": "Fix",
+     "asin": "B07P6DQMQ4"
+    }
+   },
+   {
+    "photo": "photo-1760517474191-0ee774fb4a08",
+    "say": "Keep in mind: the medium size fits pets up to about forty-five pounds, so measure bigger dogs before you choose.",
+    "card": {
+     "type": "limit",
+     "text": "Medium fits pets up to about 45 lbs"
+    }
+   },
+   {
+    "photo": "photo-1568640347023-a616a30bc3bd",
+    "chapter": "Quick recap",
+    "say": "Quick recap. Scratching: a tall post by the couch. Long workdays: a timed feeder. Older dog: an orthopedic bed. Anxious pet: a calming donut bed.",
+    "card": {
+     "type": "verdict",
+     "head": "Quick fixes",
+     "items": [
+      "Scratching: tall post by the couch",
+      "Long workdays: timed feeder",
+      "Older dog: orthopedic bed",
+      "Anxious pet: calming donut bed"
+     ]
+    }
+   },
+   {
+    "photo": "photo-1759165440303-40ef25cc6053",
+    "chapter": "Your turn",
+    "say": "Now your turn: which problem does your pet have? Tell me in the comments. Links for every product are in the description, and subscribe for daily home finds. Because next time your cat goes for the couch...",
+    "card": {
+     "type": "cta",
+     "head": "Your turn",
+     "text": "Which problem does your pet have? Tell me in the comments"
+    }
+   }
+  ]
  }
 ]
