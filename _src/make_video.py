@@ -320,12 +320,15 @@ def main():
         {"asin": o.asin, "hook": o.hook, "subtitle": o.subtitle, "cta": o.cta, "slug": o.slug}]
     made = 0
     for e in jobs:
-        prod = dict(P[e["asin"]])  # only products that are on the site
-        if o.photo:
-            prod["photo"] = o.photo
         slug = e.get("slug") or slugify(e["hook"])
         if (OUT / f"{slug}.mp4").exists() and not o.force:
             continue
+        if e["asin"] not in P:  # product removed from the site: never render it
+            print(f"skip {slug}: {e['asin']} is no longer on the site")
+            continue
+        prod = dict(P[e["asin"]])  # only products that are on the site
+        if o.photo:
+            prod["photo"] = o.photo
         if e.get("style") == "list":
             from make_list import render_list
             if o.photo:
