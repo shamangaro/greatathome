@@ -77,7 +77,7 @@ section.block{padding-top:56px;padding-bottom:8px}
 .stars i{position:absolute;inset:0;overflow:hidden;color:var(--brass);font-style:normal;white-space:nowrap}
 .stars i::before{content:"★★★★★"}
 .score b{color:var(--ink);font-weight:700}
-.item h3{font-size:1.02rem;margin:8px 0 6px;line-height:1.25}
+.item h3,.item h2{font-size:1.02rem;margin:8px 0 6px;line-height:1.25}
 .item p{color:var(--soft);font-size:.88rem;line-height:1.45}
 .item ul{display:none;list-style:none;margin:10px 0 0;font-size:.9rem}
 .item li{padding:5px 0 5px 20px;position:relative;border-top:1px solid var(--line)}
@@ -86,7 +86,7 @@ section.block{padding-top:56px;padding-bottom:8px}
 .best b{font-weight:600}
 .cta{margin-top:auto;padding-top:12px}
 .btn{display:inline-flex;align-items:center;justify-content:center;width:100%;background:var(--brass);color:var(--ink);font-weight:700;text-decoration:none;padding:10px 8px;border-radius:999px;font-size:.84rem;white-space:nowrap;transition:background .15s}
-@media (min-width:760px){.items{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}.ib{padding:16px 16px 18px}.item h3{font-size:1.15rem}.item p{font-size:.95rem}.item ul{display:block}.btn{font-size:.95rem;padding:12px 14px}}
+@media (min-width:760px){.items{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}.ib{padding:16px 16px 18px}.item h3,.item h2{font-size:1.15rem}.item p{font-size:.95rem}.item ul{display:block}.btn{font-size:.95rem;padding:12px 14px}}
 @media (min-width:1080px){.items{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .btn:hover{background:#D79E31}
 .guide-links{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
@@ -301,7 +301,7 @@ def item_html(p, h="h3"):
 <p>{e(p['short'])}</p>
 <ul>{pts}</ul>
 <span class="bestfor">Best for: {e(p['best'])}</span>
-<div class="cta"><a class="btn" href="{amz(p['asin'])}" target="_blank" rel="nofollow sponsored noopener">Check price<span class="hm"> on Amazon</span></a></div>
+<div class="cta"><a class="btn" href="{amz(p['asin'])}" target="_blank" rel="nofollow sponsored noopener">Check price<span class="hm">&nbsp;on Amazon</span></a></div>
 </div>
 </article>"""
 
