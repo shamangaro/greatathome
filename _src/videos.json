@@ -2160,5 +2160,273 @@
     }
    }
   ]
+ },
+ {
+  "slug": "dual-basket-air-fryer-cold-fries-story",
+  "asin": "B0B15Q3HCQ",
+  "style": "story",
+  "format": "problem story",
+  "voice": "en-US-AriaNeural",
+  "rate": "+1%",
+  "bpm": 94,
+  "music_seed": 0,
+  "scenes": [
+   {
+    "photo": "photo-1618849055082-7dadebf017b6",
+    "say": "Chicken's ready, but the fries aren't?"
+   },
+   {
+    "photo": "photo-1774074645537-f72f70d40d12",
+    "say": "One basket means one food at a time."
+   },
+   {
+    "photo": "photo-1712302741063-ef5451faaa1e",
+    "say": "The Ninja DualZone has two separate baskets.",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1712302741063-ef5451faaa1e",
+    "say": "Chicken in one, fries in the other.",
+    "focus": [
+     0.6,
+     0.45
+    ]
+   },
+   {
+    "photo": "photo-1715733448307-9a5010aaafbb",
+    "say": "Smart Finish makes both end at the same time."
+   },
+   {
+    "photo": "photo-1766746842414-e7a999ca83ce",
+    "say": "Honest note: it's big. Small kitchens may need cupboard space."
+   },
+   {
+    "photo": "photo-1774074645537-f72f70d40d12",
+    "say": "Hot dinner, all at once. No more waiting for fries.",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   }
+  ],
+  "cta_photo": "photo-1712302741063-ef5451faaa1e",
+  "cta_say": "What would you cook first? Tell me in the comments."
+ },
+ {
+  "slug": "outdoor-griddle-gift-for-dad-myth-story",
+  "asin": "B08BWWKKKL",
+  "style": "story",
+  "format": "myth vs fact",
+  "voice": "en-US-GuyNeural",
+  "rate": "-2%",
+  "bpm": 102,
+  "music_seed": 1,
+  "scenes": [
+   {
+    "photo": "photo-1557756731-a94d1274f2ac",
+    "say": "Dad already has a grill. Now what?"
+   },
+   {
+    "photo": "photo-1783885007004-f9fda55ff093",
+    "say": "Myth: a griddle is just another grill.",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1783885007004-f9fda55ff093",
+    "say": "Fact: a flat top cooks pancakes, eggs and stir-fry.",
+    "focus": [
+     0.4,
+     0.55
+    ]
+   },
+   {
+    "photo": "photo-1783885007004-f9fda55ff093",
+    "say": "The Blackstone twenty-eight inch has two separate heat zones.",
+    "focus": [
+     0.6,
+     0.45
+    ]
+   },
+   {
+    "photo": "photo-1485627658391-1365e4e0dbfe",
+    "say": "Big family breakfast outside, all at once."
+   },
+   {
+    "photo": "photo-1557756731-a94d1274f2ac",
+    "say": "Honest note: it runs on propane and needs real outdoor space.",
+    "focus": [
+     0.5,
+     0.6
+    ]
+   },
+   {
+    "photo": "photo-1783885007004-f9fda55ff093",
+    "say": "So, does Dad already have a grill?",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   }
+  ],
+  "cta_photo": "photo-1783885007004-f9fda55ff093",
+  "cta_say": "Pancakes or burgers first? Tell me in the comments."
+ },
+ {
+  "slug": "tv-wall-mount-before-after-story",
+  "asin": "B00SFSU53G",
+  "style": "story",
+  "format": "before/after",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "+1%",
+  "bpm": 90,
+  "music_seed": 3,
+  "scenes": [
+   {
+    "photo": "photo-1593784991251-92ded75ea290",
+    "say": "TV stand eating half your living room?"
+   },
+   {
+    "photo": "photo-1593784991251-92ded75ea290",
+    "say": "Before: a bulky stand, cables and clutter.",
+    "focus": [
+     0.5,
+     0.6
+    ]
+   },
+   {
+    "photo": "photo-1714646828046-9f555ebc9d62",
+    "say": "After: the TV floats on the wall."
+   },
+   {
+    "photo": "photo-1714646828046-9f555ebc9d62",
+    "say": "This Mounting Dream mount swivels, tilts and pulls out.",
+    "focus": [
+     0.55,
+     0.4
+    ]
+   },
+   {
+    "photo": "photo-1723902499918-7b0ab395b409",
+    "say": "Free floor for shelves or a reading nook."
+   },
+   {
+    "photo": "photo-1770763233593-74dfd0da7bf0",
+    "say": "Honest note: it goes into studs, and it's a two-person job.",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   {
+    "photo": "photo-1714646828046-9f555ebc9d62",
+    "say": "Same room, more space. TV still on a stand?",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  ],
+  "cta_photo": "photo-1714646828046-9f555ebc9d62",
+  "cta_say": "Stand or wall, what's your setup? Tell me in the comments."
+ },
+ {
+  "slug": "dual-basket-air-fryer-pin",
+  "asin": "B0B15Q3HCQ",
+  "style": "story",
+  "format": "pinterest cut",
+  "voice": "en-US-JennyNeural",
+  "rate": "+3%",
+  "bpm": 100,
+  "music_seed": 2,
+  "scenes": [
+   {
+    "photo": "photo-1618849055082-7dadebf017b6",
+    "say": "Chicken and fries, done together."
+   },
+   {
+    "photo": "photo-1712302741063-ef5451faaa1e",
+    "say": "Two baskets cook two foods at once.",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1774074645537-f72f70d40d12",
+    "say": "Smart Finish ends both at the same time."
+   }
+  ],
+  "cta_photo": "photo-1712302741063-ef5451faaa1e",
+  "cta_say": "Save this idea. Tap the link to see it on Amazon."
+ },
+ {
+  "slug": "outdoor-griddle-breakfast-pin",
+  "asin": "B08BWWKKKL",
+  "style": "story",
+  "format": "pinterest cut",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "+0%",
+  "bpm": 96,
+  "music_seed": 0,
+  "scenes": [
+   {
+    "photo": "photo-1783885007004-f9fda55ff093",
+    "say": "Family breakfast, cooked outside at once."
+   },
+   {
+    "photo": "photo-1783885007004-f9fda55ff093",
+    "say": "A flat top griddle for pancakes and eggs.",
+    "focus": [
+     0.4,
+     0.55
+    ]
+   },
+   {
+    "photo": "photo-1557756731-a94d1274f2ac",
+    "say": "Two heat zones, room for everyone's plate."
+   }
+  ],
+  "cta_photo": "photo-1783885007004-f9fda55ff093",
+  "cta_say": "Save this idea. Tap the link to see it on Amazon."
+ },
+ {
+  "slug": "tv-wall-mount-makeover-pin",
+  "asin": "B00SFSU53G",
+  "style": "story",
+  "format": "pinterest cut",
+  "voice": "en-US-AriaNeural",
+  "rate": "+3%",
+  "bpm": 92,
+  "music_seed": 1,
+  "scenes": [
+   {
+    "photo": "photo-1714646828046-9f555ebc9d62",
+    "say": "TV on the wall, room feels bigger."
+   },
+   {
+    "photo": "photo-1714646828046-9f555ebc9d62",
+    "say": "A full motion mount swivels toward the couch.",
+    "focus": [
+     0.55,
+     0.4
+    ]
+   },
+   {
+    "photo": "photo-1593784991251-92ded75ea290",
+    "say": "Before: a bulky stand and messy cables.",
+    "focus": [
+     0.5,
+     0.6
+    ]
+   }
+  ],
+  "cta_photo": "photo-1714646828046-9f555ebc9d62",
+  "cta_say": "Save this idea. Tap the link to see it on Amazon."
  }
 ]
