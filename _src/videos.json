@@ -2162,7 +2162,7 @@
   ]
  },
  {
-  "slug": "dual-basket-air-fryer-cold-fries-story",
+  "slug": "two-basket-air-fryer-cold-fries-story",
   "asin": "B0B15Q3HCQ",
   "style": "story",
   "format": "problem story",
@@ -2180,19 +2180,19 @@
     "say": "One basket means one food at a time."
    },
    {
-    "photo": "photo-1712302741063-ef5451faaa1e",
+    "photo": "photo-1774074645537-f72f70d40d12",
     "say": "The Ninja DualZone has two separate baskets.",
     "focus": [
      0.5,
-     0.5
+     0.45
     ]
    },
    {
-    "photo": "photo-1712302741063-ef5451faaa1e",
+    "photo": "photo-1715733448307-9a5010aaafbb",
     "say": "Chicken in one, fries in the other.",
     "focus": [
-     0.6,
-     0.45
+     0.5,
+     0.55
     ]
    },
    {
@@ -2212,7 +2212,7 @@
     ]
    }
   ],
-  "cta_photo": "photo-1712302741063-ef5451faaa1e",
+  "cta_photo": "photo-1774074645537-f72f70d40d12",
   "cta_say": "What would you cook first? Tell me in the comments."
  },
  {
@@ -2336,7 +2336,7 @@
   "cta_say": "Stand or wall, what's your setup? Tell me in the comments."
  },
  {
-  "slug": "dual-basket-air-fryer-pin",
+  "slug": "two-basket-air-fryer-pin",
   "asin": "B0B15Q3HCQ",
   "style": "story",
   "format": "pinterest cut",
@@ -2350,11 +2350,11 @@
     "say": "Chicken and fries, done together."
    },
    {
-    "photo": "photo-1712302741063-ef5451faaa1e",
+    "photo": "photo-1774074645537-f72f70d40d12",
     "say": "Two baskets cook two foods at once.",
     "focus": [
      0.5,
-     0.5
+     0.45
     ]
    },
    {
@@ -2362,7 +2362,7 @@
     "say": "Smart Finish ends both at the same time."
    }
   ],
-  "cta_photo": "photo-1712302741063-ef5451faaa1e",
+  "cta_photo": "photo-1774074645537-f72f70d40d12",
   "cta_say": "Save this idea. Tap the link to see it on Amazon."
  },
  {
