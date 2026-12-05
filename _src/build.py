@@ -424,22 +424,22 @@ for g in GUIDES:
          depth=2, og_image=img(ps[0]["photo"], 1200, 630), og_type="article", published=gdate)
 
 cr, csch = crumbs([("Home", ""), ("Guides", "guides/")])
-page("guides/", "Home & Kitchen Buying Guides | GreatAtHome", "Short, practical buying guides for kitchen gifts, home organization and small-space living.",
+page("guides/", "Home & Kitchen Buying Guides | GreatAtHome", "Short, practical buying guides for kitchen gifts, home organization, small-space living and DIY projects, built around proven Amazon best-sellers.",
      f'{cr}<header class="page-head wrap"><h1>Buying guides</h1><p>Quick comparisons of a few great options, so you can choose in minutes.</p></header><section class="block wrap" style="padding-top:26px"><div class="guide-links">{guides_html}</div></section>',
      "guides", [csch], depth=1)
 
 # ---------- About / Privacy / 404 ----------
-page("about/", "About GreatAtHome", "How GreatAtHome picks its Amazon home and kitchen finds.",
+page("about/", "About GreatAtHome", "How GreatAtHome picks its Amazon home and kitchen finds: only proven best-sellers, checked every week, with our own simple score out of ten.",
      """<div class="wrap prose"><header class="page-head"><h1>About GreatAtHome</h1></header>
 <p>GreatAtHome collects practical, popular Amazon finds for the kitchen, home organization, small-space furniture, DIY, pets and indoor plants.</p>
 <h2>How we pick products</h2><p>We only list products that are already selling well on Amazon, have strong ratings from many buyers and solve a real everyday problem. We check the lists again regularly and remove products that drop off.</p>
 <h2>What our score means</h2><p>Each product gets a GreatAtHome score out of 10. It is our own editorial rating, based on how well the product sells on Amazon, how buyers rate it, how useful it is day to day and its value for money. It is not an Amazon rating: check the product page on Amazon for current customer reviews.</p>\n<h2>How we make money</h2><p>As an Amazon Associate I earn from qualifying purchases. When you buy through our links, Amazon pays us a small commission. Your price stays the same.</p></div>""", "", depth=1)
-page("privacy/", "Privacy & Affiliate Disclosure | GreatAtHome", "GreatAtHome privacy policy and Amazon Associates affiliate disclosure.",
+page("privacy/", "Privacy & Affiliate Disclosure | GreatAtHome", "GreatAtHome privacy policy and Amazon Associates affiliate disclosure: how our links work, what we earn, and what data this site does not collect.",
      """<div class="wrap prose"><header class="page-head"><h1>Privacy &amp; affiliate disclosure</h1></header>
 <h2>Affiliate disclosure</h2><p>GreatAtHome is a participant in the Amazon Services LLC Associates Program, an affiliate advertising program designed to provide a means for sites to earn advertising fees by advertising and linking to Amazon.com. As an Amazon Associate I earn from qualifying purchases.</p>
 <p>Prices and availability are accurate as of the date and time shown on Amazon and are subject to change.</p>
 <h2>Privacy</h2><p>This site does not collect personal information and sets no cookies of its own. We count page views and clicks anonymously (no cookies, no IP or personal data stored by us) with a simple public counter, so we know which pages are useful. Fonts load from Google Fonts and photos from Unsplash. When you click through to Amazon, Amazon's privacy policy and cookies apply, including the cookies used to credit referrals.</p></div>""", "", depth=1)
-page("404.html", "Page not found | GreatAtHome", "This page does not exist.",
+page("404.html", "Page not found | GreatAtHome", "This page does not exist. Browse our kitchen, home organization, furniture, DIY, pet and garden picks, or read one of our short buying guides.",
      '<div class="wrap prose"><header class="page-head"><h1>This page moved or never existed.</h1><p>Browse the latest finds from the <a href="/greatathome/">home page</a>.</p></header></div>', "", depth=0)
 
 # ---------- Assets ----------

@@ -15,7 +15,7 @@
     {
       "slug": "kitchen",
       "name": "Kitchen",
-      "title": "Best Kitchen Gadgets on Amazon That Save Time",
+      "title": "Best Amazon Kitchen Gadgets That Save Time",
       "intro": "Kitchen tools that save time every day: air fryers, knives, scales and small gadgets with thousands of happy buyers.",
       "meta": "The best-selling Amazon kitchen gadgets that save time every day: air fryers, blenders, knife sets and scales, hand-picked and scored by GreatAtHome."
     },
@@ -38,7 +38,7 @@
       "name": "DIY & Tools",
       "title": "Easy DIY Home Upgrades and Tools",
       "intro": "Reliable tools for hanging shelves, building furniture and fixing things on the weekend.",
-      "meta": "Easy DIY home upgrades and tools from Amazon best-sellers: peel and stick tile, rechargeable under cabinet lights and a cordless drill kit for weekend projects."
+      "meta": "Easy DIY home upgrades and tools from Amazon best-sellers: peel and stick tile, rechargeable under cabinet lights and a cordless drill for weekend projects."
     },
     {
       "slug": "pets",
@@ -50,7 +50,7 @@
     {
       "slug": "garden",
       "name": "Plants & Garden",
-      "title": "Indoor Plant Stands, Grow Lights and Garden Finds",
+      "title": "Plant Stands, Grow Lights and Garden Finds",
       "intro": "Stands, lights and gear that help plants thrive indoors all year round.",
       "meta": "Indoor plant stands with grow lights, seed starter trays and solar motion lights: popular Amazon garden finds for plant lovers, scored by GreatAtHome."
     }
@@ -71,8 +71,9 @@
       "alt": "French fries cooking in an air fryer basket",
       "score": 9.6,
       "badge": "Best seller",
-      "sales_est": "20K",
-      "checked": "2026-11-29"
+      "sales_est": "4,000+",
+      "checked": "2026-12-05",
+      "bsr": "#50 in Kitchen & Dining (parseshelf 2026-12-05)"
     },
     {
       "cat": "kitchen",
@@ -90,7 +91,8 @@
       "score": 9.2,
       "badge": "Gift idea",
       "sales_est": "30K",
-      "checked": "2026-11-29"
+      "checked": "2026-12-05",
+      "bsr": "#23 in Kitchen Utensils & Gadgets (parseshelf 2026-12-05)"
     },
     {
       "cat": "kitchen",
@@ -108,7 +110,8 @@
       "score": 9.0,
       "badge": "Best seller",
       "sales_est": "40K",
-      "checked": "2026-11-29"
+      "checked": "2026-12-05",
+      "bsr": "#16 in Kitchen Utensils & Gadgets (parseshelf 2026-12-05)"
     },
     {
       "cat": "organization",
@@ -126,7 +129,7 @@
       "score": 9.1,
       "badge": "Highly rated",
       "sales_est": "5K (down 60% m/m, watch)",
-      "checked": "2026-11-29"
+      "checked": "2026-12-05"
     },
     {
       "cat": "organization",
@@ -144,7 +147,7 @@
       "score": 9.0,
       "badge": "Best seller",
       "sales_est": "10K",
-      "checked": "2026-11-29"
+      "checked": "2026-12-05"
     },
     {
       "cat": "furniture",
@@ -161,8 +164,9 @@
       "alt": "Standing lamp beside a bed",
       "score": 8.9,
       "badge": "Highly rated",
-      "sales_est": "5K",
-      "checked": "2026-11-29"
+      "sales_est": "9,300+",
+      "checked": "2026-12-05",
+      "bsr": "#40 in Office Lighting (parseshelf 2026-12-05)"
     },
     {
       "cat": "home-improvement",
@@ -180,7 +184,7 @@
       "score": 9.5,
       "badge": "Best seller",
       "sales_est": "10K",
-      "checked": "2026-11-29"
+      "checked": "2026-12-05"
     },
     {
       "cat": "pets",
@@ -198,7 +202,7 @@
       "score": 8.7,
       "badge": "Highly rated",
       "sales_est": "4K",
-      "checked": "2026-11-29"
+      "checked": "2026-12-05"
     },
     {
       "cat": "garden",
@@ -216,7 +220,7 @@
       "score": 8.6,
       "badge": "Trending",
       "sales_est": "3K",
-      "checked": "2026-11-29"
+      "checked": "2026-12-05"
     },
     {
       "cat": "kitchen",
@@ -233,8 +237,9 @@
       "alt": "Three smoothie drinks on a table",
       "score": 9.4,
       "badge": "Best seller",
-      "sales_est": "30K",
-      "checked": "2026-11-29"
+      "sales_est": "3,300+",
+      "checked": "2026-12-05",
+      "bsr": "#99 in Kitchen & Dining (parseshelf 2026-12-05)"
     },
     {
       "cat": "organization",
@@ -251,8 +256,9 @@
       "alt": "Labeled storage drawers",
       "score": 9.1,
       "badge": "Highly rated",
-      "sales_est": "10K",
-      "checked": "2026-11-29"
+      "sales_est": "11,250+",
+      "checked": "2026-12-05",
+      "bsr": "#37 in Bath (parseshelf 2026-12-05)"
     },
     {
       "cat": "home-improvement",
@@ -270,7 +276,8 @@
       "score": 9.2,
       "badge": "Best seller",
       "sales_est": "10K",
-      "checked": "2026-11-29"
+      "checked": "2026-12-05",
+      "bsr": "#2 in Lighting & Ceiling Fans (parseshelf 2026-12-05)"
     },
     {
       "cat": "pets",
@@ -288,7 +295,7 @@
       "score": 9.0,
       "badge": "Best seller",
       "sales_est": "10K",
-      "checked": "2026-11-29"
+      "checked": "2026-12-05"
     },
     {
       "cat": "furniture",
@@ -306,7 +313,8 @@
       "score": 8.8,
       "badge": "Best seller",
       "sales_est": "6K",
-      "checked": "2026-11-29"
+      "checked": "2026-12-05",
+      "bsr": "#70 in Office Furniture & Accessories (parseshelf 2026-12-05)"
     },
     {
       "cat": "furniture",
@@ -323,8 +331,9 @@
       "alt": "Table lamp on a wooden nightstand",
       "score": 8.7,
       "badge": "Trending",
-      "sales_est": "10K",
-      "checked": "2026-11-29"
+      "sales_est": "6,100+",
+      "checked": "2026-12-05",
+      "bsr": "#54 in Lighting & Ceiling Fans (parseshelf 2026-12-05)"
     },
     {
       "cat": "garden",
@@ -342,7 +351,7 @@
       "score": 8.8,
       "badge": "Highly rated",
       "sales_est": "10K",
-      "checked": "2026-11-29"
+      "checked": "2026-12-05"
     },
     {
       "cat": "garden",
@@ -359,8 +368,9 @@
       "alt": "Garden path lit at night",
       "score": 8.9,
       "badge": "Best seller",
-      "sales_est": "#3 in Outdoor Decor (parseshelf 2026-11-14)",
-      "checked": "2026-11-29"
+      "sales_est": "10K+ bought past month",
+      "checked": "2026-12-05",
+      "bsr": "#4 in Outdoor Decor (parseshelf 2026-12-05)"
     },
     {
       "cat": "home-improvement",
@@ -378,7 +388,7 @@
       "score": 8.8,
       "badge": "Trending",
       "sales_est": "2K",
-      "checked": "2026-11-29"
+      "checked": "2026-12-05"
     },
     {
       "cat": "pets",
@@ -395,26 +405,9 @@
       "alt": "Tabby cat eating from a white and gray automatic pet feeder",
       "score": 9.0,
       "badge": "Best seller",
-      "sales_est": "3K",
-      "checked": "2026-11-29"
-    },
-    {
-      "cat": "organization",
-      "asin": "B0FD4CF9WJ",
-      "name": "HOLDN' STORAGE Pull-Out Bakeware Organizer",
-      "short": "A slide-out rack that stands baking sheets, pans and cutting boards upright so you can grab one without unstacking the rest.",
-      "points": [
-        "Adjustable dividers",
-        "Heavy-duty chrome steel, slides out of the cabinet",
-        "Lifetime limited warranty"
-      ],
-      "best": "Baking sheets and cutting boards",
-      "photo": "photo-1786413847287-b746f56cd1af",
-      "alt": "Pulled-out kitchen drawer with dividers holding muffin pans and cutting boards upright",
-      "score": 9.1,
-      "badge": "Highly rated",
-      "sales_est": null,
-      "checked": "2026-11-29"
+      "sales_est": "6K+ bought past month",
+      "checked": "2026-12-05",
+      "bsr": "#21 in Small Animals (parseshelf 2026-12-05)"
     },
     {
       "cat": "kitchen",
@@ -431,9 +424,9 @@
       "alt": "Black stand mixer on a kitchen counter next to an open cookbook and eggs",
       "score": 9.4,
       "badge": "Best seller",
-      "bsr": "#12 in Kitchen Small Appliances",
+      "bsr": "#87 in Kitchen & Dining (parseshelf 2026-12-05)",
       "bought_past_month": null,
-      "checked": "2026-11-29"
+      "checked": "2026-12-05"
     },
     {
       "cat": "kitchen",
@@ -450,9 +443,9 @@
       "alt": "Hand mixer beating batter in a clear glass bowl",
       "score": 9.0,
       "badge": "Best seller",
-      "bsr": "#26 in Kitchen & Dining",
+      "bsr": "#36 in Kitchen & Dining (parseshelf 2026-12-05)",
       "bought_past_month": null,
-      "checked": "2026-11-29"
+      "checked": "2026-12-05"
     },
     {
       "cat": "kitchen",
@@ -469,9 +462,9 @@
       "alt": "Drip coffee maker on a kitchen counter next to a grinder and bags of coffee",
       "score": 8.9,
       "badge": "Best seller",
-      "bsr": "#7 in Kitchen Small Appliances",
+      "bsr": "#70 in Kitchen & Dining (Nov 30) (parseshelf 2026-12-05)",
       "bought_past_month": null,
-      "checked": "2026-11-29"
+      "checked": "2026-12-05"
     },
     {
       "cat": "kitchen",
@@ -488,9 +481,9 @@
       "alt": "Immersion blender and whisk attachment standing on a kitchen counter",
       "score": 8.8,
       "badge": "Highly rated",
-      "bsr": "#19 in Kitchen Small Appliances",
+      "bsr": "#87 in Kitchen & Dining (Nov 30) (parseshelf 2026-12-05)",
       "bought_past_month": null,
-      "checked": "2026-11-29"
+      "checked": "2026-12-05"
     },
     {
       "cat": "kitchen",
@@ -507,9 +500,9 @@
       "alt": "Three colorful metal water bottles lying on a white surface",
       "score": 9.3,
       "badge": "Trending",
-      "bsr": "#2 in Kitchen & Dining",
+      "bsr": "#1 in Kitchen & Dining (parseshelf 2026-12-05)",
       "bought_past_month": null,
-      "checked": "2026-11-29"
+      "checked": "2026-12-05"
     },
     {
       "cat": "kitchen",
@@ -526,9 +519,9 @@
       "alt": "Electric kettle on a wooden windowsill with snow outside",
       "score": 8.9,
       "badge": "Best seller",
-      "bsr": "#14 in Kitchen Small Appliances",
+      "bsr": "#1 in Coffee, Tea & Espresso (parseshelf 2026-12-05)",
       "bought_past_month": null,
-      "checked": "2026-11-29"
+      "checked": "2026-12-05"
     },
     {
       "cat": "kitchen",
@@ -545,9 +538,9 @@
       "alt": "Stainless steel tumbler standing on a rock by the water",
       "score": 9.2,
       "badge": "Gift idea",
-      "bsr": "#21 in Kitchen & Dining",
+      "bsr": "#14 in Kitchen & Dining (parseshelf 2026-12-05)",
       "bought_past_month": null,
-      "checked": "2026-11-29"
+      "checked": "2026-12-05"
     },
     {
       "cat": "home-improvement",
@@ -566,7 +559,7 @@
       "badge": "Best seller",
       "bsr": "#17 in Power Tools",
       "bought_past_month": null,
-      "checked": "2026-11-29"
+      "checked": "2026-12-05"
     },
     {
       "cat": "home-improvement",
@@ -583,9 +576,9 @@
       "alt": "Yellow and black 20V cordless drill on a workbench next to a tape measure",
       "score": 9.5,
       "badge": "Best seller",
-      "bsr": "#2 in Power Tools",
+      "bsr": "#81 in Tools & Home Improvement (parseshelf 2026-12-05)",
       "bought_past_month": null,
-      "checked": "2026-11-29"
+      "checked": "2026-12-05"
     },
     {
       "cat": "home-improvement",
@@ -604,7 +597,7 @@
       "badge": "Best seller",
       "bsr": "#12 in Power Tools",
       "bought_past_month": null,
-      "checked": "2026-11-29"
+      "checked": "2026-12-05"
     },
     {
       "cat": "home-improvement",
@@ -623,7 +616,7 @@
       "badge": "Highly rated",
       "bsr": "#20 in Power Tools",
       "bought_past_month": null,
-      "checked": "2026-11-29"
+      "checked": "2026-12-05"
     },
     {
       "cat": "pets",
@@ -642,7 +635,7 @@
       "badge": "Best seller",
       "bsr": "#30 in Dog Beds",
       "bought_past_month": null,
-      "checked": "2026-11-29"
+      "checked": "2026-12-05"
     },
     {
       "cat": "garden",
@@ -659,9 +652,9 @@
       "alt": "Hand holding a garden hose watering green plants",
       "score": 8.9,
       "badge": "Best seller",
-      "bsr": "#29 in Lawn & Garden",
+      "bsr": "#25 in Gardening (parseshelf 2026-12-05)",
       "bought_past_month": null,
-      "checked": "2026-11-29"
+      "checked": "2026-12-05"
     },
     {
       "cat": "pets",
@@ -678,9 +671,9 @@
       "alt": "Scruffy dark dog relaxing in a grey dog bed",
       "score": 9.0,
       "badge": "Best seller",
-      "bsr": "#4 in Dog Beds",
+      "bsr": "#93 in Dogs (Dec 2) (parseshelf 2026-12-05)",
       "bought_past_month": null,
-      "checked": "2026-11-29"
+      "checked": "2026-12-05"
     },
     {
       "cat": "garden",
@@ -697,9 +690,9 @@
       "alt": "Eggs frying on a flat-top griddle outdoors",
       "score": 9.3,
       "badge": "Trending",
-      "bsr": "#11 in Outdoor Cooking",
+      "bsr": "#11 in Grills & Outdoor Cooking (Nov 29) (parseshelf 2026-12-05)",
       "bought_past_month": "800+",
-      "checked": "2026-11-29",
+      "checked": "2026-12-05",
       "sales_est": "5.5K+ (parseshelf), #89 to #11 in a week"
     },
     {
@@ -717,9 +710,9 @@
       "alt": "Person holding a bowl of soup in front of a slow cooker",
       "score": 9.0,
       "badge": "Best seller",
-      "bsr": "#20 in Kitchen & Dining",
+      "bsr": "#10 in Kitchen & Dining (parseshelf 2026-12-05)",
       "bought_past_month": null,
-      "checked": "2026-11-29"
+      "checked": "2026-12-05"
     },
     {
       "cat": "kitchen",
@@ -736,9 +729,9 @@
       "alt": "Oil-free air fryer on a kitchen counter",
       "score": 9.2,
       "badge": "Best seller",
-      "bsr": "#8 in Kitchen Small Appliances",
+      "bsr": "#76 in Kitchen & Dining (Dec 2) (parseshelf 2026-12-05)",
       "bought_past_month": null,
-      "checked": "2026-11-29"
+      "checked": "2026-12-05"
     },
     {
       "cat": "kitchen",
@@ -755,9 +748,9 @@
       "alt": "Hand holding a large insulated tumbler",
       "score": 9.1,
       "badge": "Trending",
-      "bsr": "#16 in Kitchen & Dining",
+      "bsr": "#20 in Kitchen & Dining (parseshelf 2026-12-05)",
       "bought_past_month": null,
-      "checked": "2026-11-29"
+      "checked": "2026-12-05"
     },
     {
       "cat": "furniture",
@@ -774,9 +767,9 @@
       "alt": "Bookshelf filled with books in a room",
       "score": 8.6,
       "badge": "Best seller",
-      "bsr": "#12 in Furniture",
+      "bsr": "#16 in Furniture (parseshelf 2026-12-05)",
       "bought_past_month": null,
-      "checked": "2026-11-29"
+      "checked": "2026-12-05"
     },
     {
       "cat": "furniture",
@@ -793,9 +786,9 @@
       "alt": "Large flat screen TV mounted on a living room wall",
       "score": 9.1,
       "badge": "Best seller",
-      "bsr": "#7 in Furniture",
+      "bsr": "#9 in Furniture (parseshelf 2026-12-05)",
       "bought_past_month": null,
-      "checked": "2026-11-29"
+      "checked": "2026-12-05"
     },
     {
       "cat": "furniture",
@@ -812,9 +805,9 @@
       "alt": "Black metal bed frame near a window",
       "score": 9.0,
       "badge": "Best seller",
-      "bsr": "#2 in Furniture",
+      "bsr": "#8 in Furniture (parseshelf 2026-12-05)",
       "bought_past_month": null,
-      "checked": "2026-11-29"
+      "checked": "2026-12-05"
     },
     {
       "cat": "furniture",
@@ -833,7 +826,7 @@
       "badge": "Best seller",
       "bsr": "#4 in Furniture",
       "bought_past_month": null,
-      "checked": "2026-11-29"
+      "checked": "2026-12-05"
     },
     {
       "cat": "furniture",
@@ -850,9 +843,9 @@
       "alt": "Office chair beside a home office desk with a laptop",
       "score": 8.5,
       "badge": "Best seller",
-      "bsr": "#20 in Furniture",
+      "bsr": "#11 in Furniture (parseshelf 2026-12-05)",
       "bought_past_month": null,
-      "checked": "2026-11-29"
+      "checked": "2026-12-05"
     },
     {
       "cat": "furniture",
@@ -869,9 +862,9 @@
       "alt": "Light wood dresser with three drawers",
       "score": 8.5,
       "badge": "Trending",
-      "bsr": "#27 in Furniture",
+      "bsr": "#13 in Furniture (parseshelf 2026-12-05)",
       "bought_past_month": null,
-      "checked": "2026-11-29"
+      "checked": "2026-12-05"
     },
     {
       "cat": "furniture",
@@ -888,9 +881,10 @@
       "alt": "Striped storage ottoman with pillows and a blanket",
       "score": 8.8,
       "badge": "Best seller",
-      "bsr": "#5 in Living Room Furniture",
+      "bsr": "#80 in Furniture (parseshelf 2026-12-05)",
       "bought_past_month": null,
-      "checked": "2026-11-29"
+      "checked": "2026-12-05",
+      "sales_est": "9,050+"
     },
     {
       "cat": "pets",
@@ -909,7 +903,7 @@
       "badge": "Best seller",
       "bsr": "#1 in Dog Crates",
       "bought_past_month": null,
-      "checked": "2026-11-29"
+      "checked": "2026-12-05"
     },
     {
       "cat": "pets",
@@ -926,9 +920,9 @@
       "alt": "Close-up of a bowl of dry dog food",
       "score": 9.0,
       "badge": "Best seller",
-      "bsr": "#19 in Pet Supplies",
+      "bsr": "#12 in Dogs (parseshelf 2026-12-05)",
       "bought_past_month": null,
-      "checked": "2026-11-29"
+      "checked": "2026-12-05"
     },
     {
       "cat": "garden",
@@ -945,9 +939,10 @@
       "alt": "Leaf blower clearing fallen autumn leaves",
       "score": 9.1,
       "badge": "Best seller",
-      "bsr": "#9 in Outdoor Power Tools",
+      "bsr": "#10 in Mowers & Outdoor Power Tools (Dec 1) (parseshelf 2026-12-05)",
       "bought_past_month": null,
-      "checked": "2026-11-29"
+      "checked": "2026-12-05",
+      "sales_est": "1K+ bought past month"
     },
     {
       "cat": "garden",
@@ -964,9 +959,9 @@
       "alt": "Man using a power washer to clean pavement",
       "score": 8.9,
       "badge": "Best seller",
-      "bsr": "#11 in Outdoor Power Tools",
+      "bsr": "#21 in Mowers & Outdoor Power Tools (parseshelf 2026-12-05)",
       "bought_past_month": null,
-      "checked": "2026-11-29"
+      "checked": "2026-12-05"
     },
     {
       "cat": "garden",
@@ -983,9 +978,9 @@
       "alt": "Man in a plaid shirt using a string trimmer on a green lawn",
       "score": 8.7,
       "badge": "Best seller",
-      "bsr": "#28 in Outdoor Power Tools",
+      "bsr": "#54 in Mowers & Outdoor Power Tools (parseshelf 2026-12-05)",
       "bought_past_month": null,
-      "checked": "2026-11-29"
+      "checked": "2026-12-05"
     },
     {
       "cat": "organization",
@@ -1004,7 +999,7 @@
       "badge": "Best seller",
       "bsr": "Top 10 in Storage Racks, Shelves & Drawers",
       "bought_past_month": null,
-      "checked": "2026-11-29"
+      "checked": "2026-12-05"
     },
     {
       "cat": "organization",
@@ -1023,7 +1018,7 @@
       "badge": "Trending",
       "bsr": "#9 in Garage Storage",
       "bought_past_month": null,
-      "checked": "2026-11-29"
+      "checked": "2026-12-05"
     },
     {
       "cat": "kitchen",
@@ -1040,9 +1035,10 @@
       "alt": "Blender filled with ingredients for a smoothie",
       "score": 8.6,
       "badge": "Best seller",
-      "bsr": "#17 in Kitchen Small Appliances",
+      "bsr": "#40 in Kitchen & Dining (parseshelf 2026-12-05)",
       "bought_past_month": null,
-      "checked": "2026-11-29"
+      "checked": "2026-12-05",
+      "sales_est": "4,250+"
     },
     {
       "cat": "pets",
@@ -1061,7 +1057,7 @@
       "badge": "Highly rated",
       "bsr": "#13 in Dog Doors, Gates & Ramps",
       "bought_past_month": null,
-      "checked": "2026-11-29"
+      "checked": "2026-12-05"
     },
     {
       "cat": "pets",
@@ -1080,7 +1076,7 @@
       "badge": "Best seller",
       "bsr": "#22 in Pet Supplies",
       "bought_past_month": null,
-      "checked": "2026-11-29"
+      "checked": "2026-12-05"
     },
     {
       "cat": "garden",
@@ -1097,9 +1093,9 @@
       "alt": "Gray and black camping chair outdoors",
       "score": 9.2,
       "badge": "Best seller",
-      "bsr": "#1 in Patio Furniture & Accessories",
+      "bsr": "#31 in Patio, Lawn & Garden (parseshelf 2026-12-05)",
       "bought_past_month": null,
-      "checked": "2026-11-29"
+      "checked": "2026-12-05"
     },
     {
       "cat": "kitchen",
@@ -1118,7 +1114,7 @@
       "badge": "Gift pick",
       "bsr": "Amazon best seller per third-party sources (rank not re-verified 30/11)",
       "bought_past_month": null,
-      "checked": "2026-11-30"
+      "checked": "2026-12-05"
     },
     {
       "cat": "kitchen",
@@ -1137,7 +1133,7 @@
       "badge": "Gift pick",
       "bsr": "Popular best seller per third-party sources (rank not re-verified 30/11)",
       "bought_past_month": null,
-      "checked": "2026-11-30"
+      "checked": "2026-12-05"
     },
     {
       "cat": "kitchen",
@@ -1156,7 +1152,7 @@
       "badge": "Gift pick",
       "bsr": "Popular gift per third-party sources (rank not re-verified 01/12)",
       "bought_past_month": null,
-      "checked": "2026-12-01"
+      "checked": "2026-12-05"
     },
     {
       "cat": "kitchen",
@@ -1175,7 +1171,7 @@
       "badge": "Gift pick",
       "bsr": "Long-time Amazon best seller per third-party sources (rank not re-verified 02/12)",
       "bought_past_month": null,
-      "checked": "2026-12-02"
+      "checked": "2026-12-05"
     },
     {
       "cat": "kitchen",
@@ -1194,7 +1190,7 @@
       "badge": "Gift pick",
       "bsr": "Popular pour-over brewer per third-party sources (rank not re-verified 02/12)",
       "bought_past_month": null,
-      "checked": "2026-12-02"
+      "checked": "2026-12-05"
     },
     {
       "cat": "organization",
@@ -1213,7 +1209,7 @@
       "badge": "New Year reset",
       "bsr": "Popular Amazon pantry organizer per third-party sources (rank not re-verified 03/12)",
       "bought_past_month": null,
-      "checked": "2026-12-03"
+      "checked": "2026-12-05"
     },
     {
       "cat": "organization",
@@ -1232,7 +1228,7 @@
       "badge": "New Year reset",
       "bsr": "Popular Amazon pantry organizer per third-party sources (rank not re-verified 04/12)",
       "bought_past_month": null,
-      "checked": "2026-12-04"
+      "checked": "2026-12-05"
     }
   ],
   "guides": [
@@ -1444,23 +1440,22 @@
       "title": "Best Gifts for Home Cooks Who Have Everything (2026)",
       "seo_title": "Best Gifts for Home Cooks Who Have Everything",
       "meta": "Gift ideas for the home cook who already owns the basics: an enameled Dutch oven, a home espresso machine, a two-basket air fryer, a blender system and more.",
-      "intro": "Shopping for someone whose kitchen already looks complete is tricky. The trick is to skip the basics and give an upgrade they would not buy for themselves. These five best-sellers from our site each open up a new kind of cooking, from cafe drinks to slow-braised stews.",
+      "intro": "Shopping for someone whose kitchen already looks complete is tricky. The trick is to skip the basics and give an upgrade they would not buy for themselves. These four best-sellers from our site each open up a new kind of cooking, from cafe drinks to slow-braised stews.",
       "table": true,
       "items": [
         "B000N4WN08",
         "B07JVD78TT",
         "B0B15Q3HCQ",
-        "B00939I7EK",
-        "B0FD4CF9WJ"
+        "B00939I7EK"
       ],
       "sections": [
         [
           "How we picked",
-          "We chose popular Amazon best-sellers already featured on GreatAtHome that a well-stocked kitchen often still lacks. Each one either adds a new skill (espresso, bread, big-batch blending) or makes an everyday job easier (cooking two dishes at once, finding the right baking sheet)."
+          "We chose popular Amazon best-sellers already featured on GreatAtHome that a well-stocked kitchen often still lacks. Each one either adds a new skill (espresso, bread, big-batch blending) or makes an everyday job easier (cooking two dishes at once)."
         ],
         [
           "Match the gift to the cook",
-          "For the soup, stew and bread lover, an enameled Dutch oven goes from stovetop to oven to table. For the coffee fan, a compact espresso machine brings lattes and cappuccinos home. For the family cook, a two-basket air fryer finishes the main dish and the side together. For the smoothie and meal-prep fan, a blender and food processor system does both jobs. And for the cook with a messy cabinet, a pull-out bakeware rack is a small gift they will thank you for every day."
+          "For the soup, stew and bread lover, an enameled Dutch oven goes from stovetop to oven to table. For the coffee fan, a compact espresso machine brings lattes and cappuccinos home. For the family cook, a two-basket air fryer finishes the main dish and the side together. And for the smoothie and meal-prep fan, a blender and food processor system does both jobs."
         ],
         [
           "Gift timing",
@@ -1471,8 +1466,7 @@
         "B000N4WN08": "Enameled cast iron is heavy, so it is not the easiest pot for someone who has trouble lifting.",
         "B07JVD78TT": "It makes espresso and frothed milk, but you still need ground coffee and some practice to pull good shots.",
         "B0B15Q3HCQ": "A 10-quart, two-basket air fryer takes up real counter space in a small kitchen.",
-        "B00939I7EK": "With a 72-oz pitcher and a food processor bowl, it is a big system with several parts to store.",
-        "B0FD4CF9WJ": "Measure the cabinet first: the rack needs to fit the width and depth of the cabinet it goes in."
+        "B00939I7EK": "With a 72-oz pitcher and a food processor bowl, it is a big system with several parts to store."
       },
       "verdict": "For the coffee lover, the Breville Bambino Plus is the standout gift. For anyone who loves cozy cooking, the Lodge enameled Dutch oven is a classic they will use for years.",
       "faq": [
@@ -1483,10 +1477,6 @@
         [
           "Is a Dutch oven a good gift?",
           "Yes. A good enameled Dutch oven works for soups, stews, braises and bread, and lasts for many years."
-        ],
-        [
-          "What is a useful kitchen gift that saves space?",
-          "Organizers like a pull-out bakeware rack free up cabinet space and make everyday cooking easier."
         ]
       ]
     },
