@@ -199,7 +199,7 @@ def render_story(prod, e, slug):
         s["words"] = s.get("caption", s["say"]).split()
         s["trans"] = TRANS[i % len(TRANS)]
     tag = tag_layer(prod["name"])
-    cta = cta_layer(prod["name"], float(prod["score"]), prod["best"], "Link on our channel page")
+    cta = cta_layer(prod["name"], float(prod["score"]), prod["best"], e.get("cta_label", "Tap the link to shop" if slug.endswith("-pin") else "Link on our channel page"))
 
     def scene_frame(i, tt):
         s = scenes[i]

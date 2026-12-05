@@ -1976,5 +1976,189 @@
   ],
   "cta_photo": "photo-1561297331-a9c00b9c2c44",
   "cta_say": "Save this idea. Tap the link to see it on Amazon."
+ },
+ {
+  "slug": "yeti-vs-stanley-tumbler-gift-2026",
+  "asin": "B0H3CRP1SR",
+  "style": "list",
+  "format": "X vs Y comparison (gift)",
+  "title": "YETI vs Stanley Tumbler: Which One Makes the Better Stocking Stuffer? (2026)",
+  "voice": "en-US-GuyNeural",
+  "rate": "-1%",
+  "bpm": 100,
+  "music_seed": 2,
+  "scenes": [
+   {
+    "photo": "photo-1625708458528-802ec79b1ed8",
+    "say": "Which tumbler should you actually gift this year, a YETI or a Stanley? They look alike on the shelf, but they are built for two very different kinds of days. In the next few minutes, you will know exactly which one fits the person on your list.",
+    "chapter": "Intro",
+    "card": {
+     "type": "title",
+     "text": "YETI vs Stanley Tumbler",
+     "sub": "Which one is the better gift?"
+    }
+   },
+   {
+    "photo": "photo-1578496357126-140eaf039055",
+    "say": "On one side, the YETI Rambler, twenty ounces, with the MagSlider lid. On the other, the Stanley IceFlow two point oh, thirty ounces, with a flip-up straw. Both are popular best-sellers. The question is not which is better. It is which one matches how they drink.",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1563253746-350a0a877afa",
+    "say": "Before we compare, picture the person you are buying for, and answer three quick questions. Do they mostly drink hot coffee, or cold water all day? Do they drive a lot, with a small cup holder? And do they toss their cup into a bag?",
+    "chapter": "How to choose",
+    "card": {
+     "type": "points",
+     "head": "Ask yourself",
+     "items": [
+      "Hot coffee or cold water all day?",
+      "Lots of driving, small cup holder?",
+      "Does the cup ride in a bag?"
+     ]
+    }
+   },
+   {
+    "photo": "photo-1570222094114-d054a817e56b",
+    "say": "Keep those answers in mind. By the end, they will point you straight to one of these two cups."
+   },
+   {
+    "photo": "photo-1578496357126-140eaf039055",
+    "say": "Option A: the YETI Rambler, twenty ounces. This is the commuter's cup. Double-wall vacuum insulation keeps morning coffee hot, or an iced drink cold, for hours, and the size fits in most car cup holders.",
+    "chapter": "A: YETI Rambler 20 oz",
+    "card": {
+     "type": "number",
+     "n": 1,
+     "label": "A",
+     "asin": "B0H3CRP1SR"
+    }
+   },
+   {
+    "photo": "photo-1578496357126-140eaf039055",
+    "say": "The MagSlider lid uses a small magnet that slides open to sip and closed to keep the heat in. It pops off for cleaning, and the whole tumbler is dishwasher safe. Simple, sturdy, and easy to live with every day.",
+    "card": {
+     "type": "points",
+     "head": "Why people like it",
+     "items": [
+      "Double-wall vacuum insulated steel",
+      "Magnetic MagSlider sip lid",
+      "Dishwasher safe, fits most cup holders"
+     ]
+    },
+    "focus": [
+     0.45,
+     0.4
+    ]
+   },
+   {
+    "photo": "photo-1574359172160-c7ae4fadcacc",
+    "say": "The honest limit: twenty ounces is a medium-size cup. For someone who wants water all day long, it means refills. It is a coffee and commute cup more than a hydration cup.",
+    "card": {
+     "type": "limit",
+     "head": "Keep in mind",
+     "text": "20 oz means refills for all-day water drinkers"
+    }
+   },
+   {
+    "photo": "photo-1692411643820-86e678337b5b",
+    "say": "Option B: the Stanley IceFlow two point oh, thirty ounces. This is the all-day water cup. It holds half again as much as the YETI, and it has a carry handle, so it goes from the car to the desk to the gym.",
+    "chapter": "B: Stanley IceFlow 2.0 30 oz",
+    "card": {
+     "type": "number",
+     "n": 2,
+     "label": "B",
+     "asin": "B0DR9PMK1W"
+    }
+   },
+   {
+    "photo": "photo-1692411643820-86e678337b5b",
+    "say": "The flip-up straw snaps shut, and the lid is built to resist leaks, so it can ride in a bag. It is insulated stainless steel, and it is dishwasher safe too. For cold drinks sipped through a straw, it is very easy to love.",
+    "card": {
+     "type": "points",
+     "head": "Why people like it",
+     "items": [
+      "30 oz with an easy-carry handle",
+      "Flip-up straw lid, leak resistant",
+      "Insulated steel, dishwasher safe"
+     ]
+    },
+    "focus": [
+     0.55,
+     0.45
+    ]
+   },
+   {
+    "photo": "photo-1573613442206-fbbc2a5c487f",
+    "say": "The honest limit: at thirty ounces, it is a big cup, and it may not fit every small car cup holder. And a straw lid is made for cold drinks, so it is not the one for hot coffee.",
+    "card": {
+     "type": "limit",
+     "head": "Keep in mind",
+     "text": "Big cup, may not fit small cup holders; straw is for cold drinks"
+    }
+   },
+   {
+    "photo": "photo-1625708458528-802ec79b1ed8",
+    "say": "Now, head to head. Hot coffee: the YETI wins, with a sip lid made to keep heat in. Fitting a small car cup holder: the YETI again, thanks to its smaller size.",
+    "chapter": "Head to head",
+    "card": {
+     "type": "points",
+     "head": "Head to head",
+     "items": [
+      "Hot coffee: YETI",
+      "Small cup holders: YETI",
+      "All-day water: Stanley",
+      "Riding in a bag: Stanley"
+     ]
+    }
+   },
+   {
+    "photo": "photo-1563253746-350a0a877afa",
+    "say": "All-day water: the Stanley, with thirty ounces and a straw that makes sipping easy. Riding in a bag or a gym tote: the Stanley again, with its leak-resistant flip straw and handle."
+   },
+   {
+    "photo": "photo-1578496357126-140eaf039055",
+    "say": "So who should get which? Choose the YETI Rambler for the coffee lover, the commuter, or anyone who drives a lot and wants a cup that fits the car and keeps coffee hot.",
+    "chapter": "Who should get which",
+    "card": {
+     "type": "verdict",
+     "head": "Pick the YETI if",
+     "items": [
+      "They drink hot coffee",
+      "They commute by car",
+      "They want a compact cup"
+     ]
+    }
+   },
+   {
+    "photo": "photo-1692411643820-86e678337b5b",
+    "say": "Choose the Stanley IceFlow for the water drinker, the gym goer, the student or the office worker who wants one big cold drink that lasts the whole day.",
+    "card": {
+     "type": "verdict",
+     "head": "Pick the Stanley if",
+     "items": [
+      "They drink cold water all day",
+      "They carry it in a bag",
+      "They want the bigger size"
+     ]
+    }
+   },
+   {
+    "photo": "photo-1625708458528-802ec79b1ed8",
+    "say": "Our verdict: both make a great stocking stuffer, as long as you match the cup to the habit. Hot coffee and driving, go YETI. Cold water all day, go Stanley. And if you still can't decide, tell me in the comments who you are buying for, and I will help you pick.",
+    "chapter": "Verdict"
+   },
+   {
+    "photo": "photo-1578496357126-140eaf039055",
+    "say": "Links to both tumblers, and our full stocking stuffer guide, are in the description. Subscribe for daily home finds. Thanks for watching.",
+    "chapter": "Links",
+    "card": {
+     "type": "cta",
+     "head": "Links in the description",
+     "text": "GreatAtHome stocking stuffer guide"
+    }
+   }
+  ]
  }
 ]
