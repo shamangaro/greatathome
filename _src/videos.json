@@ -2428,5 +2428,91 @@
   ],
   "cta_photo": "photo-1714646828046-9f555ebc9d62",
   "cta_say": "Save this idea. Tap the link to see it on Amazon."
+ },
+ {
+  "slug": "senior-dog-bed-before-after-pin",
+  "asin": "B089RGDQBB",
+  "style": "story",
+  "format": "pinterest cut",
+  "voice": "en-US-GuyNeural",
+  "rate": "+2%",
+  "bpm": 88,
+  "music_seed": 3,
+  "scenes": [
+   {
+    "photo": "photo-1779247751222-34671afa1be5",
+    "say": "Older dog, finally sleeping comfy."
+   },
+   {
+    "photo": "photo-1779247751222-34671afa1be5",
+    "say": "Bolster sides to rest a tired head.",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   {
+    "photo": "photo-1618307987789-79e5930f902e",
+    "say": "Before: turning circles on a thin bed."
+   }
+  ],
+  "cta_photo": "photo-1779247751222-34671afa1be5",
+  "cta_say": "Save this idea. Tap the link to see it on Amazon."
+ },
+ {
+  "slug": "pantry-airtight-containers-before-after-pin",
+  "asin": "B07TBBL1C2",
+  "style": "story",
+  "format": "pinterest cut",
+  "voice": "en-US-AriaNeural",
+  "rate": "+2%",
+  "bpm": 102,
+  "music_seed": 0,
+  "scenes": [
+   {
+    "photo": "photo-1782097551734-c03eec55c538",
+    "say": "Pantry after: neat rows, see everything."
+   },
+   {
+    "photo": "photo-1546611723-b1c17708a946",
+    "say": "Airtight containers seal with one push.",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1786396798357-ac8ba6704d89",
+    "say": "Before: open bags and stale cereal."
+   }
+  ],
+  "cta_photo": "photo-1546611723-b1c17708a946",
+  "cta_say": "Save this idea. Tap the link to see it on Amazon."
+ },
+ {
+  "slug": "under-cabinet-lights-glow-up-pin",
+  "asin": "B0BDF8CVBN",
+  "style": "story",
+  "format": "pinterest cut",
+  "voice": "en-US-JennyNeural",
+  "rate": "+1%",
+  "bpm": 96,
+  "music_seed": 2,
+  "scenes": [
+   {
+    "photo": "photo-1772567732993-3c546ee1a52c",
+    "say": "Bright counters at night, no electrician."
+   },
+   {
+    "photo": "photo-1516490394832-6c4c8e26b15b",
+    "say": "Stick-on lights turn on when you walk in."
+   },
+   {
+    "photo": "photo-1732964970924-cfd03c5b2267",
+    "say": "Before: a dark counter after sunset."
+   }
+  ],
+  "cta_photo": "photo-1772567732993-3c546ee1a52c",
+  "cta_say": "Save this idea. Tap the link to see it on Amazon."
  }
 ]
