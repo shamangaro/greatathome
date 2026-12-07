@@ -1,0 +1,27 @@
+{
+ "amazon_by_asin": {
+  "ax-B000OXAES6": 2,
+  "ax-B089RGDQBB": 1,
+  "ax-B08DRSYPS1": 1
+ },
+ "day": "20261206",
+ "pages": {
+  "p-guides_best_gifts_for_dog_and_cat_lovers": 4,
+  "p-guides_best_gifts_for_renters_first_apar": 4,
+  "p-guides_best_secret_santa_white_elephant_": 3,
+  "p-guides_best_stocking_stuffers_for_home_l": 4,
+  "p-guides_new_puppy_checklist": 4,
+  "p-home": 3,
+  "p-pets": 1
+ },
+ "read_at": "2026-12-07T01:19:57Z",
+ "sources": {
+  "s-direct": 15,
+  "s-pinterest": 2
+ },
+ "totals": {
+  "a": 4,
+  "u": 17,
+  "v": 19
+ }
+}

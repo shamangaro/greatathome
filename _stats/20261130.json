@@ -1,7 +1,5 @@
 {
- "amazon_by_asin": {
-  "ax-B0FD4CF9WJ": 1
- },
+ "amazon_by_asin": {},
  "day": "20261130",
  "pages": {
   "p-furniture": 2,
@@ -16,7 +14,7 @@
   "p-kitchen": 1,
   "p-organization": 3
  },
- "read_at": "2026-12-03T11:54:18Z",
+ "read_at": "2026-12-07T01:10:17Z",
  "sources": {
   "s-direct": 26,
   "s-pinterest": 3

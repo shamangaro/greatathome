@@ -1,0 +1,23 @@
+{
+ "amazon_by_asin": {
+  "ax-B00IJ0ALYS": 1
+ },
+ "day": "20261204",
+ "pages": {
+  "p-guides_best_gifts_for_dog_and_cat_lovers": 4,
+  "p-guides_best_gifts_for_home_cooks_who_hav": 1,
+  "p-guides_best_gifts_for_new_homeowners": 3,
+  "p-home": 2
+ },
+ "read_at": "2026-12-07T01:16:40Z",
+ "sources": {
+  "s-direct": 6,
+  "s-other": 1,
+  "s-pinterest": 1
+ },
+ "totals": {
+  "a": 1,
+  "u": 8,
+  "v": 9
+ }
+}
