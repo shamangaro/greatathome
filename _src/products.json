@@ -4,12 +4,12 @@
     "base": "https://shamangaro.github.io/greatathome/",
     "tag": "hausrecipes-20",
     "pinterest": "https://www.pinterest.com/GreatAtHome",
-    "updated": "2026-12-06",
+    "updated": "2026-12-07",
     "gsc": "",
     "bing": "",
     "pinterest_verify": "",
     "indexnow": "b10efe4746b66daaec929e5c1e3e06f2",
-    "pod": "B000N4WN08"
+    "pod": "B0CTJGJL2T"
   },
   "categories": [
     {
@@ -1229,6 +1229,101 @@
       "bsr": "Popular Amazon pantry organizer per third-party sources (rank not re-verified 04/12)",
       "bought_past_month": null,
       "checked": "2026-12-05"
+    },
+    {
+      "cat": "furniture",
+      "asin": "B0CTJGJL2T",
+      "name": "GODONLIF Candle Warmer Lamp with Timer, Dimmable",
+      "short": "A small lamp that melts a jar candle from the top with warm light, so the room smells good without an open flame.",
+      "points": [
+        "Warms the wax from above, no flame",
+        "Dimmer and auto-off timer",
+        "Cozy lamp look for a desk or nightstand"
+      ],
+      "best": "A cozy gift for mom, her, or a white elephant swap",
+      "photo": "photo-1779599859971-670a45aedf96",
+      "alt": "Desk lamp shining on a candle jar",
+      "score": 9.0,
+      "badge": "Christmas gift",
+      "bsr": "Amazon Home Decor best seller per third-party trackers 06/12 (not re-verified today)",
+      "bought_past_month": null,
+      "checked": "2026-12-07"
+    },
+    {
+      "cat": "kitchen",
+      "asin": "B0DF472VMZ",
+      "name": "Owala SmoothSip Slider Insulated Coffee Tumbler, 12 oz",
+      "short": "A small insulated coffee cup with a sliding lid, made for the morning commute or the desk.",
+      "points": [
+        "Insulated stainless steel",
+        "Slider lid for easy sipping",
+        "Small 12 oz size for one coffee"
+      ],
+      "best": "Coffee lovers, coworkers and teacher gifts",
+      "photo": "photo-1604713055037-ef1ec567a47b",
+      "alt": "Person holding a silver and black travel mug",
+      "score": 8.9,
+      "badge": "Christmas gift",
+      "bsr": "Amazon Kitchen & Dining best seller per third-party trackers 06/12 (not re-verified today)",
+      "bought_past_month": null,
+      "checked": "2026-12-07"
+    },
+    {
+      "cat": "kitchen",
+      "asin": "B07WMQP4SF",
+      "name": "Homaxy 100% Cotton Waffle Weave Dish Cloths, 6-Pack",
+      "short": "Soft, absorbent cotton dish cloths that dry fast, an easy upgrade from old rags.",
+      "points": [
+        "100% cotton waffle weave",
+        "Absorbent and quick drying",
+        "Pack of 6 in matching colors"
+      ],
+      "best": "Stocking stuffer or hostess gift",
+      "photo": "photo-1642683497649-8225e7db2826",
+      "alt": "Two folded cloth towels on a table",
+      "score": 8.6,
+      "badge": "Stocking stuffer",
+      "bsr": "Amazon Kitchen & Table Linens best seller per third-party trackers 06/12 (not re-verified today)",
+      "bought_past_month": null,
+      "checked": "2026-12-07"
+    },
+    {
+      "cat": "kitchen",
+      "asin": "B01GP2MTXW",
+      "name": "GORILLA GRIP Reversible Plastic Cutting Board Set of 3",
+      "short": "Three sizes of dishwasher-safe cutting boards with a juice groove and non-slip edges.",
+      "points": [
+        "Set of 3 sizes, use both sides",
+        "Juice groove catches liquids",
+        "Non-slip edges and dishwasher safe"
+      ],
+      "best": "Home cooks and new homeowners",
+      "photo": "photo-1587302108992-20648821725d",
+      "alt": "Chopping board on a white background",
+      "score": 8.7,
+      "badge": "Christmas gift",
+      "bsr": "Amazon Kitchen Utensils best seller per third-party trackers (not re-verified today)",
+      "bought_past_month": null,
+      "checked": "2026-12-07"
+    },
+    {
+      "cat": "organization",
+      "asin": "B09KT67BL1",
+      "name": "HomeHacks Large Laundry Baskets, 2-Pack",
+      "short": "Two large laundry hampers with a waterproof lining that stand on their own, one for whites and one for colors.",
+      "points": [
+        "2 large baskets per pack",
+        "Waterproof inside",
+        "Freestanding, keeps its shape"
+      ],
+      "best": "A New Year laundry room reset",
+      "photo": "photo-1582735689369-4fe89db7114c",
+      "alt": "White clothes in a blue laundry basket",
+      "score": 8.5,
+      "badge": "New Year reset",
+      "bsr": "Amazon best seller per third-party trackers 06/12 (not re-verified today)",
+      "bought_past_month": null,
+      "checked": "2026-12-07"
     }
   ],
   "guides": [
