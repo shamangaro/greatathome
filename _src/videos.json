@@ -2742,5 +2742,269 @@
   ],
   "cta_photo": "photo-1789352844422-cac96a842662",
   "cta_say": "Save this idea. Tap the link to see it on Amazon."
+ },
+ {
+  "slug": "milk-frother-coffee-lover-stocking-stuffer-story",
+  "asin": "B09D8T11YS",
+  "style": "story",
+  "format": "problem story",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "-1%",
+  "bpm": 98,
+  "music_seed": 3,
+  "scenes": [
+   {
+    "photo": "photo-1574359172160-c7ae4fadcacc",
+    "say": "Six dollars a day on lattes?"
+   },
+   {
+    "photo": "photo-1753091122032-ddfb454849cc",
+    "say": "Coffee at home can taste flat without foam."
+   },
+   {
+    "photo": "photo-1782948603046-da477494723f",
+    "say": "A handheld milk frother whips warm milk in seconds.",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1782948603046-da477494723f",
+    "say": "Lattes, matcha, even hot chocolate, no machine needed.",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   {
+    "photo": "photo-1618849055082-7dadebf017b6",
+    "say": "Small enough for a stocking or a drawer."
+   },
+   {
+    "photo": "photo-1574359172160-c7ae4fadcacc",
+    "say": "Honest note: it doesn't heat milk, and it runs on AA batteries."
+   },
+   {
+    "photo": "photo-1782948603046-da477494723f",
+    "say": "Cafe foam at home. Still buying six-dollar lattes?",
+    "focus": [
+     0.5,
+     0.55
+    ]
+   }
+  ],
+  "cta_photo": "photo-1782948603046-da477494723f",
+  "cta_say": "Latte or cappuccino? Tell me in the comments."
+ },
+ {
+  "slug": "waiters-corkscrew-white-elephant-mistakes-story",
+  "asin": "B00MSXW15E",
+  "style": "story",
+  "format": "3 mistakes",
+  "voice": "en-US-JennyNeural",
+  "rate": "+1%",
+  "bpm": 90,
+  "music_seed": 2,
+  "scenes": [
+   {
+    "photo": "photo-1690145486157-6dc44a768710",
+    "say": "Cork broke in the bottle again?"
+   },
+   {
+    "photo": "photo-1690145486157-6dc44a768710",
+    "say": "Mistake one: a cheap opener that tears the cork.",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   {
+    "photo": "photo-1611668190893-5131136df0a8",
+    "say": "Mistake two: no foil cutter, so you pick at the foil."
+   },
+   {
+    "photo": "photo-1690145486157-6dc44a768710",
+    "say": "Mistake three: one long pull instead of two short steps.",
+    "focus": [
+     0.45,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1690145486157-6dc44a768710",
+    "say": "The HiCoup waiter's corkscrew has a two-step lever and foil cutter.",
+    "focus": [
+     0.55,
+     0.4
+    ]
+   },
+   {
+    "photo": "photo-1745370059301-f72023994de9",
+    "say": "Honest note: it's manual, so it takes a little practice."
+   },
+   {
+    "photo": "photo-1690145486157-6dc44a768710",
+    "say": "Two steps, clean cork. Still breaking yours?",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  ],
+  "cta_photo": "photo-1690145486157-6dc44a768710",
+  "cta_say": "Red or white? Tell me in the comments."
+ },
+ {
+  "slug": "waffle-dish-cloths-before-after-story",
+  "asin": "B07WMQP4SF",
+  "style": "story",
+  "format": "before/after",
+  "voice": "en-US-AriaNeural",
+  "rate": "+2%",
+  "bpm": 94,
+  "music_seed": 0,
+  "scenes": [
+   {
+    "photo": "photo-1789352844422-cac96a842662",
+    "say": "Need a hostess gift that gets used?"
+   },
+   {
+    "photo": "photo-1789352844422-cac96a842662",
+    "say": "Before: a smelly old rag by the sink.",
+    "focus": [
+     0.5,
+     0.6
+    ]
+   },
+   {
+    "photo": "photo-1635621221105-edd2d863588e",
+    "say": "After: soft cotton waffle cloths that dry fast.",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1635621221105-edd2d863588e",
+    "say": "Six matching cloths in one pack, easy to wrap.",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   {
+    "photo": "photo-1618849055082-7dadebf017b6",
+    "say": "They soak up spills and look neat on the stove."
+   },
+   {
+    "photo": "photo-1789352844422-cac96a842662",
+    "say": "Honest note: practical, not flashy, so it's a casual gift.",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1635621221105-edd2d863588e",
+    "say": "Small gift, used every day. Who's hosting this year?",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   }
+  ],
+  "cta_photo": "photo-1635621221105-edd2d863588e",
+  "cta_say": "Are you hosting this year? Tell me in the comments."
+ },
+ {
+  "slug": "milk-frother-coffee-lover-gift-pin",
+  "asin": "B09D8T11YS",
+  "style": "story",
+  "format": "pinterest cut",
+  "voice": "en-US-GuyNeural",
+  "rate": "+2%",
+  "bpm": 104,
+  "music_seed": 1,
+  "scenes": [
+   {
+    "photo": "photo-1782948603046-da477494723f",
+    "say": "Stocking stuffer for the coffee lover."
+   },
+   {
+    "photo": "photo-1782948603046-da477494723f",
+    "say": "Whips warm milk into latte foam fast.",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   {
+    "photo": "photo-1574359172160-c7ae4fadcacc",
+    "say": "Cafe drinks at home, no machine."
+   }
+  ],
+  "cta_photo": "photo-1782948603046-da477494723f",
+  "cta_say": "Save this idea. Tap the link to see it on Amazon."
+ },
+ {
+  "slug": "waiters-corkscrew-wine-gift-pin",
+  "asin": "B00MSXW15E",
+  "style": "story",
+  "format": "pinterest cut",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "+1%",
+  "bpm": 96,
+  "music_seed": 0,
+  "scenes": [
+   {
+    "photo": "photo-1690145486157-6dc44a768710",
+    "say": "White elephant gift wine lovers keep."
+   },
+   {
+    "photo": "photo-1690145486157-6dc44a768710",
+    "say": "A two-step lever pulls corks cleanly.",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1611668190893-5131136df0a8",
+    "say": "Foil cutter and bottle opener built in."
+   }
+  ],
+  "cta_photo": "photo-1690145486157-6dc44a768710",
+  "cta_say": "Save this idea. Tap the link to see it on Amazon."
+ },
+ {
+  "slug": "insulated-coffee-cup-coworker-gift-pin",
+  "asin": "B0DF472VMZ",
+  "style": "story",
+  "format": "pinterest cut",
+  "voice": "en-US-JennyNeural",
+  "rate": "+3%",
+  "bpm": 100,
+  "music_seed": 3,
+  "scenes": [
+   {
+    "photo": "photo-1793261958443-26fc1f1f5b44",
+    "say": "Coworker gift for the morning coffee."
+   },
+   {
+    "photo": "photo-1793261958443-26fc1f1f5b44",
+    "say": "Small insulated cup keeps one coffee warm.",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1563253746-350a0a877afa",
+    "say": "Slider lid for easy sips at the desk."
+   }
+  ],
+  "cta_photo": "photo-1793261958443-26fc1f1f5b44",
+  "cta_say": "Save this idea. Tap the link to see it on Amazon."
  }
 ]
