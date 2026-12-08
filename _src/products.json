@@ -4,12 +4,12 @@
     "base": "https://shamangaro.github.io/greatathome/",
     "tag": "hausrecipes-20",
     "pinterest": "https://www.pinterest.com/GreatAtHome",
-    "updated": "2026-12-07",
+    "updated": "2026-12-08",
     "gsc": "",
     "bing": "",
     "pinterest_verify": "",
     "indexnow": "b10efe4746b66daaec929e5c1e3e06f2",
-    "pod": "B0CTJGJL2T"
+    "pod": "B09D8T11YS"
   },
   "categories": [
     {
@@ -1324,6 +1324,44 @@
       "bsr": "Amazon best seller per third-party trackers 06/12 (not re-verified today)",
       "bought_past_month": null,
       "checked": "2026-12-07"
+    },
+    {
+      "cat": "kitchen",
+      "asin": "B09D8T11YS",
+      "name": "Zulay Original Handheld Milk Frother Wand",
+      "short": "A battery-powered whisk wand that whips milk into latte foam in seconds, no espresso machine needed.",
+      "points": [
+        "Handheld wand, foams milk in seconds",
+        "Works for lattes, matcha and hot chocolate",
+        "Small enough for a stocking or a drawer"
+      ],
+      "best": "Stocking stuffer for coffee lovers",
+      "photo": "photo-1782948603046-da477494723f",
+      "alt": "Metal coiled whisk head of a milk frother",
+      "score": 8.7,
+      "badge": "Stocking stuffer",
+      "bsr": "Popular Amazon milk frother per third-party sources (rank not re-verified today)",
+      "bought_past_month": null,
+      "checked": "2026-12-08"
+    },
+    {
+      "cat": "kitchen",
+      "asin": "B00MSXW15E",
+      "name": "HiCoup Professional Waiter's Corkscrew, Rosewood",
+      "short": "A classic wine key with a foil cutter, a two-step lever and a bottle opener, the kind sommeliers carry.",
+      "points": [
+        "Two-step lever pulls corks easily",
+        "Built-in foil cutter and bottle opener",
+        "Rosewood handle, fits in a pocket"
+      ],
+      "best": "White elephant or hostess gift for wine lovers",
+      "photo": "photo-1690145486157-6dc44a768710",
+      "alt": "Hand opening a wine bottle with a corkscrew",
+      "score": 8.6,
+      "badge": "Stocking stuffer",
+      "bsr": "Amazon best-selling wine opener per third-party sources (rank not re-verified today)",
+      "bought_past_month": null,
+      "checked": "2026-12-08"
     }
   ],
   "guides": [
