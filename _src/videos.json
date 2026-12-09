@@ -3006,5 +3006,218 @@
   ],
   "cta_photo": "photo-1793261958443-26fc1f1f5b44",
   "cta_say": "Save this idea. Tap the link to see it on Amazon."
+ },
+ {
+  "slug": "best-stocking-stuffers-for-men-2026",
+  "asin": "B0H3CRP1SR",
+  "style": "list",
+  "format": "gift list by persona (4 picks)",
+  "title": "Best Stocking Stuffers for Men 2026: 4 Small Gifts He'll Actually Use",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "+0%",
+  "bpm": 94,
+  "music_seed": 0,
+  "scenes": [
+   {
+    "photo": "photo-1789276392869-8103c256a501",
+    "chapter": "Intro",
+    "say": "Shopping for a man who says he doesn't want anything? Here are four small stocking stuffers he will actually use every week, not toss in a drawer.",
+    "card": {
+     "type": "title",
+     "text": "Best Stocking Stuffers for Men",
+     "sub": "4 gifts he will actually use"
+    }
+   },
+   {
+    "photo": "photo-1563253746-350a0a877afa",
+    "say": "Each pick comes with who it's for, what to check before you buy, and one honest limit, so you can match the gift to the man, not just grab something."
+   },
+   {
+    "photo": "photo-1574359172160-c7ae4fadcacc",
+    "chapter": "How to choose",
+    "say": "First, picture his normal week. Does he grab coffee before work? Does he drive a lot? Does he cook on weekends, or grill? Pick the gift that fits a habit he already has.",
+    "card": {
+     "type": "points",
+     "head": "Ask yourself",
+     "items": [
+      "Coffee before work?",
+      "Long drives or a desk job?",
+      "Cooks or grills on weekends?"
+     ]
+    }
+   },
+   {
+    "photo": "photo-1793261958443-26fc1f1f5b44",
+    "chapter": "#1 For the desk coffee guy: Owala SmoothSip",
+    "say": "Number one, for the guy who drinks one coffee at his desk: the Owala SmoothSip slider tumbler, twelve ounces.",
+    "card": {
+     "type": "number",
+     "n": 1,
+     "label": "Desk coffee",
+     "asin": "B0DF472VMZ"
+    }
+   },
+   {
+    "photo": "photo-1793261958443-26fc1f1f5b44",
+    "focus": [
+     0.45,
+     0.45
+    ],
+    "say": "It's insulated stainless steel, so the coffee stays warm through the first meetings, and the slider lid opens with one thumb. It's small and light, easy to stuff in a stocking.",
+    "card": {
+     "type": "points",
+     "head": "Why it works",
+     "items": [
+      "Insulated stainless steel",
+      "One-thumb slider lid",
+      "Small and light"
+     ]
+    }
+   },
+   {
+    "photo": "photo-1563253746-350a0a877afa",
+    "say": "Keep in mind: at twelve ounces, it holds one coffee. It's not a big all-day drink.",
+    "card": {
+     "type": "limit",
+     "head": "Keep in mind",
+     "text": "12 oz holds one coffee, not an all-day drink"
+    }
+   },
+   {
+    "photo": "photo-1789276392869-8103c256a501",
+    "chapter": "#2 For the commuter: YETI Rambler 20 oz",
+    "say": "Number two, for the man who drives to work: the YETI Rambler, twenty ounces, with the MagSlider lid.",
+    "card": {
+     "type": "number",
+     "n": 2,
+     "label": "Commuter",
+     "asin": "B0H3CRP1SR"
+    }
+   },
+   {
+    "photo": "photo-1789276392869-8103c256a501",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "say": "Double-wall vacuum insulation keeps coffee hot or iced drinks cold for hours. It fits most car cup holders, the magnetic lid pops off for cleaning, and it's dishwasher safe.",
+    "card": {
+     "type": "points",
+     "head": "Why it works",
+     "items": [
+      "Hot or cold for hours",
+      "Fits most cup holders",
+      "Dishwasher safe"
+     ]
+    }
+   },
+   {
+    "photo": "photo-1570222094114-d054a817e56b",
+    "say": "Keep in mind: twenty ounces is a coffee and commute size. If he drinks water all day, he'll be refilling it.",
+    "card": {
+     "type": "limit",
+     "head": "Keep in mind",
+     "text": "Made for coffee on the go, not all-day water"
+    }
+   },
+   {
+    "photo": "photo-1603038124597-2c5c207edf47",
+    "chapter": "#3 For the weekend cook: Lodge cast iron skillet",
+    "say": "Number three, for the guy who cooks steaks or a big Sunday breakfast: the Lodge pre-seasoned cast iron skillet, twelve inches.",
+    "card": {
+     "type": "number",
+     "n": 3,
+     "label": "Weekend cook",
+     "asin": "B00006JSUB"
+    }
+   },
+   {
+    "photo": "photo-1603038124597-2c5c207edf47",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "say": "It comes seasoned and ready to use, and it goes from the stovetop to the oven, or even over a campfire. Treat it right, and it lasts for decades.",
+    "card": {
+     "type": "points",
+     "head": "Why it works",
+     "items": [
+      "Pre-seasoned, ready to use",
+      "Stove, oven or campfire",
+      "Lasts for decades"
+     ]
+    }
+   },
+   {
+    "photo": "photo-1766746842414-e7a999ca83ce",
+    "say": "Keep in mind: it's heavy, and it needs hand washing and drying to keep its seasoning. Not for someone who wants a light, dishwasher pan.",
+    "card": {
+     "type": "limit",
+     "head": "Keep in mind",
+     "text": "Heavy; hand wash and dry it"
+    }
+   },
+   {
+    "photo": "photo-1584818110608-f4343ab2c75b",
+    "chapter": "#4 For the guy who preps and grills: GORILLA GRIP boards",
+    "say": "Number four, for the man who preps food or grills: the GORILLA GRIP reversible cutting board set, three sizes.",
+    "card": {
+     "type": "number",
+     "n": 4,
+     "label": "Preps and grills",
+     "asin": "B01GP2MTXW"
+    }
+   },
+   {
+    "photo": "photo-1715733448307-9a5010aaafbb",
+    "say": "You can use both sides, a juice groove catches meat juices, the edges don't slide on the counter, and they go in the dishwasher.",
+    "card": {
+     "type": "points",
+     "head": "Why it works",
+     "items": [
+      "Three sizes, both sides",
+      "Juice groove",
+      "Non-slip and dishwasher safe"
+     ]
+    }
+   },
+   {
+    "photo": "photo-1774074645537-f72f70d40d12",
+    "say": "Keep in mind: these are plastic boards. They're practical, but not a thick wood board for carving at the table.",
+    "card": {
+     "type": "limit",
+     "head": "Keep in mind",
+     "text": "Plastic boards, not a thick wood carving board"
+    }
+   },
+   {
+    "photo": "photo-1789276392869-8103c256a501",
+    "chapter": "Verdict",
+    "say": "So which one? For almost any man, the YETI Rambler is the safest stocking stuffer. For the guy who cooks, the Lodge skillet is the one he'll still use years from now.",
+    "card": {
+     "type": "verdict",
+     "head": "Our pick",
+     "items": [
+      "Almost anyone: YETI Rambler",
+      "He cooks: Lodge skillet",
+      "One desk coffee: Owala"
+     ]
+    }
+   },
+   {
+    "photo": "photo-1618849055082-7dadebf017b6",
+    "say": "One more tip: holiday delivery dates change by item and address, so check the date on the product page before you order. And tell me in the comments, who are you shopping for this year? I'll help you pick."
+   },
+   {
+    "photo": "photo-1574359172160-c7ae4fadcacc",
+    "chapter": "Links",
+    "say": "Links for every product, and our full stocking stuffer guide, are in the description. Subscribe for daily home finds. Thanks for watching.",
+    "card": {
+     "type": "cta",
+     "head": "Links in the description",
+     "text": "GreatAtHome stocking stuffers for men"
+    }
+   }
+  ]
  }
 ]
