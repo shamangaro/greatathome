@@ -3166,7 +3166,7 @@
     ]
    },
    {
-    "photo": "photo-1584818110608-f4343ab2c75b",
+    "photo": "photo-1789352844422-cac96a842662",
     "chapter": "#4 For the guy who preps and grills: GORILLA GRIP boards",
     "say": "Number four, for the man who preps food or grills: the GORILLA GRIP reversible cutting board set, three sizes.",
     "card": {
@@ -3174,10 +3174,14 @@
      "n": 4,
      "label": "Preps and grills",
      "asin": "B01GP2MTXW"
-    }
+    },
+    "focus": [
+     0.5,
+     0.45
+    ]
    },
    {
-    "photo": "photo-1584818110608-f4343ab2c75b",
+    "photo": "photo-1789352844422-cac96a842662",
     "say": "You can use both sides, a juice groove catches meat juices, the edges don't slide on the counter, and they go in the dishwasher.",
     "card": {
      "type": "points",
@@ -3189,12 +3193,12 @@
      ]
     },
     "focus": [
-     0.62,
-     0.4
+     0.35,
+     0.7
     ]
    },
    {
-    "photo": "photo-1584818110608-f4343ab2c75b",
+    "photo": "photo-1789352844422-cac96a842662",
     "say": "Keep in mind: these are plastic boards. They're practical, but not a thick wood board for carving at the table.",
     "card": {
      "type": "limit",
@@ -3202,8 +3206,8 @@
      "text": "Plastic boards, not a thick wood carving board"
     },
     "focus": [
-     0.38,
-     0.62
+     0.65,
+     0.75
     ]
    },
    {
