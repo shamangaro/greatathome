@@ -3112,13 +3112,17 @@
     }
    },
    {
-    "photo": "photo-1570222094114-d054a817e56b",
+    "photo": "photo-1789276392869-8103c256a501",
     "say": "Keep in mind: twenty ounces is a coffee and commute size. If he drinks water all day, he'll be refilling it.",
     "card": {
      "type": "limit",
      "head": "Keep in mind",
      "text": "Made for coffee on the go, not all-day water"
-    }
+    },
+    "focus": [
+     0.62,
+     0.5
+    ]
    },
    {
     "photo": "photo-1603038124597-2c5c207edf47",
@@ -3149,13 +3153,17 @@
     }
    },
    {
-    "photo": "photo-1766746842414-e7a999ca83ce",
+    "photo": "photo-1603038124597-2c5c207edf47",
     "say": "Keep in mind: it's heavy, and it needs hand washing and drying to keep its seasoning. Not for someone who wants a light, dishwasher pan.",
     "card": {
      "type": "limit",
      "head": "Keep in mind",
      "text": "Heavy; hand wash and dry it"
-    }
+    },
+    "focus": [
+     0.35,
+     0.6
+    ]
    },
    {
     "photo": "photo-1584818110608-f4343ab2c75b",
@@ -3169,7 +3177,7 @@
     }
    },
    {
-    "photo": "photo-1715733448307-9a5010aaafbb",
+    "photo": "photo-1584818110608-f4343ab2c75b",
     "say": "You can use both sides, a juice groove catches meat juices, the edges don't slide on the counter, and they go in the dishwasher.",
     "card": {
      "type": "points",
@@ -3179,16 +3187,24 @@
       "Juice groove",
       "Non-slip and dishwasher safe"
      ]
-    }
+    },
+    "focus": [
+     0.62,
+     0.4
+    ]
    },
    {
-    "photo": "photo-1774074645537-f72f70d40d12",
+    "photo": "photo-1584818110608-f4343ab2c75b",
     "say": "Keep in mind: these are plastic boards. They're practical, but not a thick wood board for carving at the table.",
     "card": {
      "type": "limit",
      "head": "Keep in mind",
      "text": "Plastic boards, not a thick wood carving board"
-    }
+    },
+    "focus": [
+     0.38,
+     0.62
+    ]
    },
    {
     "photo": "photo-1789276392869-8103c256a501",
