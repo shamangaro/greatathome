@@ -3313,8 +3313,12 @@
   "music_seed": 0,
   "scenes": [
    {
-    "photo": "photo-1779599859971-670a45aedf96",
-    "say": "Myth: a candle warmer is just a lamp."
+    "photo": "photo-1745370059301-f72023994de9",
+    "say": "Myth: a candle warmer is just a lamp.",
+    "focus": [
+     0.5,
+     0.45
+    ]
    },
    {
     "photo": "photo-1611668190893-5131136df0a8",
@@ -3325,110 +3329,48 @@
     ]
    },
    {
-    "photo": "photo-1779599859971-670a45aedf96",
-    "say": "The warm light spreads the scent.",
-    "focus": [
-     0.5,
-     0.4
-    ]
-   },
-   {
-    "photo": "photo-1779599859971-670a45aedf96",
-    "say": "Myth: you must remember to turn it off. It has a timer.",
-    "focus": [
-     0.5,
-     0.6
-    ]
-   },
-   {
     "photo": "photo-1745370059301-f72023994de9",
-    "say": "A white elephant gift people steal."
-   },
-   {
-    "photo": "photo-1611668190893-5131136df0a8",
-    "say": "Honest note: tall jars may not fit, and the top gets hot."
-   },
-   {
-    "photo": "photo-1779599859971-670a45aedf96",
-    "say": "So, still think it's just a lamp?",
-    "focus": [
-     0.5,
-     0.45
-    ]
-   }
-  ],
-  "cta_photo": "photo-1779599859971-670a45aedf96",
-  "cta_say": "Flame or no flame? Tell me in the comments."
- },
- {
-  "slug": "laundry-baskets-new-home-before-after-story",
-  "asin": "B09KT67BL1",
-  "style": "story",
-  "format": "before/after",
-  "voice": "en-US-JennyNeural",
-  "rate": "+2%",
-  "bpm": 96,
-  "music_seed": 2,
-  "scenes": [
-   {
-    "photo": "photo-1789352844422-cac96a842662",
-    "say": "Clothes piled on the floor again?",
+    "say": "The warm light spreads the scent.",
     "focus": [
      0.5,
      0.7
     ]
    },
    {
-    "photo": "photo-1789352844422-cac96a842662",
-    "say": "Before: one mixed pile, sorted every laundry day.",
+    "photo": "photo-1611668190893-5131136df0a8",
+    "say": "Myth: you must remember to turn it off. It has a timer.",
     "focus": [
      0.4,
-     0.5
-    ]
-   },
-   {
-    "photo": "photo-1582735689369-4fe89db7114c",
-    "say": "After: two large baskets, whites in one, colors in the other.",
-    "focus": [
-     0.5,
-     0.5
-    ]
-   },
-   {
-    "photo": "photo-1582735689369-4fe89db7114c",
-    "say": "They stand on their own, with a waterproof lining.",
-    "focus": [
-     0.45,
      0.6
     ]
    },
    {
-    "photo": "photo-1582735689369-4fe89db7114c",
-    "say": "A practical gift for someone in a new home.",
+    "photo": "photo-1745370059301-f72023994de9",
+    "say": "A white elephant gift people steal.",
     "focus": [
-     0.55,
+     0.45,
+     0.35
+    ]
+   },
+   {
+    "photo": "photo-1611668190893-5131136df0a8",
+    "say": "Honest note: tall jars may not fit, and the top gets hot.",
+    "focus": [
+     0.6,
      0.4
     ]
    },
    {
-    "photo": "photo-1789352844422-cac96a842662",
-    "say": "Honest note: they're soft baskets, so don't overstuff them.",
-    "focus": [
-     0.6,
-     0.6
-    ]
-   },
-   {
-    "photo": "photo-1582735689369-4fe89db7114c",
-    "say": "Two baskets, no pile. Where does your laundry pile up?",
+    "photo": "photo-1745370059301-f72023994de9",
+    "say": "So, still think it's just a lamp?",
     "focus": [
      0.5,
      0.5
     ]
    }
   ],
-  "cta_photo": "photo-1582735689369-4fe89db7114c",
-  "cta_say": "Do you sort your laundry? Tell me in the comments."
+  "cta_photo": "photo-1745370059301-f72023994de9",
+  "cta_say": "Flame or no flame? Tell me in the comments."
  },
  {
   "slug": "insulated-coffee-cup-secret-santa-pin",
@@ -3471,57 +3413,61 @@
   "music_seed": 1,
   "scenes": [
    {
-    "photo": "photo-1779599859971-670a45aedf96",
-    "say": "The white elephant gift everyone steals."
-   },
-   {
-    "photo": "photo-1779599859971-670a45aedf96",
-    "say": "It melts the candle with warm light.",
+    "photo": "photo-1745370059301-f72023994de9",
+    "say": "The white elephant gift everyone steals.",
     "focus": [
      0.5,
      0.45
+    ]
+   },
+   {
+    "photo": "photo-1611668190893-5131136df0a8",
+    "say": "It melts the candle with warm light.",
+    "focus": [
+     0.5,
+     0.5
     ]
    },
    {
     "photo": "photo-1745370059301-f72023994de9",
-    "say": "No flame, and a timer shuts it off."
+    "say": "No flame, and a timer shuts it off.",
+    "focus": [
+     0.5,
+     0.7
+    ]
    }
   ],
-  "cta_photo": "photo-1779599859971-670a45aedf96",
+  "cta_photo": "photo-1745370059301-f72023994de9",
   "cta_say": "Save this idea. Tap the link to see it on Amazon."
  },
  {
-  "slug": "laundry-baskets-new-homeowner-pin",
-  "asin": "B09KT67BL1",
+  "slug": "yeti-tumbler-stocking-stuffer-men-pin",
+  "asin": "B0H3CRP1SR",
   "style": "story",
   "format": "pinterest cut",
-  "voice": "en-US-GuyNeural",
+  "voice": "en-US-AriaNeural",
   "rate": "+1%",
-  "bpm": 96,
-  "music_seed": 3,
+  "bpm": 100,
+  "music_seed": 0,
   "scenes": [
    {
-    "photo": "photo-1582735689369-4fe89db7114c",
-    "say": "A new home gift that ends piles."
+    "photo": "photo-1789276392869-8103c256a501",
+    "say": "A stocking stuffer he'll actually use."
    },
    {
-    "photo": "photo-1582735689369-4fe89db7114c",
-    "say": "Two big baskets, whites and colors.",
+    "photo": "photo-1789276392869-8103c256a501",
+    "say": "Keeps his coffee hot on the drive.",
     "focus": [
      0.5,
      0.45
     ]
    },
    {
-    "photo": "photo-1582735689369-4fe89db7114c",
-    "say": "Waterproof inside, and they stand alone.",
-    "focus": [
-     0.45,
-     0.6
-    ]
+    "photo": "photo-1563253746-350a0a877afa",
+    "say": "Fits most cup holders, dishwasher safe."
    }
   ],
-  "cta_photo": "photo-1582735689369-4fe89db7114c",
+  "cta_photo": "photo-1789276392869-8103c256a501",
   "cta_say": "Save this idea. Tap the link to see it on Amazon."
  }
 ]
