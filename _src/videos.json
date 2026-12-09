@@ -3019,14 +3019,18 @@
   "music_seed": 0,
   "scenes": [
    {
-    "photo": "photo-1789276392869-8103c256a501",
+    "photo": "photo-1618849055082-7dadebf017b6",
     "chapter": "Intro",
     "say": "Shopping for a man who says he doesn't want anything? Here are four small stocking stuffers he will actually use every week, not toss in a drawer.",
     "card": {
      "type": "title",
      "text": "Best Stocking Stuffers for Men",
      "sub": "4 gifts he will actually use"
-    }
+    },
+    "focus": [
+     0.5,
+     0.5
+    ]
    },
    {
     "photo": "photo-1563253746-350a0a877afa",
@@ -3084,7 +3088,7 @@
     }
    },
    {
-    "photo": "photo-1789276392869-8103c256a501",
+    "photo": "photo-1563253746-350a0a877afa",
     "chapter": "#2 For the commuter: YETI Rambler 20 oz",
     "say": "Number two, for the man who drives to work: the YETI Rambler, twenty ounces, with the MagSlider lid.",
     "card": {
@@ -3092,13 +3096,17 @@
      "n": 2,
      "label": "Commuter",
      "asin": "B0H3CRP1SR"
-    }
+    },
+    "focus": [
+     0.3,
+     0.5
+    ]
    },
    {
-    "photo": "photo-1789276392869-8103c256a501",
+    "photo": "photo-1563253746-350a0a877afa",
     "focus": [
-     0.5,
-     0.45
+     0.7,
+     0.6
     ],
     "say": "Double-wall vacuum insulation keeps coffee hot or iced drinks cold for hours. It fits most car cup holders, the magnetic lid pops off for cleaning, and it's dishwasher safe.",
     "card": {
@@ -3112,7 +3120,7 @@
     }
    },
    {
-    "photo": "photo-1789276392869-8103c256a501",
+    "photo": "photo-1563253746-350a0a877afa",
     "say": "Keep in mind: twenty ounces is a coffee and commute size. If he drinks water all day, he'll be refilling it.",
     "card": {
      "type": "limit",
@@ -3120,8 +3128,8 @@
      "text": "Made for coffee on the go, not all-day water"
     },
     "focus": [
-     0.62,
-     0.5
+     0.5,
+     0.3
     ]
    },
    {
@@ -3211,7 +3219,7 @@
     ]
    },
    {
-    "photo": "photo-1789276392869-8103c256a501",
+    "photo": "photo-1618849055082-7dadebf017b6",
     "chapter": "Verdict",
     "say": "So which one? For almost any man, the YETI Rambler is the safest stocking stuffer. For the guy who cooks, the Lodge skillet is the one he'll still use years from now.",
     "card": {
@@ -3222,7 +3230,11 @@
       "He cooks: Lodge skillet",
       "One desk coffee: Owala"
      ]
-    }
+    },
+    "focus": [
+     0.6,
+     0.45
+    ]
    },
    {
     "photo": "photo-1618849055082-7dadebf017b6",
@@ -3441,8 +3453,8 @@
   "cta_say": "Save this idea. Tap the link to see it on Amazon."
  },
  {
-  "slug": "yeti-tumbler-stocking-stuffer-men-pin",
-  "asin": "B0H3CRP1SR",
+  "slug": "cast-iron-skillet-stocking-stuffer-men-pin",
+  "asin": "B00006JSUB",
   "style": "story",
   "format": "pinterest cut",
   "voice": "en-US-AriaNeural",
@@ -3451,23 +3463,27 @@
   "music_seed": 0,
   "scenes": [
    {
-    "photo": "photo-1789276392869-8103c256a501",
-    "say": "A stocking stuffer he'll actually use."
+    "photo": "photo-1603038124597-2c5c207edf47",
+    "say": "A gift he'll still use in years."
    },
    {
-    "photo": "photo-1789276392869-8103c256a501",
-    "say": "Keeps his coffee hot on the drive.",
+    "photo": "photo-1603038124597-2c5c207edf47",
+    "say": "Sears steak and bacon, stove to oven.",
     "focus": [
      0.5,
      0.45
     ]
    },
    {
-    "photo": "photo-1563253746-350a0a877afa",
-    "say": "Fits most cup holders, dishwasher safe."
+    "photo": "photo-1603038124597-2c5c207edf47",
+    "say": "Pre-seasoned, ready to cook today.",
+    "focus": [
+     0.4,
+     0.6
+    ]
    }
   ],
-  "cta_photo": "photo-1789276392869-8103c256a501",
+  "cta_photo": "photo-1603038124597-2c5c207edf47",
   "cta_say": "Save this idea. Tap the link to see it on Amazon."
  }
 ]
