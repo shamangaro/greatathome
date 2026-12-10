@@ -3485,5 +3485,293 @@
   ],
   "cta_photo": "photo-1603038124597-2c5c207edf47",
   "cta_say": "Save this idea. Tap the link to see it on Amazon."
+ },
+ {
+  "slug": "bedroom-humidifier-dry-throat-gift-story",
+  "asin": "B0C2C9NHZW",
+  "style": "story",
+  "format": "problem story",
+  "voice": "en-US-JennyNeural",
+  "rate": "-1%",
+  "bpm": 90,
+  "music_seed": 3,
+  "scenes": [
+   {
+    "photo": "photo-1611668190893-5131136df0a8",
+    "say": "Waking up with a dry throat?"
+   },
+   {
+    "photo": "photo-1611668190893-5131136df0a8",
+    "say": "Winter heating dries the bedroom air all night.",
+    "focus": [
+     0.4,
+     0.6
+    ]
+   },
+   {
+    "photo": "photo-1768471569643-717e823b5f9a",
+    "say": "A quiet cool mist humidifier puts moisture back.",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   {
+    "photo": "photo-1768471569643-717e823b5f9a",
+    "say": "You refill it from the top, and it shuts off when empty.",
+    "focus": [
+     0.5,
+     0.6
+    ]
+   },
+   {
+    "photo": "photo-1745370059301-f72023994de9",
+    "say": "A cozy, useful gift for Mom or a partner."
+   },
+   {
+    "photo": "photo-1768471569643-717e823b5f9a",
+    "say": "Honest note: it suits one bedroom, and it needs regular cleaning.",
+    "focus": [
+     0.45,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1611668190893-5131136df0a8",
+    "say": "Still waking up with that dry throat?",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   }
+  ],
+  "cta_photo": "photo-1768471569643-717e823b5f9a",
+  "cta_say": "Does winter air dry you out too? Tell me in the comments."
+ },
+ {
+  "slug": "dish-cloths-vs-gift-card-secret-santa-myth-story",
+  "asin": "B07WMQP4SF",
+  "style": "story",
+  "format": "myth vs fact",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "+1%",
+  "bpm": 98,
+  "music_seed": 1,
+  "scenes": [
+   {
+    "photo": "photo-1635621221105-edd2d863588e",
+    "say": "Myth: a gift card is the safest Secret Santa."
+   },
+   {
+    "photo": "photo-1563253746-350a0a877afa",
+    "say": "Fact: gift cards often get forgotten in a drawer.",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1635621221105-edd2d863588e",
+    "say": "Soft cotton waffle dish cloths get used every day.",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   {
+    "photo": "photo-1635621221105-edd2d863588e",
+    "say": "Six in a pack, absorbent, and quick to dry.",
+    "focus": [
+     0.45,
+     0.6
+    ]
+   },
+   {
+    "photo": "photo-1789352844422-cac96a842662",
+    "say": "Small enough for any gift swap.",
+    "focus": [
+     0.5,
+     0.6
+    ]
+   },
+   {
+    "photo": "photo-1635621221105-edd2d863588e",
+    "say": "Honest note: they're practical, not flashy, best for a casual swap."
+   },
+   {
+    "photo": "photo-1635621221105-edd2d863588e",
+    "say": "So, gift card or something they'll use?",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  ],
+  "cta_photo": "photo-1635621221105-edd2d863588e",
+  "cta_say": "Gift card or real gift? Tell me in the comments."
+ },
+ {
+  "slug": "cutting-boards-raw-meat-before-after-story",
+  "asin": "B01GP2MTXW",
+  "style": "story",
+  "format": "before/after",
+  "voice": "en-US-GuyNeural",
+  "rate": "+2%",
+  "bpm": 94,
+  "music_seed": 2,
+  "scenes": [
+   {
+    "photo": "photo-1789352844422-cac96a842662",
+    "say": "One board for raw chicken and salad?",
+    "focus": [
+     0.5,
+     0.6
+    ]
+   },
+   {
+    "photo": "photo-1789352844422-cac96a842662",
+    "say": "Before: one board, scrubbed between every job.",
+    "focus": [
+     0.4,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1768219553522-b0744ca545e0",
+    "say": "After: three boards in three sizes, one per job.",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   {
+    "photo": "photo-1768219553522-b0744ca545e0",
+    "say": "A juice groove catches liquids, and the edges don't slide.",
+    "focus": [
+     0.45,
+     0.6
+    ]
+   },
+   {
+    "photo": "photo-1768219553522-b0744ca545e0",
+    "say": "A smart stocking stuffer for any home cook.",
+    "focus": [
+     0.55,
+     0.4
+    ]
+   },
+   {
+    "photo": "photo-1789352844422-cac96a842662",
+    "say": "Honest note: they're plastic, not thick wood for carving.",
+    "focus": [
+     0.6,
+     0.6
+    ]
+   },
+   {
+    "photo": "photo-1768219553522-b0744ca545e0",
+    "say": "Three boards, no mixing. How many do you use?",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  ],
+  "cta_photo": "photo-1768219553522-b0744ca545e0",
+  "cta_say": "One board or three? Tell me in the comments."
+ },
+ {
+  "slug": "bedroom-humidifier-gift-for-mom-pin",
+  "asin": "B0C2C9NHZW",
+  "style": "story",
+  "format": "pinterest cut",
+  "voice": "en-US-AriaNeural",
+  "rate": "+2%",
+  "bpm": 96,
+  "music_seed": 0,
+  "scenes": [
+   {
+    "photo": "photo-1768471569643-717e823b5f9a",
+    "say": "A cozy winter gift for Mom."
+   },
+   {
+    "photo": "photo-1768471569643-717e823b5f9a",
+    "say": "Cool mist for dry bedroom air.",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   {
+    "photo": "photo-1745370059301-f72023994de9",
+    "say": "Refill from the top, auto shut-off."
+   }
+  ],
+  "cta_photo": "photo-1768471569643-717e823b5f9a",
+  "cta_say": "Save this idea. Tap the link to see it on Amazon."
+ },
+ {
+  "slug": "waffle-dish-cloths-secret-santa-pin",
+  "asin": "B07WMQP4SF",
+  "style": "story",
+  "format": "pinterest cut",
+  "voice": "en-US-GuyNeural",
+  "rate": "+3%",
+  "bpm": 92,
+  "music_seed": 3,
+  "scenes": [
+   {
+    "photo": "photo-1635621221105-edd2d863588e",
+    "say": "Secret Santa gift they'll actually use."
+   },
+   {
+    "photo": "photo-1635621221105-edd2d863588e",
+    "say": "Soft cotton waffle cloths, six per pack.",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   {
+    "photo": "photo-1789352844422-cac96a842662",
+    "say": "Absorbent and quick to dry."
+   }
+  ],
+  "cta_photo": "photo-1635621221105-edd2d863588e",
+  "cta_say": "Save this idea. Tap the link to see it on Amazon."
+ },
+ {
+  "slug": "cutting-board-set-home-cook-pin",
+  "asin": "B01GP2MTXW",
+  "style": "story",
+  "format": "pinterest cut",
+  "voice": "en-US-JennyNeural",
+  "rate": "+2%",
+  "bpm": 100,
+  "music_seed": 1,
+  "scenes": [
+   {
+    "photo": "photo-1768219553522-b0744ca545e0",
+    "say": "Stocking stuffer for home cooks."
+   },
+   {
+    "photo": "photo-1768219553522-b0744ca545e0",
+    "say": "Three boards, one for every job.",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   {
+    "photo": "photo-1768219553522-b0744ca545e0",
+    "say": "Juice groove, non-slip, dishwasher safe.",
+    "focus": [
+     0.4,
+     0.6
+    ]
+   }
+  ],
+  "cta_photo": "photo-1768219553522-b0744ca545e0",
+  "cta_say": "Save this idea. Tap the link to see it on Amazon."
  }
 ]
