@@ -3559,8 +3559,12 @@
   "music_seed": 1,
   "scenes": [
    {
-    "photo": "photo-1635621221105-edd2d863588e",
-    "say": "Myth: a gift card is the safest Secret Santa."
+    "photo": "photo-1789352844422-cac96a842662",
+    "say": "Myth: a gift card is the safest Secret Santa.",
+    "focus": [
+     0.5,
+     0.45
+    ]
    },
    {
     "photo": "photo-1563253746-350a0a877afa",
@@ -3571,19 +3575,19 @@
     ]
    },
    {
-    "photo": "photo-1635621221105-edd2d863588e",
+    "photo": "photo-1618849055082-7dadebf017b6",
     "say": "Soft cotton waffle dish cloths get used every day.",
     "focus": [
      0.5,
-     0.45
+     0.5
     ]
    },
    {
-    "photo": "photo-1635621221105-edd2d863588e",
+    "photo": "photo-1789352844422-cac96a842662",
     "say": "Six in a pack, absorbent, and quick to dry.",
     "focus": [
-     0.45,
-     0.6
+     0.35,
+     0.7
     ]
    },
    {
@@ -3595,19 +3599,23 @@
     ]
    },
    {
-    "photo": "photo-1635621221105-edd2d863588e",
-    "say": "Honest note: they're practical, not flashy, best for a casual swap."
+    "photo": "photo-1618849055082-7dadebf017b6",
+    "say": "Honest note: they're practical, not flashy, best for a casual swap.",
+    "focus": [
+     0.6,
+     0.4
+    ]
    },
    {
-    "photo": "photo-1635621221105-edd2d863588e",
+    "photo": "photo-1789352844422-cac96a842662",
     "say": "So, gift card or something they'll use?",
     "focus": [
-     0.5,
-     0.5
+     0.65,
+     0.35
     ]
    }
   ],
-  "cta_photo": "photo-1635621221105-edd2d863588e",
+  "cta_photo": "photo-1789352844422-cac96a842662",
   "cta_say": "Gift card or real gift? Tell me in the comments."
  },
  {
@@ -3721,15 +3729,19 @@
   "music_seed": 3,
   "scenes": [
    {
-    "photo": "photo-1635621221105-edd2d863588e",
-    "say": "Secret Santa gift they'll actually use."
-   },
-   {
-    "photo": "photo-1635621221105-edd2d863588e",
-    "say": "Soft cotton waffle cloths, six per pack.",
+    "photo": "photo-1789352844422-cac96a842662",
+    "say": "Secret Santa gift they'll actually use.",
     "focus": [
      0.5,
      0.45
+    ]
+   },
+   {
+    "photo": "photo-1618849055082-7dadebf017b6",
+    "say": "Soft cotton waffle cloths, six per pack.",
+    "focus": [
+     0.5,
+     0.5
     ]
    },
    {
@@ -3737,7 +3749,7 @@
     "say": "Absorbent and quick to dry."
    }
   ],
-  "cta_photo": "photo-1635621221105-edd2d863588e",
+  "cta_photo": "photo-1789352844422-cac96a842662",
   "cta_say": "Save this idea. Tap the link to see it on Amazon."
  },
  {
