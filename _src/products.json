@@ -4,12 +4,12 @@
     "base": "https://shamangaro.github.io/greatathome/",
     "tag": "hausrecipes-20",
     "pinterest": "https://www.pinterest.com/GreatAtHome",
-    "updated": "2026-12-09",
+    "updated": "2026-12-10",
     "gsc": "",
     "bing": "",
     "pinterest_verify": "",
     "indexnow": "b10efe4746b66daaec929e5c1e3e06f2",
-    "pod": "B0DF472VMZ"
+    "pod": "B0C2C9NHZW"
   },
   "categories": [
     {
@@ -1362,6 +1362,25 @@
       "bsr": "Amazon best-selling wine opener per third-party sources (rank not re-verified today)",
       "bought_past_month": null,
       "checked": "2026-12-08"
+    },
+    {
+      "cat": "furniture",
+      "asin": "B0C2C9NHZW",
+      "name": "LEVOIT Top-Fill Cool Mist Humidifier, 2.5L",
+      "short": "A quiet bedroom humidifier you fill from the top, for dry winter air, dry skin and stuffy mornings.",
+      "points": [
+        "Top-fill 2.5L tank, easy to refill",
+        "Quiet enough for a bedroom",
+        "Auto shut-off when the water runs out"
+      ],
+      "best": "A cozy winter gift for anyone with dry air at home",
+      "photo": "photo-1768471569643-717e823b5f9a",
+      "alt": "White humidifier giving off mist on a wooden desk",
+      "score": 8.9,
+      "badge": "Winter pick",
+      "bsr": "Amazon best seller in Heating, Cooling & Air per third-party snapshot 09/12 (not re-verified today)",
+      "bought_past_month": null,
+      "checked": "2026-12-10"
     }
   ],
   "guides": [
