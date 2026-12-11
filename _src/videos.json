@@ -3785,5 +3785,289 @@
   ],
   "cta_photo": "photo-1768219553522-b0744ca545e0",
   "cta_say": "Save this idea. Tap the link to see it on Amazon."
+ },
+ {
+  "slug": "portable-blender-smoothie-stocking-stuffer-story",
+  "asin": "B0D3VQ2YLG",
+  "style": "story",
+  "format": "problem story",
+  "voice": "en-US-AriaNeural",
+  "rate": "+1%",
+  "bpm": 100,
+  "music_seed": 2,
+  "scenes": [
+   {
+    "photo": "photo-1618849055082-7dadebf017b6",
+    "say": "No time for breakfast before work?"
+   },
+   {
+    "photo": "photo-1618849055082-7dadebf017b6",
+    "say": "A big blender means a big mess to clean.",
+    "focus": [
+     0.4,
+     0.6
+    ]
+   },
+   {
+    "photo": "photo-1573613442206-fbbc2a5c487f",
+    "say": "This cordless blender mixes a smoothie in its own cup.",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   {
+    "photo": "photo-1573613442206-fbbc2a5c487f",
+    "say": "Charge it with USB-C, blend, and drink from the same jar.",
+    "focus": [
+     0.45,
+     0.6
+    ]
+   },
+   {
+    "photo": "photo-1563253746-350a0a877afa",
+    "say": "A stocking stuffer she'll use every morning."
+   },
+   {
+    "photo": "photo-1573613442206-fbbc2a5c487f",
+    "say": "Honest note: sixteen ounces is one smoothie, not hard ice in big batches.",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1618849055082-7dadebf017b6",
+    "say": "Breakfast in one cup. Still skipping it?",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   }
+  ],
+  "cta_photo": "photo-1573613442206-fbbc2a5c487f",
+  "cta_say": "Smoothie or coffee for breakfast? Tell me in the comments."
+ },
+ {
+  "slug": "laundry-baskets-new-home-gift-before-after-story",
+  "asin": "B09KT67BL1",
+  "style": "story",
+  "format": "before/after",
+  "voice": "en-US-JennyNeural",
+  "rate": "+1%",
+  "bpm": 94,
+  "music_seed": 0,
+  "scenes": [
+   {
+    "photo": "photo-1780253200136-77514727a5da",
+    "say": "Laundry piling up in the bedroom corner?"
+   },
+   {
+    "photo": "photo-1611668190893-5131136df0a8",
+    "say": "Before: one mixed pile, sorted on laundry day.",
+    "focus": [
+     0.4,
+     0.6
+    ]
+   },
+   {
+    "photo": "photo-1780253200136-77514727a5da",
+    "say": "After: two large baskets, whites and colors.",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   {
+    "photo": "photo-1780253200136-77514727a5da",
+    "say": "Waterproof inside, and they stand on their own.",
+    "focus": [
+     0.45,
+     0.6
+    ]
+   },
+   {
+    "photo": "photo-1745370059301-f72023994de9",
+    "say": "A practical gift for a first apartment."
+   },
+   {
+    "photo": "photo-1780253200136-77514727a5da",
+    "say": "Honest note: don't overstuff them, or they lose their shape.",
+    "focus": [
+     0.55,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1780253200136-77514727a5da",
+    "say": "Two baskets, no pile. Where does yours pile up?",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  ],
+  "cta_photo": "photo-1780253200136-77514727a5da",
+  "cta_say": "Do you sort your laundry? Tell me in the comments."
+ },
+ {
+  "slug": "yeti-rambler-commuter-gift-myth-story",
+  "asin": "B0H3CRP1SR",
+  "style": "story",
+  "format": "myth vs fact",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "-1%",
+  "bpm": 96,
+  "music_seed": 3,
+  "scenes": [
+   {
+    "photo": "photo-1568644205324-92c64f85b75f",
+    "say": "Myth: every tumbler fits your car cup holder."
+   },
+   {
+    "photo": "photo-1563253746-350a0a877afa",
+    "say": "Fact: big handled cups often don't.",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1568644205324-92c64f85b75f",
+    "say": "The twenty-ounce YETI Rambler fits most cup holders.",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   {
+    "photo": "photo-1568644205324-92c64f85b75f",
+    "say": "It keeps coffee hot or drinks cold for hours.",
+    "focus": [
+     0.45,
+     0.6
+    ]
+   },
+   {
+    "photo": "photo-1618849055082-7dadebf017b6",
+    "say": "A stocking stuffer for anyone who commutes."
+   },
+   {
+    "photo": "photo-1568644205324-92c64f85b75f",
+    "say": "Honest note: twenty ounces is a coffee size, not all-day water.",
+    "focus": [
+     0.55,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1568644205324-92c64f85b75f",
+    "say": "So, does your cup fit your car?",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  ],
+  "cta_photo": "photo-1568644205324-92c64f85b75f",
+  "cta_say": "Hot coffee or iced on your commute? Tell me in the comments."
+ },
+ {
+  "slug": "portable-blender-gift-for-her-pin",
+  "asin": "B0D3VQ2YLG",
+  "style": "story",
+  "format": "pinterest cut",
+  "voice": "en-US-GuyNeural",
+  "rate": "+2%",
+  "bpm": 96,
+  "music_seed": 0,
+  "scenes": [
+   {
+    "photo": "photo-1573613442206-fbbc2a5c487f",
+    "say": "A stocking stuffer she'll use daily."
+   },
+   {
+    "photo": "photo-1573613442206-fbbc2a5c487f",
+    "say": "Blends a smoothie right in the cup.",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   {
+    "photo": "photo-1618849055082-7dadebf017b6",
+    "say": "Cordless and charges with USB-C."
+   }
+  ],
+  "cta_photo": "photo-1573613442206-fbbc2a5c487f",
+  "cta_say": "Save this idea. Tap the link to see it on Amazon."
+ },
+ {
+  "slug": "cat-scratching-post-cat-lover-gift-pin",
+  "asin": "B07G3SLKQ8",
+  "style": "story",
+  "format": "pinterest cut",
+  "voice": "en-US-AriaNeural",
+  "rate": "+2%",
+  "bpm": 92,
+  "music_seed": 1,
+  "scenes": [
+   {
+    "photo": "photo-1759165440303-40ef25cc6053",
+    "say": "A gift that saves the couch."
+   },
+   {
+    "photo": "photo-1759165440303-40ef25cc6053",
+    "say": "A tall sisal post cats love scratching.",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   {
+    "photo": "photo-1759165440303-40ef25cc6053",
+    "say": "Heavy base, so it doesn't tip.",
+    "focus": [
+     0.45,
+     0.65
+    ]
+   }
+  ],
+  "cta_photo": "photo-1759165440303-40ef25cc6053",
+  "cta_say": "Save this idea. Tap the link to see it on Amazon."
+ },
+ {
+  "slug": "laundry-baskets-new-apartment-gift-pin",
+  "asin": "B09KT67BL1",
+  "style": "story",
+  "format": "pinterest cut",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "+2%",
+  "bpm": 100,
+  "music_seed": 2,
+  "scenes": [
+   {
+    "photo": "photo-1780253200136-77514727a5da",
+    "say": "A first apartment gift they'll use."
+   },
+   {
+    "photo": "photo-1780253200136-77514727a5da",
+    "say": "Two big baskets, whites and colors.",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   {
+    "photo": "photo-1780253200136-77514727a5da",
+    "say": "Waterproof inside, and they stand alone.",
+    "focus": [
+     0.45,
+     0.6
+    ]
+   }
+  ],
+  "cta_photo": "photo-1780253200136-77514727a5da",
+  "cta_say": "Save this idea. Tap the link to see it on Amazon."
  }
 ]
