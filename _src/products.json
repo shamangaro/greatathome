@@ -129,7 +129,8 @@
       "score": 9.1,
       "badge": "Highly rated",
       "sales_est": "5K (down 60% m/m, watch)",
-      "checked": "2026-12-05"
+      "checked": "2026-12-05",
+      "bsr": "Amazon best seller when added 29/11 (rank not re-verified 11/12)"
     },
     {
       "cat": "organization",
@@ -147,7 +148,8 @@
       "score": 9.0,
       "badge": "Best seller",
       "sales_est": "10K",
-      "checked": "2026-12-05"
+      "checked": "2026-12-05",
+      "bsr": "Amazon best seller when added 29/11 (rank not re-verified 11/12)"
     },
     {
       "cat": "furniture",
@@ -184,7 +186,8 @@
       "score": 9.5,
       "badge": "Best seller",
       "sales_est": "10K",
-      "checked": "2026-12-05"
+      "checked": "2026-12-05",
+      "bsr": "Amazon best seller when added 29/11 (rank not re-verified 11/12)"
     },
     {
       "cat": "pets",
@@ -202,7 +205,8 @@
       "score": 8.7,
       "badge": "Highly rated",
       "sales_est": "4K",
-      "checked": "2026-12-05"
+      "checked": "2026-12-05",
+      "bsr": "Amazon best seller when added 29/11 (rank not re-verified 11/12)"
     },
     {
       "cat": "garden",
@@ -220,7 +224,8 @@
       "score": 8.6,
       "badge": "Trending",
       "sales_est": "3K",
-      "checked": "2026-12-05"
+      "checked": "2026-12-05",
+      "bsr": "Amazon best seller when added 29/11 (rank not re-verified 11/12)"
     },
     {
       "cat": "kitchen",
@@ -295,7 +300,8 @@
       "score": 9.0,
       "badge": "Best seller",
       "sales_est": "10K",
-      "checked": "2026-12-05"
+      "checked": "2026-12-05",
+      "bsr": "Amazon best seller when added 29/11 (rank not re-verified 11/12)"
     },
     {
       "cat": "furniture",
@@ -351,7 +357,8 @@
       "score": 8.8,
       "badge": "Highly rated",
       "sales_est": "10K",
-      "checked": "2026-12-05"
+      "checked": "2026-12-05",
+      "bsr": "Amazon best seller when added 29/11 (rank not re-verified 11/12)"
     },
     {
       "cat": "garden",
@@ -388,7 +395,8 @@
       "score": 8.8,
       "badge": "Trending",
       "sales_est": "2K",
-      "checked": "2026-12-05"
+      "checked": "2026-12-05",
+      "bsr": "Popular Amazon peel-and-stick tile per third-party sources (rank not re-verified 11/12)"
     },
     {
       "cat": "pets",
@@ -1381,25 +1389,6 @@
       "bsr": "Amazon best seller in Heating, Cooling & Air per third-party snapshot 09/12 (not re-verified today)",
       "bought_past_month": null,
       "checked": "2026-12-10"
-    },
-    {
-      "cat": "kitchen",
-      "asin": "B0113UZJE2",
-      "name": "Etekcity Digital Food Kitchen Scale, 11 lb",
-      "short": "A slim stainless steel kitchen scale that weighs in grams and ounces, for baking, coffee and meal prep.",
-      "points": [
-        "Weighs in grams and ounces, up to 11 lb",
-        "Tare button to weigh in any bowl",
-        "Slim stainless steel top, batteries included"
-      ],
-      "best": "A cheap stocking stuffer for bakers and meal preppers",
-      "photo": "photo-1772683709393-f0cf8c226872",
-      "alt": "Digital kitchen scale on a counter",
-      "score": 8.7,
-      "badge": "Stocking stuffer",
-      "bsr": "Amazon best seller in Digital Kitchen Scales per third-party snapshot 09/12 (not re-verified today)",
-      "bought_past_month": null,
-      "checked": "2026-12-11"
     }
   ],
   "guides": [
