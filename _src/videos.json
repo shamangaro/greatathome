@@ -4069,5 +4069,293 @@
   ],
   "cta_photo": "photo-1780253200136-77514727a5da",
   "cta_say": "Save this idea. Tap the link to see it on Amazon."
+ },
+ {
+  "slug": "french-press-vs-drip-coffee-lover-gift-story",
+  "asin": "B000KEM4TQ",
+  "style": "story",
+  "format": "comparison",
+  "voice": "en-US-GuyNeural",
+  "rate": "+0%",
+  "bpm": 98,
+  "music_seed": 4,
+  "scenes": [
+   {
+    "photo": "photo-1708127368781-cd5f069a90a5",
+    "say": "Drip coffee tasting flat every morning?"
+   },
+   {
+    "photo": "photo-1618849055082-7dadebf017b6",
+    "say": "Drip machines push water through a paper filter.",
+    "focus": [
+     0.4,
+     0.6
+    ]
+   },
+   {
+    "photo": "photo-1708127368781-cd5f069a90a5",
+    "say": "A French press steeps the grounds for four minutes.",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   {
+    "photo": "photo-1708127368781-cd5f069a90a5",
+    "say": "The steel mesh keeps the oils, so it tastes richer.",
+    "focus": [
+     0.45,
+     0.6
+    ]
+   },
+   {
+    "photo": "photo-1563253746-350a0a877afa",
+    "say": "A gift for coffee lovers, and no electricity needed."
+   },
+   {
+    "photo": "photo-1708127368781-cd5f069a90a5",
+    "say": "Honest note: a little silt stays at the bottom of the cup.",
+    "focus": [
+     0.55,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1708127368781-cd5f069a90a5",
+    "say": "Press or drip? Your first sip decides.",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  ],
+  "cta_photo": "photo-1708127368781-cd5f069a90a5",
+  "cta_say": "French press or drip machine? Tell me in the comments."
+ },
+ {
+  "slug": "granite-mortar-fresh-spices-before-after-story",
+  "asin": "B01HXWT40E",
+  "style": "story",
+  "format": "before/after",
+  "voice": "en-US-AriaNeural",
+  "rate": "-1%",
+  "bpm": 90,
+  "music_seed": 1,
+  "scenes": [
+   {
+    "photo": "photo-1626100288479-cacf72aa1777",
+    "say": "Spices from a jar tasting like dust?"
+   },
+   {
+    "photo": "photo-1789352844422-cac96a842662",
+    "say": "Before: pre-ground pepper that lost its smell months ago.",
+    "focus": [
+     0.4,
+     0.6
+    ]
+   },
+   {
+    "photo": "photo-1626100288479-cacf72aa1777",
+    "say": "After: whole peppercorns crushed in a heavy granite mortar.",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   {
+    "photo": "photo-1626100288479-cacf72aa1777",
+    "say": "The rough inside grips garlic and seeds, so it grinds fast.",
+    "focus": [
+     0.45,
+     0.6
+    ]
+   },
+   {
+    "photo": "photo-1789352844422-cac96a842662",
+    "say": "A gift for the home cook who loves fresh flavor."
+   },
+   {
+    "photo": "photo-1626100288479-cacf72aa1777",
+    "say": "Honest note: it's heavy, and you season it with rice first.",
+    "focus": [
+     0.55,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1626100288479-cacf72aa1777",
+    "say": "Fresh in seconds. Back to the jar?",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  ],
+  "cta_photo": "photo-1626100288479-cacf72aa1777",
+  "cta_say": "Fresh garlic or jar garlic? Tell me in the comments."
+ },
+ {
+  "slug": "bedside-touch-lamp-gift-mistakes-story",
+  "asin": "B0BZXNSW5K",
+  "style": "story",
+  "format": "3 mistakes",
+  "voice": "en-US-JennyNeural",
+  "rate": "+2%",
+  "bpm": 104,
+  "music_seed": 2,
+  "scenes": [
+   {
+    "photo": "photo-1611668190893-5131136df0a8",
+    "say": "Phone dying because the outlet's across the room?"
+   },
+   {
+    "photo": "photo-1745370059301-f72023994de9",
+    "say": "Mistake one: a switch you fumble for in the dark.",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1611668190893-5131136df0a8",
+    "say": "This lamp dims with one tap.",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   {
+    "photo": "photo-1611668190893-5131136df0a8",
+    "say": "Mistake two: no charger by the bed. This has USB ports and an outlet.",
+    "focus": [
+     0.45,
+     0.6
+    ]
+   },
+   {
+    "photo": "photo-1563253746-350a0a877afa",
+    "say": "Mistake three: a gift that ends up in a closet."
+   },
+   {
+    "photo": "photo-1611668190893-5131136df0a8",
+    "say": "Honest note: it's a reading light, not a room light.",
+    "focus": [
+     0.55,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1611668190893-5131136df0a8",
+    "say": "Tap, charge, sleep. Where's your charger right now?",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  ],
+  "cta_photo": "photo-1611668190893-5131136df0a8",
+  "cta_say": "Lamp or phone light at bedtime? Tell me in the comments."
+ },
+ {
+  "slug": "yeti-rambler-stocking-stuffer-men-pin",
+  "asin": "B0H3CRP1SR",
+  "style": "story",
+  "format": "pinterest cut",
+  "voice": "en-US-JennyNeural",
+  "rate": "+3%",
+  "bpm": 94,
+  "music_seed": 3,
+  "scenes": [
+   {
+    "photo": "photo-1568644205324-92c64f85b75f",
+    "say": "Stocking stuffer he'll actually use daily."
+   },
+   {
+    "photo": "photo-1568644205324-92c64f85b75f",
+    "say": "Keeps his coffee hot in the truck.",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   {
+    "photo": "photo-1568644205324-92c64f85b75f",
+    "say": "Fits most car cup holders, steel and simple.",
+    "focus": [
+     0.45,
+     0.6
+    ]
+   }
+  ],
+  "cta_photo": "photo-1568644205324-92c64f85b75f",
+  "cta_say": "Save this idea. Tap the link to see it on Amazon."
+ },
+ {
+  "slug": "french-press-coffee-lover-gift-pin",
+  "asin": "B000KEM4TQ",
+  "style": "story",
+  "format": "pinterest cut",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "+2%",
+  "bpm": 100,
+  "music_seed": 0,
+  "scenes": [
+   {
+    "photo": "photo-1708127368781-cd5f069a90a5",
+    "say": "A gift every coffee lover uses."
+   },
+   {
+    "photo": "photo-1708127368781-cd5f069a90a5",
+    "say": "Rich coffee in four minutes, no filters.",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   {
+    "photo": "photo-1708127368781-cd5f069a90a5",
+    "say": "Glass carafe, steel mesh, no electricity needed.",
+    "focus": [
+     0.45,
+     0.6
+    ]
+   }
+  ],
+  "cta_photo": "photo-1708127368781-cd5f069a90a5",
+  "cta_say": "Save this idea. Tap the link to see it on Amazon."
+ },
+ {
+  "slug": "granite-mortar-home-cook-gift-pin",
+  "asin": "B01HXWT40E",
+  "style": "story",
+  "format": "pinterest cut",
+  "voice": "en-US-GuyNeural",
+  "rate": "+3%",
+  "bpm": 96,
+  "music_seed": 2,
+  "scenes": [
+   {
+    "photo": "photo-1626100288479-cacf72aa1777",
+    "say": "A gift for the home cook."
+   },
+   {
+    "photo": "photo-1626100288479-cacf72aa1777",
+    "say": "Crushes garlic and spices in seconds.",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   {
+    "photo": "photo-1626100288479-cacf72aa1777",
+    "say": "Heavy granite stays put on the counter.",
+    "focus": [
+     0.45,
+     0.6
+    ]
+   }
+  ],
+  "cta_photo": "photo-1626100288479-cacf72aa1777",
+  "cta_say": "Save this idea. Tap the link to see it on Amazon."
  }
 ]
