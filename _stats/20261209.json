@@ -1,0 +1,27 @@
+{
+ "amazon_by_asin": {
+  "ax-B07G3SLKQ8": 1,
+  "ax-B09W2Y51TC": 1,
+  "ax-B09ZKYQMVD": 1,
+  "ax-B0B9BDQTV9": 1,
+  "ax-B0CBPPDKVD": 1
+ },
+ "day": "20261209",
+ "pages": {
+  "p-guides_best_gifts_for_coworkers": 3,
+  "p-guides_best_stocking_stuffers_for_men": 4,
+  "p-home": 1,
+  "p-home_improvement": 1,
+  "p-organization": 1,
+  "p-pets": 1
+ },
+ "read_at": "2026-12-12T09:59:31Z",
+ "sources": {
+  "s-direct": 10
+ },
+ "totals": {
+  "a": 5,
+  "u": 9,
+  "v": 11
+ }
+}

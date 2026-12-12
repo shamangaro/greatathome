@@ -1,8 +1,16 @@
 {
  "amazon_by_asin": {},
  "day": "20261207",
- "pages": {},
- "read_at": "2026-12-07T01:21:29Z",
- "sources": {},
- "totals": {}
+ "pages": {
+  "p-furniture": 3,
+  "p-home": 2
+ },
+ "read_at": "2026-12-12T09:55:49Z",
+ "sources": {
+  "s-direct": 4
+ },
+ "totals": {
+  "u": 5,
+  "v": 6
+ }
 }
