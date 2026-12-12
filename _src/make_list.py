@@ -198,6 +198,8 @@ def _render(e, slug):
         s["words"] = s["say"].split()
         s["trans"] = ms.TRANS[(i + rnd.randint(0, 4)) % len(ms.TRANS)]
         s["card_ov"] = card_layer(s["card"], P, e.get("title", "")) if s.get("card") else None
+    # "Scan to shop" QR card, top-right under the chapter chip, from scene 2 to the end
+    qr = mv.qr_layer(mv.qr_url(P[e["asin"]], e), LW, LH, LW - 40 - 236, 170, 200)
 
     def scene_frame(i, tt):
         s = scenes[i]
@@ -212,6 +214,8 @@ def _render(e, slug):
         speak = max(0.6, s["vd"] - 0.1)
         k = min(len(words), int(max(0.0, lt - 0.1) / speak * len(words)) + 1)
         fr = mv.paste_fade(fr, caption_frame(words, k, k - 1), 1.0)
+        if qr is not None and i > 0:
+            fr = mv.paste_fade(fr, qr, mv.ease(lt / 0.5) if i == 1 else 1.0)
         fr = mv.paste_fade(fr, chrome_layer(min(1.0, tt / total), s["ch"]), 1.0)
         return fr
 

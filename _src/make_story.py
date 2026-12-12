@@ -18,7 +18,7 @@ from PIL import Image, ImageDraw, ImageFilter
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from make_pin import load_photo, font, wrap, FOREST, PAPER, BRASS, INK, SERIF, SANS
 from make_video import (W, H, FPS, OUT, ease, cover, kb_frame, layer, paste_fade, text_shadow,
-                        cta_layer, tts, dur_of, SR)
+                        cta_layer, tts, dur_of, SR, qr_layer, qr_url)
 
 WHITE = (255, 255, 255)
 XF = 0.35  # transition length
@@ -199,6 +199,8 @@ def render_story(prod, e, slug):
         s["words"] = s.get("caption", s["say"]).split()
         s["trans"] = TRANS[i % len(TRANS)]
     tag = tag_layer(prod["name"])
+    # "Scan to shop" QR card (top-left, clear of YouTube/Pinterest UI), from scene 2 to the end
+    qr = qr_layer(qr_url(prod, e), W, H, 40, 150, 250)
     cta = cta_layer(prod["name"], float(prod["score"]), prod["best"], e.get("cta_label", "Tap the link to shop" if slug.endswith("-pin") else "Link on our channel page"))
 
     def scene_frame(i, tt):
@@ -218,6 +220,8 @@ def render_story(prod, e, slug):
             speak = max(0.6, s["vd"] - 0.1)
             k = min(len(words), int(max(0.0, lt - 0.12) / speak * len(words)) + 1)
             fr = paste_fade(fr, caption_frame(words, k, k - 1, 720 if i == 0 else 1330, big=(i == 0)), 1.0)
+        if qr is not None and i > 0:
+            fr = paste_fade(fr, qr, ease(lt / 0.4) if i == 1 else 1.0)
         fr = paste_fade(fr, chrome_layer(min(1.0, tt / total)), 1.0)
         return fr
 
