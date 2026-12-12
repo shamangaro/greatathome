@@ -4,12 +4,12 @@
     "base": "https://shamangaro.github.io/greatathome/",
     "tag": "hausrecipes-20",
     "pinterest": "https://www.pinterest.com/GreatAtHome",
-    "updated": "2026-12-11",
+    "updated": "2026-12-12",
     "gsc": "",
     "bing": "",
     "pinterest_verify": "",
     "indexnow": "b10efe4746b66daaec929e5c1e3e06f2",
-    "pod": "B01GP2MTXW"
+    "pod": "B0H3CRP1SR"
   },
   "categories": [
     {
@@ -1389,6 +1389,44 @@
       "bsr": "Amazon best seller in Heating, Cooling & Air per third-party snapshot 09/12 (not re-verified today)",
       "bought_past_month": null,
       "checked": "2026-12-10"
+    },
+    {
+      "cat": "kitchen",
+      "asin": "B000KEM4TQ",
+      "name": "Bodum Brazil French Press Coffee Maker, 34 oz",
+      "short": "A classic glass French press that makes rich, full-bodied coffee in four minutes, no paper filters or electricity.",
+      "points": [
+        "Borosilicate glass carafe, 34 oz (8 cups)",
+        "Stainless steel mesh filter, no paper filters",
+        "Simple to use and easy to clean"
+      ],
+      "best": "A cheap gift for coffee lovers who want better coffee at home",
+      "photo": "photo-1708127368781-cd5f069a90a5",
+      "alt": "French press coffee maker on a wooden table",
+      "score": 8.7,
+      "badge": "Christmas gift",
+      "bsr": "Popular Amazon French press per third-party sources (rank not re-verified 12/12)",
+      "bought_past_month": null,
+      "checked": "2026-12-12"
+    },
+    {
+      "cat": "kitchen",
+      "asin": "B01HXWT40E",
+      "name": "ChefSofi Granite Mortar and Pestle Set, 2 Cup",
+      "short": "A heavy, unpolished granite mortar and pestle for crushing garlic, spices, pesto and guacamole by hand.",
+      "points": [
+        "Solid granite, 2-cup bowl",
+        "Unpolished inside for better grinding",
+        "Heavy base stays put on the counter"
+      ],
+      "best": "Home cooks who love fresh spices and homemade sauces",
+      "photo": "photo-1626100288479-cacf72aa1777",
+      "alt": "Gray stone mortar and pestle",
+      "score": 8.6,
+      "badge": "Christmas gift",
+      "bsr": "Popular Amazon mortar and pestle per third-party sources (rank not re-verified 12/12)",
+      "bought_past_month": null,
+      "checked": "2026-12-12"
     }
   ],
   "guides": [
