@@ -102,6 +102,7 @@ article.guide{max-width:760px}
 article.guide .pick{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;padding:34px 0;border-top:1px solid var(--line)}
 article.guide .pick img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;width:100%;height:auto}
 article.guide .pick>*{min-width:0}
+article.guide .gscore{display:inline-block;background:#FBF4E4;color:var(--ink);border:1px solid #EAD9B0;font-size:.8rem;padding:3px 10px;border-radius:999px;margin-top:8px}
 article.guide h2{font-size:1.7rem}
 article.guide p{margin-top:10px}
 .cmp-wrap{overflow-x:auto;margin:26px 0 6px}
@@ -390,7 +391,7 @@ for g in GUIDES:
     ps = [BY_ASIN[a] for a in g["items"]]
     cr, csch = crumbs([("Home", ""), ("Guides", "guides/"), (g["title"], f"guides/{g['slug']}/")])
     picks = "".join(f"""<section class="pick" id="p-{p['asin']}"><a class="pimg" href="{amz(p['asin'])}" target="_blank" rel="nofollow sponsored noopener"><img src="{img(p['photo'],800,500)}" alt="{e(p['alt'])}" width="800" height="500" loading="lazy"></a>
-<div><h2>{i+1}. <a class="plink" href="{amz(p['asin'])}" target="_blank" rel="nofollow sponsored noopener">{e(p['name'])}</a></h2><p>{e(p['short'])}</p><ul style="margin:10px 0 0 18px">{''.join(f'<li>{e(x)}</li>' for x in p['points'])}</ul>
+<div><h2>{i+1}. <a class="plink" href="{amz(p['asin'])}" target="_blank" rel="nofollow sponsored noopener">{e(p['name'])}</a></h2><span class="gscore">Our score <b>{p['score']}/10</b></span><p>{e(p['short'])}</p><ul style="margin:10px 0 0 18px">{''.join(f'<li>{e(x)}</li>' for x in p['points'])}</ul>
 <p><b>Best for:</b> {e(p['best'])}</p>{('<p><b>Keep in mind:</b> ' + e(g.get('limits', {}).get(p['asin'], '')) + '</p>') if g.get('limits', {}).get(p['asin']) else ''}<p style="margin-top:14px"><a class="btn" style="width:auto" href="{amz(p['asin'])}" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon</a></p></div></section>""" for i, p in enumerate(ps))
     faq = "".join(f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in g["faq"])
     # Optional comparison-article fields: table (bool), sections [[h2, text]], verdict (text)
