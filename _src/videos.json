@@ -4357,5 +4357,39 @@
   ],
   "cta_photo": "photo-1626100288479-cacf72aa1777",
   "cta_say": "Save this idea. Tap the link to see it on Amazon."
+ },
+ {
+  "slug": "bedside-touch-lamp-gift-for-mom-pin",
+  "asin": "B0BZXNSW5K",
+  "style": "story",
+  "format": "pinterest cut",
+  "voice": "en-US-AriaNeural",
+  "rate": "+3%",
+  "bpm": 98,
+  "music_seed": 4,
+  "scenes": [
+   {
+    "photo": "photo-1611668190893-5131136df0a8",
+    "say": "A bedside gift she'll use nightly."
+   },
+   {
+    "photo": "photo-1611668190893-5131136df0a8",
+    "say": "One tap dims it, three light levels.",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   {
+    "photo": "photo-1611668190893-5131136df0a8",
+    "say": "USB ports charge her phone by the bed.",
+    "focus": [
+     0.45,
+     0.6
+    ]
+   }
+  ],
+  "cta_photo": "photo-1611668190893-5131136df0a8",
+  "cta_say": "Save this idea. Tap the link to see it on Amazon."
  }
 ]
