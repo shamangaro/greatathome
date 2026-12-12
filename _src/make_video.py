@@ -84,6 +84,42 @@ def paste_fade(base, ov, a, dy=0):
     return b.convert("RGB")
 
 
+# ---------------------------------------------------------------- "scan to shop" QR card
+SITE = "https://shamangaro.github.io/greatathome/"
+
+
+def qr_url(prod, e=None):
+    """QR target: always our own site (owner rule 12/12), never Amazon directly.
+    Entry field "qr_url" overrides (e.g. a gift guide page for long videos)."""
+    if e and e.get("qr_url"):
+        return e["qr_url"]
+    return f"{SITE}{prod['cat']}/#p-{prod['asin']}"
+
+
+def qr_layer(url, cw, ch, x, y, size, label="Scan to shop"):
+    """RGBA layer (cw x ch) with a white rounded card at (x, y): QR code (size px) + label.
+    Returns None if the qrcode package is missing (video still renders)."""
+    try:
+        import qrcode
+    except ImportError:
+        print("  qr: qrcode package missing, skipping card")
+        return None
+    q = qrcode.QRCode(error_correction=qrcode.constants.ERROR_CORRECT_M, border=0, box_size=10)
+    q.add_data(url); q.make(fit=True)
+    img = q.make_image(fill_color=(16, 24, 20), back_color="white").convert("RGB")
+    img = img.resize((size, size), Image.NEAREST)
+    pad = max(14, size // 14)
+    lf = font(SANS, max(26, size // 7), 800)
+    ov = Image.new("RGBA", (cw, ch), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
+    w, h = size + 2 * pad, size + 2 * pad + lf.size + pad
+    d.rounded_rectangle([x + 4, y + 6, x + w + 4, y + h + 6], radius=pad + 6, fill=(0, 0, 0, 70))
+    d.rounded_rectangle([x, y, x + w, y + h], radius=pad + 6, fill=(255, 255, 255, 250))
+    ov.paste(img, (x + pad, y + pad))
+    tw = d.textlength(label, font=lf)
+    d.text((x + (w - tw) / 2, y + size + pad + pad * 0.6), label, font=lf, fill=FOREST)
+    return ov
+
+
 def text_shadow(d, xy, txt, f, fill=WHITE):
     x, y = xy
     d.text((x + 3, y + 4), txt, font=f, fill=(0, 0, 0, 140))
@@ -248,6 +284,7 @@ def render(prod, hook, subtitle="", cta="Tap to see it", out_slug=None, cta_voic
     big = cover(photo, 1.0)
     hk, pts = hook_layer(hook, subtitle), point_layers(prod["points"])
     ct = cta_layer(prod["name"], float(prod["score"]), prod["best"], cta)
+    qr = qr_layer(qr_url(prod), W, H, 40, 150, 250)
     # three camera moves over the same photo
     moves = [(1.00, 1.16, (0.5, 0.55), (0.5, 0.48)),
              (1.22, 1.30, (0.36, 0.5), (0.64, 0.5)),
@@ -271,6 +308,8 @@ def render(prod, hook, subtitle="", cta="Tap to see it", out_slug=None, cta_voic
         else:
             a = ease(lt / 0.45)
             f = paste_fade(f, ct, a, dy=60 * (1 - a))
+        if qr is not None and i > 0:
+            f = paste_fade(f, qr, ease((t - S1) / 0.4) if i == 1 else 1.0)
         return f
 
     OUT.mkdir(exist_ok=True)
