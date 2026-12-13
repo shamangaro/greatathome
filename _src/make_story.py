@@ -109,12 +109,15 @@ def caption_frame(words, n_shown, cur, y_center, big=False):
 def tag_layer(text):
     ov = layer(); d = ImageDraw.Draw(ov)
     f = font(SANS, 40, 800)
-    lines = wrap(d, text, f, W - 220)[:2]
+    # sits to the right of the "Scan to shop" QR card (x 40-330), so the two never overlap
+    x0, x1 = 360, W - 40
+    lines = wrap(d, text, f, x1 - x0 - 56)[:3]
     y = 170
     for ln in lines:
         tw = d.textlength(ln, font=f)
-        d.rounded_rectangle([(W - tw) / 2 - 28, y - 8, (W + tw) / 2 + 28, y + 56], radius=30, fill=BRASS)
-        d.text(((W - tw) / 2, y), ln, font=f, fill=INK)
+        cx = (x0 + x1) / 2
+        d.rounded_rectangle([cx - tw / 2 - 28, y - 8, cx + tw / 2 + 28, y + 56], radius=30, fill=BRASS)
+        d.text((cx - tw / 2, y), ln, font=f, fill=INK)
         y += 74
     return ov
 
