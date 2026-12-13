@@ -122,6 +122,20 @@ def tag_layer(text):
     return ov
 
 
+def banner_layer(text):
+    """Optional urgency line (videos.json "banner"), shown on the hook scene only, top center."""
+    ov = layer(); d = ImageDraw.Draw(ov)
+    f = font(SANS, 42, 800)
+    lines = wrap(d, text, f, W - 200)[:2]
+    y = 170
+    for ln in lines:
+        tw = d.textlength(ln, font=f)
+        d.rounded_rectangle([(W - tw) / 2 - 30, y - 10, (W + tw) / 2 + 30, y + 60], radius=32, fill=(178, 34, 34, 235))
+        d.text(((W - tw) / 2, y), ln, font=f, fill=WHITE)
+        y += 80
+    return ov
+
+
 def chrome_layer(progress):
     """Brand + thin progress bar at the top."""
     ov = layer(); d = ImageDraw.Draw(ov)
@@ -202,6 +216,7 @@ def render_story(prod, e, slug):
         s["words"] = s.get("caption", s["say"]).split()
         s["trans"] = TRANS[i % len(TRANS)]
     tag = tag_layer(prod["name"])
+    banner = banner_layer(e["banner"]) if e.get("banner") else None
     # "Scan to shop" QR card (top-left, clear of YouTube/Pinterest UI), from scene 2 to the end
     qr = qr_layer(qr_url(prod, e), W, H, 40, 150, 250)
     cta = cta_layer(prod["name"], float(prod["score"]), prod["best"], e.get("cta_label", "Tap the link to shop" if slug.endswith("-pin") else "Link on our channel page"))
@@ -216,6 +231,9 @@ def render_story(prod, e, slug):
             a = ease(lt / 0.45)
             fr = paste_fade(fr, cta, a, dy=60 * (1 - a))
         else:
+            if i == 0 and banner is not None:
+                a = ease(lt / 0.4)
+                fr = paste_fade(fr, banner, a, dy=-30 * (1 - a))
             if i == 2:  # product reveal tag
                 a = ease(lt / 0.4)
                 fr = paste_fade(fr, tag, a, dy=-30 * (1 - a))
