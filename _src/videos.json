@@ -4295,5 +4295,293 @@
   ],
   "cta_photo": "photo-1611668190893-5131136df0a8",
   "cta_say": "Save this idea. Tap the link to see it on Amazon."
+ },
+ {
+  "slug": "stanley-iceflow-teen-girl-gift-story",
+  "asin": "B0DR9PMK1W",
+  "style": "story",
+  "format": "problem story",
+  "voice": "en-US-AriaNeural",
+  "rate": "+0%",
+  "bpm": 100,
+  "music_seed": 2,
+  "scenes": [
+   {
+    "photo": "photo-1559825633-0f26f71354b1",
+    "say": "Still ice in the cup at bedtime?"
+   },
+   {
+    "photo": "photo-1563253746-350a0a877afa",
+    "say": "Thin cups sweat and melt the ice by lunch.",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1559825633-0f26f71354b1",
+    "say": "The Stanley IceFlow keeps drinks icy for hours.",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   {
+    "photo": "photo-1559825633-0f26f71354b1",
+    "say": "The flip straw snaps shut, so it won't spill in a bag.",
+    "focus": [
+     0.45,
+     0.6
+    ]
+   },
+   {
+    "photo": "photo-1559825633-0f26f71354b1",
+    "say": "A gift for a teen girl she'll carry everywhere."
+   },
+   {
+    "photo": "photo-1559825633-0f26f71354b1",
+    "say": "Honest note: the straw lid is for cold drinks, not hot coffee.",
+    "focus": [
+     0.55,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1559825633-0f26f71354b1",
+    "say": "Ice at bedtime. Is yours still cold?",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  ],
+  "cta_photo": "photo-1559825633-0f26f71354b1",
+  "cta_say": "Stanley or YETI? Tell me in the comments."
+ },
+ {
+  "slug": "chemex-pour-over-coffee-mistakes-story",
+  "asin": "B0000YWF5E",
+  "style": "story",
+  "format": "3 mistakes",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "-1%",
+  "bpm": 94,
+  "music_seed": 0,
+  "scenes": [
+   {
+    "photo": "photo-1574359172160-c7ae4fadcacc",
+    "say": "Pour over coffee tasting bitter?"
+   },
+   {
+    "photo": "photo-1618849055082-7dadebf017b6",
+    "say": "Mistake one: boiling water straight off the stove.",
+    "focus": [
+     0.4,
+     0.6
+    ]
+   },
+   {
+    "photo": "photo-1574359172160-c7ae4fadcacc",
+    "say": "Wait thirty seconds, then pour slowly.",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   {
+    "photo": "photo-1574359172160-c7ae4fadcacc",
+    "say": "Mistake two: dumping all the water at once.",
+    "focus": [
+     0.45,
+     0.6
+    ]
+   },
+   {
+    "photo": "photo-1574359172160-c7ae4fadcacc",
+    "say": "Wet the grounds first, then pour in slow circles."
+   },
+   {
+    "photo": "photo-1574359172160-c7ae4fadcacc",
+    "say": "Mistake three: thin filters. The Chemex uses thicker paper for a cleaner cup.",
+    "focus": [
+     0.55,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1574359172160-c7ae4fadcacc",
+    "say": "Honest note: it's glass, so handle it with care. Still bitter?",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  ],
+  "cta_photo": "photo-1574359172160-c7ae4fadcacc",
+  "cta_say": "Pour over or drip at home? Tell me in the comments."
+ },
+ {
+  "slug": "owala-freesip-gift-for-her-myth-story",
+  "asin": "B085DV8T75",
+  "style": "story",
+  "format": "myth vs fact",
+  "voice": "en-US-JennyNeural",
+  "rate": "+1%",
+  "bpm": 98,
+  "music_seed": 1,
+  "scenes": [
+   {
+    "photo": "photo-1616170919057-5946e5f0c9f6",
+    "say": "Myth: every water bottle leaks in a bag."
+   },
+   {
+    "photo": "photo-1616170919057-5946e5f0c9f6",
+    "say": "Fact: the Owala FreeSip has a push-button lid that locks.",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   {
+    "photo": "photo-1616170919057-5946e5f0c9f6",
+    "say": "Sip through the straw, or tilt it back and drink.",
+    "focus": [
+     0.45,
+     0.6
+    ]
+   },
+   {
+    "photo": "photo-1616170919057-5946e5f0c9f6",
+    "say": "It's insulated, so water stays cold for hours.",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1563253746-350a0a877afa",
+    "say": "A gift for her gym bag or her desk."
+   },
+   {
+    "photo": "photo-1616170919057-5946e5f0c9f6",
+    "say": "Honest note: it's tall, so check your car cup holder first.",
+    "focus": [
+     0.55,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1616170919057-5946e5f0c9f6",
+    "say": "Locked lid, dry bag. Does yours leak?",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  ],
+  "cta_photo": "photo-1616170919057-5946e5f0c9f6",
+  "cta_say": "Straw or wide spout? Tell me in the comments."
+ },
+ {
+  "slug": "stanley-iceflow-gift-for-her-pin",
+  "asin": "B0DR9PMK1W",
+  "style": "story",
+  "format": "pinterest cut",
+  "voice": "en-US-GuyNeural",
+  "rate": "+3%",
+  "bpm": 96,
+  "music_seed": 0,
+  "scenes": [
+   {
+    "photo": "photo-1559825633-0f26f71354b1",
+    "say": "A gift she'll carry everywhere."
+   },
+   {
+    "photo": "photo-1559825633-0f26f71354b1",
+    "say": "Keeps her drinks icy cold for hours.",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   {
+    "photo": "photo-1559825633-0f26f71354b1",
+    "say": "Flip straw and a handle for easy carrying.",
+    "focus": [
+     0.45,
+     0.6
+    ]
+   }
+  ],
+  "cta_photo": "photo-1559825633-0f26f71354b1",
+  "cta_say": "Save this idea. Tap the link to see it on Amazon."
+ },
+ {
+  "slug": "chemex-coffee-lover-gift-pin",
+  "asin": "B0000YWF5E",
+  "style": "story",
+  "format": "pinterest cut",
+  "voice": "en-US-AriaNeural",
+  "rate": "+2%",
+  "bpm": 92,
+  "music_seed": 3,
+  "scenes": [
+   {
+    "photo": "photo-1574359172160-c7ae4fadcacc",
+    "say": "A gift for the coffee lover."
+   },
+   {
+    "photo": "photo-1574359172160-c7ae4fadcacc",
+    "say": "Clean, smooth pour over in a few minutes.",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   {
+    "photo": "photo-1574359172160-c7ae4fadcacc",
+    "say": "One glass piece, nothing to plug in.",
+    "focus": [
+     0.45,
+     0.6
+    ]
+   }
+  ],
+  "cta_photo": "photo-1574359172160-c7ae4fadcacc",
+  "cta_say": "Save this idea. Tap the link to see it on Amazon."
+ },
+ {
+  "slug": "owala-freesip-gym-gift-pin",
+  "asin": "B085DV8T75",
+  "style": "story",
+  "format": "pinterest cut",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "+2%",
+  "bpm": 100,
+  "music_seed": 4,
+  "scenes": [
+   {
+    "photo": "photo-1616170919057-5946e5f0c9f6",
+    "say": "A gift for her gym bag."
+   },
+   {
+    "photo": "photo-1616170919057-5946e5f0c9f6",
+    "say": "A locking lid, so no leaks in bags.",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   {
+    "photo": "photo-1616170919057-5946e5f0c9f6",
+    "say": "Sip the straw or drink from the spout.",
+    "focus": [
+     0.45,
+     0.6
+    ]
+   }
+  ],
+  "cta_photo": "photo-1616170919057-5946e5f0c9f6",
+  "cta_say": "Save this idea. Tap the link to see it on Amazon."
  }
 ]
