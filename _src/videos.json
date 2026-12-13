@@ -4487,5 +4487,39 @@
   ],
   "cta_photo": "photo-1574359172160-c7ae4fadcacc",
   "cta_say": "Save this idea. Tap the link to see it on Amazon."
+ },
+ {
+  "slug": "owala-freesip-gym-gift-pin",
+  "asin": "B085DV8T75",
+  "style": "story",
+  "format": "pinterest cut",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "+2%",
+  "bpm": 100,
+  "music_seed": 4,
+  "scenes": [
+   {
+    "photo": "photo-1788378684833-cfe462ac23dd",
+    "say": "A gift for her gym bag."
+   },
+   {
+    "photo": "photo-1788378684833-cfe462ac23dd",
+    "say": "A locking lid, so no leaks in bags.",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   {
+    "photo": "photo-1788378684833-cfe462ac23dd",
+    "say": "Sip the straw or drink from the spout.",
+    "focus": [
+     0.45,
+     0.6
+    ]
+   }
+  ],
+  "cta_photo": "photo-1788378684833-cfe462ac23dd",
+  "cta_say": "Save this idea. Tap the link to see it on Amazon."
  }
 ]
