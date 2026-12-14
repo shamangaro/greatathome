@@ -58,25 +58,6 @@
   "products": [
     {
       "cat": "kitchen",
-      "asin": "B0C33CHG99",
-      "name": "Cosori TurboBlaze 6-Qt Air Fryer",
-      "short": "A 6-quart air fryer that roasts, bakes, broils and reheats with way less oil.",
-      "points": [
-        "9 cooking functions from 90 to 450°F",
-        "PFAS-free ceramic coating",
-        "Dishwasher-safe basket"
-      ],
-      "best": "Quick weeknight dinners",
-      "photo": "photo-1774074645537-f72f70d40d12",
-      "alt": "French fries cooking in an air fryer basket",
-      "score": 9.6,
-      "badge": "Best seller",
-      "sales_est": "4,000+",
-      "checked": "2026-12-12",
-      "bsr": "#50 in Kitchen & Dining (parseshelf 2026-12-12)"
-    },
-    {
-      "cat": "kitchen",
       "asin": "B0D9B96TBX",
       "name": "Astercook 13-Piece Knife Set",
       "short": "Every knife a home cook needs, with guards that make storage safe.",
@@ -700,25 +681,6 @@
       "score": 9.0,
       "badge": "Best seller",
       "bsr": "#33 in Kitchen & Dining (parseshelf 2026-12-12)",
-      "bought_past_month": null,
-      "checked": "2026-12-12"
-    },
-    {
-      "cat": "kitchen",
-      "asin": "B0B15Q3HCQ",
-      "name": "Ninja Foodi DualZone 10 Qt Air Fryer (DZ550)",
-      "short": "Two separate baskets so the main dish and the side cook at the same time and finish together.",
-      "points": [
-        "10-quart, two independent baskets",
-        "6 functions: air fry, roast, broil, bake and more",
-        "Smart Finish syncs both baskets"
-      ],
-      "best": "Families cooking two foods at once",
-      "photo": "photo-1774074645537-f72f70d40d12",
-      "alt": "French fries cooking in an air fryer basket",
-      "score": 9.2,
-      "badge": "Best seller",
-      "bsr": "#76 in Kitchen & Dining (Dec 2) (parseshelf 2026-12-05)",
       "bought_past_month": null,
       "checked": "2026-12-12"
     },
