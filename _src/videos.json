@@ -4717,5 +4717,333 @@
   ],
   "cta_photo": "photo-1770672438590-413eae05e595",
   "cta_say": "Save this idea. Tap the link to see it on Amazon."
+ },
+ {
+  "slug": "thermopro-dry-roast-gift-for-dad-story",
+  "asin": "B01GE77QT0",
+  "style": "story",
+  "format": "problem story",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "+1%",
+  "bpm": 100,
+  "music_seed": 2,
+  "banner": "Shopping last minute?",
+  "scenes": [
+   {
+    "photo": "photo-1622001545761-9bd12a4b465b",
+    "say": "Christmas roast came out dry again?"
+   },
+   {
+    "photo": "photo-1618849055082-7dadebf017b6",
+    "say": "Opening the oven to check lets the heat out.",
+    "focus": [
+     0.4,
+     0.6
+    ]
+   },
+   {
+    "photo": "photo-1622001545761-9bd12a4b465b",
+    "say": "The ThermoPro TP20 keeps two probes in the meat.",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   {
+    "photo": "photo-1622001545761-9bd12a4b465b",
+    "say": "The receiver shows the temperature from across the room.",
+    "focus": [
+     0.45,
+     0.6
+    ]
+   },
+   {
+    "photo": "photo-1622001545761-9bd12a4b465b",
+    "say": "A gift for the dad who runs the grill.",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1622001545761-9bd12a4b465b",
+    "say": "Honest note: the probes are wired, it's not a quick instant-read pen.",
+    "focus": [
+     0.55,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1622001545761-9bd12a4b465b",
+    "say": "No more guessing. Still cutting it open to check?",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  ],
+  "cta_photo": "photo-1622001545761-9bd12a4b465b",
+  "cta_say": "Grill or oven for the holiday roast? Tell me in the comments."
+ },
+ {
+  "slug": "aeropress-vs-french-press-coffee-gift-story",
+  "asin": "B0047BIWSK",
+  "style": "story",
+  "format": "comparison",
+  "voice": "en-US-AriaNeural",
+  "rate": "-1%",
+  "bpm": 94,
+  "music_seed": 3,
+  "banner": "Shopping last minute?",
+  "scenes": [
+   {
+    "photo": "photo-1787319581198-f12e5538fe9d",
+    "say": "French press leaving mud in your cup?"
+   },
+   {
+    "photo": "photo-1618849055082-7dadebf017b6",
+    "say": "A French press uses metal mesh, so fine grounds slip through.",
+    "focus": [
+     0.4,
+     0.6
+    ]
+   },
+   {
+    "photo": "photo-1787319581198-f12e5538fe9d",
+    "say": "The AeroPress pushes coffee through a paper filter.",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   {
+    "photo": "photo-1787319581198-f12e5538fe9d",
+    "say": "Cleaner cup, and it's done in about two minutes.",
+    "focus": [
+     0.45,
+     0.6
+    ]
+   },
+   {
+    "photo": "photo-1563253746-350a0a877afa",
+    "say": "Light enough to pack for a trip. A great coffee gift."
+   },
+   {
+    "photo": "photo-1787319581198-f12e5538fe9d",
+    "say": "Honest note: it makes one or two cups, not a whole pot.",
+    "focus": [
+     0.55,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1787319581198-f12e5538fe9d",
+    "say": "Mud or clean cup? Which do you drink?",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  ],
+  "cta_photo": "photo-1787319581198-f12e5538fe9d",
+  "cta_say": "AeroPress or French press? Tell me in the comments."
+ },
+ {
+  "slug": "first-drill-new-homeowner-gift-mistakes-story",
+  "asin": "B00ET5VMTU",
+  "style": "story",
+  "format": "3 mistakes",
+  "voice": "en-US-GuyNeural",
+  "rate": "+1%",
+  "bpm": 104,
+  "music_seed": 1,
+  "banner": "Shopping last minute?",
+  "scenes": [
+   {
+    "photo": "photo-1572981779307-38b8cabb2407",
+    "say": "Buying a first drill for a new homeowner?"
+   },
+   {
+    "photo": "photo-1572981779307-38b8cabb2407",
+    "say": "Mistake one: a cheap corded drill they never take out.",
+    "focus": [
+     0.4,
+     0.6
+    ]
+   },
+   {
+    "photo": "photo-1572981779307-38b8cabb2407",
+    "say": "This DEWALT runs on 20V batteries, no cord.",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   {
+    "photo": "photo-1572981779307-38b8cabb2407",
+    "say": "Mistake two: one battery. This kit has two and a charger.",
+    "focus": [
+     0.45,
+     0.6
+    ]
+   },
+   {
+    "photo": "photo-1572981779307-38b8cabb2407",
+    "say": "Mistake three: no case. A carry bag keeps it all together.",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1572981779307-38b8cabb2407",
+    "say": "Honest note: it's a drill, not an impact driver.",
+    "focus": [
+     0.55,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1572981779307-38b8cabb2407",
+    "say": "Shelves, curtains, TV. What's their first project?",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  ],
+  "cta_photo": "photo-1572981779307-38b8cabb2407",
+  "cta_say": "What did you hang first in your new home? Tell me in the comments."
+ },
+ {
+  "slug": "thermopro-gift-for-dad-who-grills-pin",
+  "asin": "B01GE77QT0",
+  "style": "story",
+  "format": "pinterest cut",
+  "voice": "en-US-JennyNeural",
+  "rate": "+3%",
+  "bpm": 96,
+  "music_seed": 0,
+  "banner": "Shopping last minute?",
+  "scenes": [
+   {
+    "photo": "photo-1622001545761-9bd12a4b465b",
+    "say": "A gift for dad who grills."
+   },
+   {
+    "photo": "photo-1622001545761-9bd12a4b465b",
+    "say": "Two probes watch the meat for him.",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   {
+    "photo": "photo-1622001545761-9bd12a4b465b",
+    "say": "The receiver beeps when the meat is ready.",
+    "focus": [
+     0.45,
+     0.6
+    ]
+   }
+  ],
+  "cta_photo": "photo-1622001545761-9bd12a4b465b",
+  "cta_say": "Save this idea. Tap the link to see it on Amazon."
+ },
+ {
+  "slug": "aeropress-coffee-lover-gift-pin",
+  "asin": "B0047BIWSK",
+  "style": "story",
+  "format": "pinterest cut",
+  "voice": "en-US-GuyNeural",
+  "rate": "+2%",
+  "bpm": 98,
+  "music_seed": 1,
+  "banner": "Shopping last minute?",
+  "scenes": [
+   {
+    "photo": "photo-1787319581198-f12e5538fe9d",
+    "say": "A coffee gift that fits anywhere."
+   },
+   {
+    "photo": "photo-1787319581198-f12e5538fe9d",
+    "say": "A clean, smooth cup in two minutes.",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   {
+    "photo": "photo-1787319581198-f12e5538fe9d",
+    "say": "Light, compact, and easy to rinse.",
+    "focus": [
+     0.45,
+     0.6
+    ]
+   }
+  ],
+  "cta_photo": "photo-1787319581198-f12e5538fe9d",
+  "cta_say": "Save this idea. Tap the link to see it on Amazon."
+ },
+ {
+  "slug": "cordless-drill-new-homeowner-gift-pin",
+  "asin": "B00ET5VMTU",
+  "style": "story",
+  "format": "pinterest cut",
+  "voice": "en-US-AriaNeural",
+  "rate": "+2%",
+  "bpm": 100,
+  "music_seed": 4,
+  "banner": "Shopping last minute?",
+  "scenes": [
+   {
+    "photo": "photo-1572981779307-38b8cabb2407",
+    "say": "A gift for a new homeowner."
+   },
+   {
+    "photo": "photo-1572981779307-38b8cabb2407",
+    "say": "A cordless drill with two batteries.",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   {
+    "photo": "photo-1572981779307-38b8cabb2407",
+    "say": "Shelves, curtains and TV mounts made easy.",
+    "focus": [
+     0.45,
+     0.6
+    ]
+   }
+  ],
+  "cta_photo": "photo-1572981779307-38b8cabb2407",
+  "cta_say": "Save this idea. Tap the link to see it on Amazon."
+ },
+ {
+  "slug": "zz-photo-check-moka",
+  "asin": "B0047BIWSK",
+  "style": "story",
+  "format": "photo check",
+  "voice": "en-US-GuyNeural",
+  "rate": "+0%",
+  "bpm": 96,
+  "music_seed": 0,
+  "scenes": [
+   {
+    "photo": "photo-1741755992439-6f8fe627ada2",
+    "say": "Photo one."
+   },
+   {
+    "photo": "photo-1741755992439-6f8fe627ada2",
+    "say": "Photo one again.",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  ],
+  "cta_photo": "photo-1741755992439-6f8fe627ada2",
+  "cta_say": "End."
  }
 ]
