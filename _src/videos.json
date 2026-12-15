@@ -5019,31 +5019,5 @@
   ],
   "cta_photo": "photo-1572981779307-38b8cabb2407",
   "cta_say": "Save this idea. Tap the link to see it on Amazon."
- },
- {
-  "slug": "zz-photo-check-moka",
-  "asin": "B0047BIWSK",
-  "style": "story",
-  "format": "photo check",
-  "voice": "en-US-GuyNeural",
-  "rate": "+0%",
-  "bpm": 96,
-  "music_seed": 0,
-  "scenes": [
-   {
-    "photo": "photo-1741755992439-6f8fe627ada2",
-    "say": "Photo one."
-   },
-   {
-    "photo": "photo-1741755992439-6f8fe627ada2",
-    "say": "Photo one again.",
-    "focus": [
-     0.5,
-     0.3
-    ]
-   }
-  ],
-  "cta_photo": "photo-1741755992439-6f8fe627ada2",
-  "cta_say": "End."
  }
 ]
