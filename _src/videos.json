@@ -5067,8 +5067,12 @@
   "banner": "Shopping last minute?",
   "scenes": [
    {
-    "photo": "photo-1766746842414-e7a999ca83ce",
-    "say": "Gift for him who loves steak."
+    "photo": "photo-1603038124597-2c5c207edf47",
+    "say": "Gift for him who loves steak.",
+    "focus": [
+     0.5,
+     0.4
+    ]
    },
    {
     "photo": "photo-1603038124597-2c5c207edf47",
@@ -5079,8 +5083,12 @@
     ]
    },
    {
-    "photo": "photo-1715733448307-9a5010aaafbb",
-    "say": "It gets better every time he cooks."
+    "photo": "photo-1603038124597-2c5c207edf47",
+    "say": "It gets better every time he cooks.",
+    "focus": [
+     0.55,
+     0.6
+    ]
    }
   ],
   "cta_photo": "photo-1603038124597-2c5c207edf47",
@@ -5098,20 +5106,24 @@
   "banner": "Shopping last minute?",
   "scenes": [
    {
-    "photo": "photo-1502343019212-cc6a09783255",
+    "photo": "photo-1771039753521-fad683e5e091",
     "say": "A gift for the dad who fixes everything."
    },
    {
-    "photo": "photo-1771039753521-fad683e5e091",
+    "photo": "photo-1502343019212-cc6a09783255",
     "say": "One small tool sands, cuts and polishes.",
     "focus": [
-     0.5,
-     0.5
+     0.8,
+     0.8
     ]
    },
    {
-    "photo": "photo-1530939027401-cca9976c77f7",
-    "say": "Forty accessories for every weekend project."
+    "photo": "photo-1771039753521-fad683e5e091",
+    "say": "Forty accessories for every weekend project.",
+    "focus": [
+     0.5,
+     0.65
+    ]
    }
   ],
   "cta_photo": "photo-1502343019212-cc6a09783255",
