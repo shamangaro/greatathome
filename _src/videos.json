@@ -5019,5 +5019,102 @@
   ],
   "cta_photo": "photo-1572981779307-38b8cabb2407",
   "cta_say": "Save this idea. Tap the link to see it on Amazon."
+ },
+ {
+  "slug": "cat-feeder-gift-for-cat-owners-pin",
+  "asin": "B09LD2CD1L",
+  "style": "story",
+  "format": "pinterest cut",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "+2%",
+  "bpm": 98,
+  "music_seed": 2,
+  "banner": "Shopping last minute?",
+  "scenes": [
+   {
+    "photo": "photo-1765110278433-7b0d294a1104",
+    "say": "A gift for cat owners who travel."
+   },
+   {
+    "photo": "photo-1765110278433-7b0d294a1104",
+    "say": "It serves dry food on a set schedule.",
+    "focus": [
+     0.5,
+     0.55
+    ]
+   },
+   {
+    "photo": "photo-1765110278433-7b0d294a1104",
+    "say": "Up to four meals while they are away.",
+    "focus": [
+     0.45,
+     0.4
+    ]
+   }
+  ],
+  "cta_photo": "photo-1765110278433-7b0d294a1104",
+  "cta_say": "Save this idea. Tap the link to see it on Amazon."
+ },
+ {
+  "slug": "cast-iron-skillet-gift-for-him-pin",
+  "asin": "B00006JSUB",
+  "style": "story",
+  "format": "pinterest cut",
+  "voice": "en-US-GuyNeural",
+  "rate": "+3%",
+  "bpm": 102,
+  "music_seed": 3,
+  "banner": "Shopping last minute?",
+  "scenes": [
+   {
+    "photo": "photo-1766746842414-e7a999ca83ce",
+    "say": "Gift for him who loves steak."
+   },
+   {
+    "photo": "photo-1603038124597-2c5c207edf47",
+    "say": "One heavy pan, stove, oven or campfire.",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1715733448307-9a5010aaafbb",
+    "say": "It gets better every time he cooks."
+   }
+  ],
+  "cta_photo": "photo-1603038124597-2c5c207edf47",
+  "cta_say": "Save this idea. Tap the link to see it on Amazon."
+ },
+ {
+  "slug": "dremel-rotary-tool-gift-for-dad-pin",
+  "asin": "B01M1SJNVU",
+  "style": "story",
+  "format": "pinterest cut",
+  "voice": "en-US-JennyNeural",
+  "rate": "+1%",
+  "bpm": 96,
+  "music_seed": 1,
+  "banner": "Shopping last minute?",
+  "scenes": [
+   {
+    "photo": "photo-1502343019212-cc6a09783255",
+    "say": "A gift for the dad who fixes everything."
+   },
+   {
+    "photo": "photo-1771039753521-fad683e5e091",
+    "say": "One small tool sands, cuts and polishes.",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1530939027401-cca9976c77f7",
+    "say": "Forty accessories for every weekend project."
+   }
+  ],
+  "cta_photo": "photo-1502343019212-cc6a09783255",
+  "cta_say": "Save this idea. Tap the link to see it on Amazon."
  }
 ]
