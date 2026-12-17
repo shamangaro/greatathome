@@ -5128,5 +5128,111 @@
   ],
   "cta_photo": "photo-1502343019212-cc6a09783255",
   "cta_say": "Save this idea. Tap the link to see it on Amazon."
+ },
+ {
+  "slug": "dog-crate-new-puppy-gift-pin",
+  "asin": "B000OXAES6",
+  "style": "story",
+  "format": "pinterest cut",
+  "voice": "en-US-AriaNeural",
+  "rate": "+2%",
+  "bpm": 94,
+  "music_seed": 3,
+  "banner": "Shopping last minute?",
+  "scenes": [
+   {
+    "photo": "photo-1618307987789-79e5930f902e",
+    "say": "New puppy for Christmas? Start here."
+   },
+   {
+    "photo": "photo-1618307987789-79e5930f902e",
+    "say": "A safe den for naps and nights.",
+    "focus": [
+     0.5,
+     0.55
+    ]
+   },
+   {
+    "photo": "photo-1618307987789-79e5930f902e",
+    "say": "The divider grows with your puppy.",
+    "focus": [
+     0.45,
+     0.45
+    ]
+   }
+  ],
+  "cta_photo": "photo-1618307987789-79e5930f902e",
+  "cta_say": "Save this idea. Tap the link to see it on Amazon."
+ },
+ {
+  "slug": "bambino-espresso-latte-lover-gift-pin",
+  "asin": "B07JVD78TT",
+  "style": "story",
+  "format": "pinterest cut",
+  "voice": "en-US-GuyNeural",
+  "rate": "+1%",
+  "bpm": 104,
+  "music_seed": 2,
+  "banner": "Shopping last minute?",
+  "scenes": [
+   {
+    "photo": "photo-1620680779909-cedb24d7b44d",
+    "say": "Gift for the latte lover at home."
+   },
+   {
+    "photo": "photo-1620680779909-cedb24d7b44d",
+    "say": "Real espresso shots in seconds at home.",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1620680779909-cedb24d7b44d",
+    "say": "It steams silky milk for lattes too.",
+    "focus": [
+     0.5,
+     0.65
+    ]
+   }
+  ],
+  "cta_photo": "photo-1620680779909-cedb24d7b44d",
+  "cta_say": "Save this idea. Tap the link to see it on Amazon."
+ },
+ {
+  "slug": "waiters-corkscrew-hostess-gift-pin",
+  "asin": "B00MSXW15E",
+  "style": "story",
+  "format": "pinterest cut",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "+3%",
+  "bpm": 98,
+  "music_seed": 1,
+  "banner": "Shopping last minute?",
+  "scenes": [
+   {
+    "photo": "photo-1763431157855-863fde62137a",
+    "say": "A hostess gift that fits a pocket."
+   },
+   {
+    "photo": "photo-1611668190893-5131136df0a8",
+    "say": "The two-step lever lifts corks easily.",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1763431157855-863fde62137a",
+    "say": "Foil cutter and bottle opener built in.",
+    "focus": [
+     0.5,
+     0.6
+    ]
+   }
+  ],
+  "cta_photo": "photo-1763431157855-863fde62137a",
+  "cta_say": "Save this idea. Tap the link to see it on Amazon.",
+  "qr_url": "https://shamangaro.github.io/greatathome/guides/best-hostess-gifts/"
  }
 ]
