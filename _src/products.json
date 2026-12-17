@@ -1313,6 +1313,25 @@
       "bsr": "Popular Amazon coffee press per third-party sources (rank not re-verified 15/12)",
       "bought_past_month": null,
       "checked": "2026-12-15"
+    },
+    {
+      "cat": "kitchen",
+      "asin": "B00CH9QWOU",
+      "name": "Breville Barista Express Espresso Machine (BES870XL)",
+      "short": "A home espresso machine with a built-in grinder, so fresh beans go from grinder to cup in one machine.",
+      "points": [
+        "Built-in conical burr grinder",
+        "Pressure gauge to guide each shot",
+        "Steam wand for milk and latte art"
+      ],
+      "best": "A big gift for a serious coffee lover",
+      "photo": "photo-1620680779909-cedb24d7b44d",
+      "alt": "Breville espresso machine with pressure gauge pulling a shot into a white cup",
+      "score": 9.2,
+      "badge": "Gift pick",
+      "bsr": "Called Amazon's number one best-selling espresso machine by TechRadar (rank not re-verified 17/12)",
+      "bought_past_month": null,
+      "checked": "2026-12-17"
     }
   ],
   "guides": [
