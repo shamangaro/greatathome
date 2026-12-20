@@ -1,8 +1,17 @@
 {
  "amazon_by_asin": {},
  "day": "20261214",
- "pages": {},
- "read_at": "2026-12-14T08:47:46Z",
- "sources": {},
- "totals": {}
+ "pages": {
+  "p-guides_best_secret_santa_white_elephant_": 3,
+  "p-home": 1,
+  "p-kitchen": 5
+ },
+ "read_at": "2026-12-20T22:20:35Z",
+ "sources": {
+  "s-direct": 9
+ },
+ "totals": {
+  "u": 10,
+  "v": 10
+ }
 }
