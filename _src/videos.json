@@ -5339,5 +5339,172 @@
   ],
   "cta_photo": "photo-1749703832001-e5ec7e4a81bc",
   "cta_say": "Save this idea. Tap the link to see it on Amazon."
+ },
+ {
+  "slug": "amazon-basics-kitchen-scale-review",
+  "asin": "B06X9NQ8GX",
+  "style": "list",
+  "format": "hero single-product review (pros/cons/verdict)",
+  "title": "Amazon Basics Kitchen Scale Review: Worth It in 2027?",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "bpm": 90,
+  "music_seed": 5,
+  "qr_url": "https://shamangaro.github.io/greatathome/guides/amazon-basics-kitchen-scale-review/",
+  "scenes": [
+   {
+    "photo": "photo-1753091122032-ddfb454849cc",
+    "chapter": "Intro",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "card": {
+     "type": "title",
+     "text": "Amazon Basics Kitchen Scale Review",
+     "sub": "Worth it in 2027?"
+    },
+    "say": "Is the Amazon Basics digital kitchen scale worth it? Short answer: yes, for everyday cooking, baking and counting calories, with two limits you should know first. The link is in the description."
+   },
+   {
+    "photo": "photo-1753091122032-ddfb454849cc",
+    "focus": [
+     0.4,
+     0.6
+    ],
+    "say": "This review is based on the specs, thousands of buyer reports and an independent four week test. We did not test it by hand, so we'll tell you where each point comes from."
+   },
+   {
+    "photo": "photo-1753091122032-ddfb454849cc",
+    "chapter": "What it is",
+    "focus": [
+     0.55,
+     0.45
+    ],
+    "card": {
+     "type": "number",
+     "n": 1,
+     "label": "The scale",
+     "asin": "B06X9NQ8GX"
+    },
+    "say": "It's a slim, flat digital scale with a stainless steel top. It weighs up to eleven pounds, or five kilograms, and switches between grams, ounces, pounds and milliliters. Two triple A batteries come in the box."
+   },
+   {
+    "photo": "photo-1715733448307-9a5010aaafbb",
+    "chapter": "Who it's for",
+    "card": {
+     "type": "points",
+     "head": "Made for",
+     "items": [
+      "Counting calories or macros",
+      "Bakers switching to grams",
+      "A cheap scale that just works"
+     ]
+    },
+    "say": "It's made for three kinds of people. People counting calories or macros, who need to weigh portions. Bakers moving from cups to grams, because grams are far more consistent. And anyone who wants a cheap, simple scale that just works."
+   },
+   {
+    "photo": "photo-1753091122032-ddfb454849cc",
+    "chapter": "Pros",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "card": {
+     "type": "points",
+     "head": "Pros",
+     "items": [
+      "One-button tare",
+      "Accurate above about 5 g",
+      "Slim, wipes clean",
+      "Simple, no app"
+     ]
+    },
+    "say": "Pro one: the tare button. Put your bowl on, press it, and the display goes back to zero. Add flour, press again, add sugar. One bowl, fewer dishes."
+   },
+   {
+    "photo": "photo-1753091122032-ddfb454849cc",
+    "focus": [
+     0.6,
+     0.55
+    ],
+    "say": "Pro two: accuracy for normal cooking. In that four week test, it read a fifty gram weight correctly every time, for anything above about five grams."
+   },
+   {
+    "photo": "photo-1753091122032-ddfb454849cc",
+    "focus": [
+     0.45,
+     0.65
+    ],
+    "say": "Pro three: it's thin and light. It slides into a drawer, and the steel top wipes clean in a second. Pro four: it's easy. One button for power and tare, one for units. No app, no pairing."
+   },
+   {
+    "photo": "photo-1753091122032-ddfb454849cc",
+    "chapter": "Cons",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "card": {
+     "type": "limit",
+     "head": "Cons",
+     "items": [
+      "No backlight on the screen",
+      "Turns off after about 2 minutes",
+      "Not reliable under about 2 g"
+     ]
+    },
+    "say": "Now the cons. Con one: the screen has no backlight. In a dim kitchen, or under a wide bowl that hangs over the edge, it can be hard to read."
+   },
+   {
+    "photo": "photo-1753091122032-ddfb454849cc",
+    "focus": [
+     0.35,
+     0.5
+    ],
+    "say": "Con two: it turns itself off after about two minutes. If you pour slowly or stop to read a recipe, it may shut off mid measure. And it isn't reliable under about two grams, so it's not for tiny spice or espresso doses."
+   },
+   {
+    "photo": "photo-1574359172160-c7ae4fadcacc",
+    "chapter": "Who should skip it",
+    "say": "So who should skip it? If you weigh espresso shots or jewelry and need a tenth of a gram, get a dedicated coffee or pocket scale. If you want a backlit screen, or an app that logs your meals, look at a smart scale instead."
+   },
+   {
+    "photo": "photo-1753091122032-ddfb454849cc",
+    "chapter": "Verdict",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "card": {
+     "type": "verdict",
+     "head": "Our verdict",
+     "items": [
+      "Great for meal prep and baking",
+      "Best seller for a reason",
+      "Skip it for 0.1 g precision"
+     ]
+    },
+    "say": "Our verdict. For calorie counting, meal prep and baking in grams, the Amazon Basics scale does the job at a low price, and it's a best seller for a reason. Just know the screen isn't backlit, and it turns off after two minutes."
+   },
+   {
+    "photo": "photo-1715733448307-9a5010aaafbb",
+    "say": "Check the current price at the link in the description. The full written review, with a quick FAQ, is on our site, linked there too."
+   },
+   {
+    "photo": "photo-1753091122032-ddfb454849cc",
+    "chapter": "Links",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "card": {
+     "type": "cta",
+     "head": "Links in the description",
+     "text": "Amazon Basics Digital Kitchen Scale"
+    },
+    "say": "Question for you: do you weigh your food, or still cook with cups? Tell me in the comments. Links for the scale are in the description. Subscribe for honest reviews of home best sellers."
+   }
+  ]
  }
 ]
