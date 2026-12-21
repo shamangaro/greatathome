@@ -400,6 +400,10 @@ for g in GUIDES:
         rows = "".join(f'<tr{" class=\"top\"" if i == 0 else ""}><td class="ti"><img src="{img(p["photo"],128,128)}" alt="" width="64" height="64" loading="lazy"></td><td>{"<span class=\"tp\">Top pick</span><br>" if i == 0 else ""}<a href="#p-{p["asin"]}" style="color:var(--ink)"><b>{e(p["name"])}</b></a></td><td>{e(p["best"])}</td><td>{p["score"]}/10</td><td><a class="btn" href="{amz(p["asin"])}" target="_blank" rel="nofollow sponsored noopener">Check price</a></td></tr>' for i, p in enumerate(ps))
         table = f'<div class="cmp-wrap"><table class="cmp"><thead><tr><th></th><th>Product</th><th>Best for</th><th>Our score</th><th></th></tr></thead><tbody>{rows}</tbody></table></div>'
     how = "".join(f'<section class="how"><h2>{e(h)}</h2><p>{e(t)}</p></section>' for h, t in g.get("sections", []))
+    vid = g.get("video", "")
+    video = (f'<section class="how video"><h2>Watch the video review</h2><div style="position:relative;padding-top:56.25%;border-radius:14px;overflow:hidden">'
+             f'<iframe src="https://www.youtube-nocookie.com/embed/{e(vid)}" title="{e(g["title"])} video" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe></div>'
+             f'<p><a href="https://www.youtube.com/watch?v={e(vid)}" rel="noopener">Watch on YouTube</a></p></section>') if vid else ""
     verdict = f'<section class="verdict"><h2>Our verdict</h2><p>{e(g["verdict"])}</p></section>' if g.get("verdict") else ""
     gdate = g.get("date", S["updated"])
     gcats = list(dict.fromkeys(p["cat"] for p in ps))
@@ -414,7 +418,7 @@ for g in GUIDES:
     sticky = (f'<div class="sticky-cta" role="complementary" aria-label="Top pick"><span><small>Top pick</small>{e(top["name"])}</span>'
               f'<a class="btn" href="{amz(top["asin"])}" target="_blank" rel="nofollow sponsored noopener">Check price</a></div>')
     body = f"""{cr}<article class="guide wrap"><header class="page-head"><h1>{e(g['title'])}</h1><p>{e(g['intro'])}</p>
-<p class="note">Updated {gdate}. As an Amazon Associate I earn from qualifying purchases.</p></header>{quick}{table}<aside class="why"><b>Why trust this list:</b> every pick is a proven Amazon best seller bought thousands of times a month, re-checked every week, and scored by us. No brand paid to be here. <a href="{{R}}about/">How we pick</a></aside>{how}{picks}{verdict}
+<p class="note">Updated {gdate}. As an Amazon Associate I earn from qualifying purchases.</p></header>{quick}{video}{table}<aside class="why"><b>Why trust this list:</b> every pick is a proven Amazon best seller bought thousands of times a month, re-checked every week, and scored by us. No brand paid to be here. <a href="{{R}}about/">How we pick</a></aside>{how}{picks}{verdict}
 <section class="faq"><h2>Questions</h2>{faq}</section>{related}</article>{sticky}"""
     url = BASE + f"guides/{g['slug']}/"
     page(f"guides/{g['slug']}/", g.get("seo_title") or f"{g['title']} | GreatAtHome", g["meta"], body, "guides",
