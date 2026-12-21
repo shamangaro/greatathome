@@ -5558,40 +5558,6 @@
   "cta_say": "Save this. Tap the link for the full review."
  },
  {
-  "slug": "levoit-humidifier-dry-air-pin",
-  "asin": "B0C2C9NHZW",
-  "style": "story",
-  "format": "pinterest cut",
-  "voice": "en-US-AriaNeural",
-  "rate": "+2%",
-  "bpm": 94,
-  "music_seed": 2,
-  "scenes": [
-   {
-    "photo": "photo-1768471569643-717e823b5f9a",
-    "say": "Waking up with a dry throat?"
-   },
-   {
-    "photo": "photo-1768471569643-717e823b5f9a",
-    "say": "Top-fill tank runs up to 25 hours on low.",
-    "focus": [
-     0.5,
-     0.6
-    ]
-   },
-   {
-    "photo": "photo-1768471569643-717e823b5f9a",
-    "say": "No auto humidity mode, just a simple dial.",
-    "focus": [
-     0.5,
-     0.4
-    ]
-   }
-  ],
-  "cta_photo": "photo-1768471569643-717e823b5f9a",
-  "cta_say": "Save this. Tap the link for the full review."
- },
- {
   "slug": "candle-warmer-no-flame-pin",
   "asin": "B0CTJGJL2T",
   "style": "story",
@@ -5623,6 +5589,40 @@
    }
   ],
   "cta_photo": "photo-1757688525739-8d1e13daf44f",
+  "cta_say": "Save this. Tap the link for the full review."
+ },
+ {
+  "slug": "owala-freesip-leak-proof-pin",
+  "asin": "B085DV8T75",
+  "style": "story",
+  "format": "pinterest cut",
+  "voice": "en-US-AriaNeural",
+  "rate": "+2%",
+  "bpm": 94,
+  "music_seed": 2,
+  "scenes": [
+   {
+    "photo": "photo-1788378684833-cfe462ac23dd",
+    "say": "Will this bottle leak in your bag?"
+   },
+   {
+    "photo": "photo-1788378684833-cfe462ac23dd",
+    "say": "Lid locked, it stays dry when tipped over.",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   {
+    "photo": "photo-1788378684833-cfe462ac23dd",
+    "say": "Cold drinks only, never hot coffee.",
+    "focus": [
+     0.5,
+     0.6
+    ]
+   }
+  ],
+  "cta_photo": "photo-1788378684833-cfe462ac23dd",
   "cta_say": "Save this. Tap the link for the full review."
  }
 ]
