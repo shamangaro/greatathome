@@ -169,7 +169,7 @@
     "say": "We count down from five to one. For each gift, you'll hear who it's really for, what makes it good, and one honest thing to keep in mind before you buy."
    },
    {
-    "photo": "photo-1753091122032-ddfb454849cc",
+    "photo": "photo-1777647262314-58b72a19ffdc",
     "chapter": "How we picked",
     "focus": [
      0.5,
@@ -493,7 +493,7 @@
     ]
    },
    {
-    "photo": "photo-1753091122032-ddfb454849cc",
+    "photo": "photo-1777647262314-58b72a19ffdc",
     "say": "Ten speeds, from slow folding to fluffy whipped cream."
    },
    {
@@ -642,7 +642,7 @@
     "say": "On one side, the Ninja Foodi DualZone, a ten-quart machine with two baskets. On the other, the Cosori TurboBlaze, a six-quart single basket. Both are great. They are just great for different people."
    },
    {
-    "photo": "photo-1753091122032-ddfb454849cc",
+    "photo": "photo-1777647262314-58b72a19ffdc",
     "chapter": "How to choose",
     "say": "Before we compare, ask yourself three quick questions. How many people do you usually cook for? Do you often cook a main and a side at the same time? And how much counter space can you really give up?",
     "card": {
@@ -734,7 +734,7 @@
     }
    },
    {
-    "photo": "photo-1753091122032-ddfb454849cc",
+    "photo": "photo-1777647262314-58b72a19ffdc",
     "chapter": "Head to head",
     "say": "Now, head to head. Capacity: the Ninja wins, with ten quarts against six. Cooking two foods at once: the Ninja again, thanks to its two baskets and Smart Finish.",
     "card": {
@@ -810,7 +810,7 @@
     "say": "First espresso machine as a gift? Avoid these three mistakes."
    },
    {
-    "photo": "photo-1753091122032-ddfb454849cc",
+    "photo": "photo-1777647262314-58b72a19ffdc",
     "say": "Mistake one: forgetting the coffee. You need a grinder, or pre-ground espresso."
    },
    {
@@ -834,7 +834,7 @@
     "say": "Mistake three: ignoring the counter. This one is compact."
    },
    {
-    "photo": "photo-1753091122032-ddfb454849cc",
+    "photo": "photo-1777647262314-58b72a19ffdc",
     "focus": [
      0.5,
      0.4
@@ -992,7 +992,7 @@
     "say": "The KitchenAid five-speed hand mixer has stainless turbo beaters."
    },
    {
-    "photo": "photo-1753091122032-ddfb454849cc",
+    "photo": "photo-1777647262314-58b72a19ffdc",
     "say": "And it tucks into a drawer in a small kitchen."
    },
    {
@@ -1253,7 +1253,7 @@
     }
    },
    {
-    "photo": "photo-1753091122032-ddfb454849cc",
+    "photo": "photo-1777647262314-58b72a19ffdc",
     "say": "Keep in mind: you still need ground coffee and some practice to pull good shots. Add a bag of good espresso coffee to the gift.",
     "card": {
      "type": "limit",
@@ -2758,7 +2758,7 @@
     "say": "Six dollars a day on lattes?"
    },
    {
-    "photo": "photo-1753091122032-ddfb454849cc",
+    "photo": "photo-1777647262314-58b72a19ffdc",
     "say": "Coffee at home can taste flat without foam."
    },
    {
@@ -5466,5 +5466,51 @@
     "say": "Question for you: do you weigh your food, or still cook with cups? Tell me in the comments. Links for the scale are in the description. Subscribe for honest reviews of home best sellers."
    }
   ]
+ },
+ {
+  "slug": "zz-photo-check-scale-b",
+  "asin": "B06X9NQ8GX",
+  "style": "story",
+  "format": "photo check",
+  "voice": "en-US-GuyNeural",
+  "rate": "+0%",
+  "bpm": 96,
+  "music_seed": 0,
+  "scenes": [
+   {
+    "photo": "photo-1777647262314-58b72a19ffdc",
+    "say": "Left edge. Left edge.",
+    "focus": [
+     0.0,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1777647262314-58b72a19ffdc",
+    "say": "Right edge. Right edge.",
+    "focus": [
+     1.0,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1777647262314-58b72a19ffdc",
+    "say": "Top. Top.",
+    "focus": [
+     0.5,
+     0.0
+    ]
+   },
+   {
+    "photo": "photo-1777647262314-58b72a19ffdc",
+    "say": "Bottom. Bottom.",
+    "focus": [
+     0.5,
+     1.0
+    ]
+   }
+  ],
+  "cta_photo": "photo-1777647262314-58b72a19ffdc",
+  "cta_say": "End."
  }
 ]
