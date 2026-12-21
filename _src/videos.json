@@ -5624,5 +5624,67 @@
   ],
   "cta_photo": "photo-1788378684833-cfe462ac23dd",
   "cta_say": "Save this. Tap the link for the full review."
+ },
+ {
+  "slug": "zz-photo-check-humidifier",
+  "asin": "B0C2C9NHZW",
+  "style": "story",
+  "format": "photo check",
+  "voice": "en-US-GuyNeural",
+  "rate": "+0%",
+  "bpm": 96,
+  "music_seed": 0,
+  "scenes": [
+   {
+    "photo": "photo-1654612819819-5e655bb5683f",
+    "say": "Photo A centre. Photo A centre.",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1654612819819-5e655bb5683f",
+    "say": "Photo A left. Photo A left.",
+    "focus": [
+     0.0,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1654612819819-5e655bb5683f",
+    "say": "Photo A right. Photo A right.",
+    "focus": [
+     1.0,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1572274679992-2ac9e0a86853",
+    "say": "Photo B centre. Photo B centre.",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1572274679992-2ac9e0a86853",
+    "say": "Photo B left. Photo B left.",
+    "focus": [
+     0.0,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1572274679992-2ac9e0a86853",
+    "say": "Photo B right. Photo B right.",
+    "focus": [
+     1.0,
+     0.5
+    ]
+   }
+  ],
+  "cta_photo": "photo-1654612819819-5e655bb5683f",
+  "cta_say": "End."
  }
 ]
