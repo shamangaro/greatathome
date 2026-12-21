@@ -5466,35 +5466,5 @@
     "say": "Question for you: do you weigh your food, or still cook with cups? Tell me in the comments. Links for the scale are in the description. Subscribe for honest reviews of home best sellers."
    }
   ]
- },
- {
-  "slug": "zz-photo-check-scale",
-  "asin": "B06X9NQ8GX",
-  "style": "story",
-  "format": "photo check",
-  "voice": "en-US-GuyNeural",
-  "rate": "+0%",
-  "bpm": 96,
-  "music_seed": 0,
-  "scenes": [
-   {
-    "photo": "photo-1777647262315-85a44b21ebab",
-    "say": "Photo A. Photo A again."
-   },
-   {
-    "photo": "photo-1777647262314-58b72a19ffdc",
-    "say": "Photo B. Photo B again."
-   },
-   {
-    "photo": "photo-1785828192082-9c0fb2275987",
-    "say": "Photo C. Photo C again."
-   },
-   {
-    "photo": "photo-1588108570289-b91bb753002d",
-    "say": "Photo D. Photo D again."
-   }
-  ],
-  "cta_photo": "photo-1777647262315-85a44b21ebab",
-  "cta_say": "End."
  }
 ]
