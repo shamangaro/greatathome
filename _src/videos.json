@@ -5689,5 +5689,163 @@
   ],
   "cta_photo": "photo-1622001545761-9bd12a4b465b",
   "cta_say": "Save this. Tap the link for the full review."
+ },
+ {
+  "slug": "zz-photo-check-nocup",
+  "asin": "B0DR9PMK1W",
+  "style": "story",
+  "format": "photo check",
+  "voice": "en-US-GuyNeural",
+  "rate": "+10%",
+  "bpm": 96,
+  "music_seed": 0,
+  "scenes": [
+   {
+    "photo": "photo-1768929096134-f45af7839e83",
+    "say": "1 c. 1 c.",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1768929096134-f45af7839e83",
+    "say": "1 l. 1 l.",
+    "focus": [
+     0.0,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1768929096134-f45af7839e83",
+    "say": "1 r. 1 r.",
+    "focus": [
+     1.0,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1734668485187-6cb87df5d315",
+    "say": "2 c. 2 c.",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1734668485187-6cb87df5d315",
+    "say": "2 l. 2 l.",
+    "focus": [
+     0.0,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1734668485187-6cb87df5d315",
+    "say": "2 r. 2 r.",
+    "focus": [
+     1.0,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1677509850785-b1fa6b9e32d6",
+    "say": "3 c. 3 c.",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1677509850785-b1fa6b9e32d6",
+    "say": "3 l. 3 l.",
+    "focus": [
+     0.0,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1677509850785-b1fa6b9e32d6",
+    "say": "3 r. 3 r.",
+    "focus": [
+     1.0,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1752224543110-35faed040b91",
+    "say": "4 c. 4 c.",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1752224543110-35faed040b91",
+    "say": "4 l. 4 l.",
+    "focus": [
+     0.0,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1752224543110-35faed040b91",
+    "say": "4 r. 4 r.",
+    "focus": [
+     1.0,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1764755932155-dabbee87df7e",
+    "say": "5 c. 5 c.",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1764755932155-dabbee87df7e",
+    "say": "5 l. 5 l.",
+    "focus": [
+     0.0,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1764755932155-dabbee87df7e",
+    "say": "5 r. 5 r.",
+    "focus": [
+     1.0,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1683836809851-9e3aad661ffd",
+    "say": "6 c. 6 c.",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1683836809851-9e3aad661ffd",
+    "say": "6 l. 6 l.",
+    "focus": [
+     0.0,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1683836809851-9e3aad661ffd",
+    "say": "6 r. 6 r.",
+    "focus": [
+     1.0,
+     0.5
+    ]
+   }
+  ],
+  "cta_photo": "photo-1768929096134-f45af7839e83",
+  "cta_say": "End."
  }
 ]
