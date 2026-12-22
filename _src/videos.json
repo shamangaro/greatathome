@@ -5624,5 +5624,104 @@
   ],
   "cta_photo": "photo-1788378684833-cfe462ac23dd",
   "cta_say": "Save this. Tap the link for the full review."
+ },
+ {
+  "slug": "levoit-humidifier-dry-bedroom-pin",
+  "asin": "B0C2C9NHZW",
+  "style": "story",
+  "format": "pinterest cut",
+  "voice": "en-US-JennyNeural",
+  "rate": "+1%",
+  "bpm": 92,
+  "music_seed": 3,
+  "qr_url": "https://shamangaro.github.io/greatathome/guides/levoit-humidifier-review/",
+  "scenes": [
+   {
+    "photo": "photo-1766431015004-6cd4c33ae158",
+    "say": "Dry air keeping you up at night?"
+   },
+   {
+    "photo": "photo-1750271336580-f11df678e840",
+    "say": "Under 28 decibels with all the lights off."
+   },
+   {
+    "photo": "photo-1766431015004-6cd4c33ae158",
+    "say": "Just a dial, no auto humidity mode.",
+    "focus": [
+     0.5,
+     0.6
+    ]
+   }
+  ],
+  "cta_photo": "photo-1766431015004-6cd4c33ae158",
+  "cta_say": "Save this. Tap the link for the full review."
+ },
+ {
+  "slug": "owala-smoothsip-desk-coffee-pin",
+  "asin": "B0DF472VMZ",
+  "style": "story",
+  "format": "pinterest cut",
+  "voice": "en-US-GuyNeural",
+  "rate": "+2%",
+  "bpm": 100,
+  "music_seed": 2,
+  "scenes": [
+   {
+    "photo": "photo-1793261958443-26fc1f1f5b44",
+    "say": "Coffee cold before your first meeting?"
+   },
+   {
+    "photo": "photo-1793261958443-26fc1f1f5b44",
+    "say": "Insulated cup with a sliding lid.",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   {
+    "photo": "photo-1793261958443-26fc1f1f5b44",
+    "say": "Twelve ounces is one coffee, not a refill.",
+    "focus": [
+     0.5,
+     0.6
+    ]
+   }
+  ],
+  "cta_photo": "photo-1793261958443-26fc1f1f5b44",
+  "cta_say": "Save this. Tap the link for the full review."
+ },
+ {
+  "slug": "stanley-iceflow-flip-straw-pin",
+  "asin": "B0DR9PMK1W",
+  "style": "story",
+  "format": "pinterest cut",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "+1%",
+  "bpm": 96,
+  "music_seed": 1,
+  "scenes": [
+   {
+    "photo": "photo-1559825633-0f26f71354b1",
+    "say": "Big cup that won't spill in the car?"
+   },
+   {
+    "photo": "photo-1559825633-0f26f71354b1",
+    "say": "Flip straw snaps shut, handle on the side.",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   {
+    "photo": "photo-1559825633-0f26f71354b1",
+    "say": "Thirty ounces is too tall for some bags.",
+    "focus": [
+     0.5,
+     0.6
+    ]
+   }
+  ],
+  "cta_photo": "photo-1559825633-0f26f71354b1",
+  "cta_say": "Save this. Tap the link for the full review."
  }
 ]
