@@ -5657,8 +5657,8 @@
   "cta_say": "Save this. Tap the link for the full review."
  },
  {
-  "slug": "owala-smoothsip-desk-coffee-pin",
-  "asin": "B0DF472VMZ",
+  "slug": "thermopro-tp20-dry-roast-pin",
+  "asin": "B01GE77QT0",
   "style": "story",
   "format": "pinterest cut",
   "voice": "en-US-GuyNeural",
@@ -5667,61 +5667,27 @@
   "music_seed": 2,
   "scenes": [
    {
-    "photo": "photo-1793261958443-26fc1f1f5b44",
-    "say": "Coffee cold before your first meeting?"
+    "photo": "photo-1622001545761-9bd12a4b465b",
+    "say": "Roast always comes out dry?"
    },
    {
-    "photo": "photo-1793261958443-26fc1f1f5b44",
-    "say": "Insulated cup with a sliding lid.",
+    "photo": "photo-1622001545761-9bd12a4b465b",
+    "say": "Two probes stay in, read it across the room.",
     "focus": [
      0.5,
-     0.4
+     0.45
     ]
    },
    {
-    "photo": "photo-1793261958443-26fc1f1f5b44",
-    "say": "Twelve ounces is one coffee, not a refill.",
-    "focus": [
-     0.5,
-     0.6
-    ]
-   }
-  ],
-  "cta_photo": "photo-1793261958443-26fc1f1f5b44",
-  "cta_say": "Save this. Tap the link for the full review."
- },
- {
-  "slug": "stanley-iceflow-flip-straw-pin",
-  "asin": "B0DR9PMK1W",
-  "style": "story",
-  "format": "pinterest cut",
-  "voice": "en-US-ChristopherNeural",
-  "rate": "+1%",
-  "bpm": 96,
-  "music_seed": 1,
-  "scenes": [
-   {
-    "photo": "photo-1559825633-0f26f71354b1",
-    "say": "Big cup that won't spill in the car?"
-   },
-   {
-    "photo": "photo-1559825633-0f26f71354b1",
-    "say": "Flip straw snaps shut, handle on the side.",
-    "focus": [
-     0.5,
-     0.4
-    ]
-   },
-   {
-    "photo": "photo-1559825633-0f26f71354b1",
-    "say": "Thirty ounces is too tall for some bags.",
+    "photo": "photo-1622001545761-9bd12a4b465b",
+    "say": "Probes are wired, not an instant-read pen.",
     "focus": [
      0.5,
      0.6
     ]
    }
   ],
-  "cta_photo": "photo-1559825633-0f26f71354b1",
+  "cta_photo": "photo-1622001545761-9bd12a4b465b",
   "cta_say": "Save this. Tap the link for the full review."
  }
 ]
