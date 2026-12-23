@@ -5700,7 +5700,7 @@
   "rate": "+0%",
   "bpm": 96,
   "music_seed": 6,
-  "qr_url": "https://shamangaro.github.io/greatathome/kitchen/#p-B01GE77QT0",
+  "qr_url": "https://shamangaro.github.io/greatathome/guides/thermopro-tp20-review/",
   "scenes": [
    {
     "photo": "photo-1622001545761-9bd12a4b465b",
@@ -5874,7 +5874,7 @@
    },
    {
     "photo": "photo-1622001545761-9bd12a4b465b",
-    "say": "Check the current price at the link in the description. More details about it are on our site, linked there too.",
+    "say": "Check the current price at the link in the description. The full written review, with a quick FAQ, is on our site, linked there too.",
     "focus": [
      0.45,
      0.55
