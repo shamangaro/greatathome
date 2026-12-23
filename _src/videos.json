@@ -5895,5 +5895,108 @@
     }
    }
   ]
+ },
+ {
+  "slug": "meat-thermometer-mistakes-thermopro-tp20-story",
+  "asin": "B01GE77QT0",
+  "style": "story",
+  "format": "3 mistakes",
+  "voice": "en-US-GuyNeural",
+  "rate": "+2%",
+  "bpm": 104,
+  "music_seed": 1,
+  "qr_url": "https://shamangaro.github.io/greatathome/guides/thermopro-tp20-review/",
+  "best": "Grilling, smoking and oven roasts",
+  "scenes": [
+   {
+    "photo": "photo-1622001545761-9bd12a4b465b",
+    "say": "Three mistakes that ruin a wireless meat thermometer."
+   },
+   {
+    "photo": "photo-1622001545761-9bd12a4b465b",
+    "say": "Mistake one: rinsing the probes under the tap. The braided wires and the joint where they meet the probe are not waterproof.",
+    "focus": [
+     0.6,
+     0.8
+    ]
+   },
+   {
+    "photo": "photo-1622001545761-9bd12a4b465b",
+    "say": "Wipe or gently wash the steel probe only, and keep the wires dry.",
+    "focus": [
+     0.5,
+     0.6
+    ]
+   },
+   {
+    "photo": "photo-1622001545761-9bd12a4b465b",
+    "say": "Mistake two: leaving the transmitter inside the grill or oven. Only the thin wires go under the lid. The unit stays outside the heat.",
+    "focus": [
+     0.4,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1622001545761-9bd12a4b465b",
+    "say": "Mistake three: letting the probe tip touch the grate or a bone. You'll read the metal, not the meat. Push it into the thickest part.",
+    "focus": [
+     0.5,
+     0.35
+    ]
+   },
+   {
+    "photo": "photo-1622001545761-9bd12a4b465b",
+    "say": "The ThermoPro TP20 has two probes, so one can sit in the meat and one can clip near the grill grate for air temperature.",
+    "focus": [
+     0.55,
+     0.45
+    ]
+   },
+   {
+    "photo": "photo-1622001545761-9bd12a4b465b",
+    "say": "Which mistake have you made? Tell me in the comments.",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  ],
+  "cta_photo": "photo-1622001545761-9bd12a4b465b",
+  "cta_say": "Full honest review is on our channel."
+ },
+ {
+  "slug": "enamel-dutch-oven-no-seasoning-pin",
+  "asin": "B000N4WN08",
+  "style": "story",
+  "format": "pinterest cut",
+  "voice": "en-US-AriaNeural",
+  "rate": "+2%",
+  "bpm": 94,
+  "music_seed": 3,
+  "best": "Cozy soups, stews and home-baked bread",
+  "scenes": [
+   {
+    "photo": "photo-1770672438590-413eae05e595",
+    "say": "Cast iron without the seasoning chore?"
+   },
+   {
+    "photo": "photo-1770672438590-413eae05e595",
+    "say": "Enamel inside, stovetop to oven, six quarts.",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   {
+    "photo": "photo-1770672438590-413eae05e595",
+    "say": "It's heavy, so lift it with both hands.",
+    "focus": [
+     0.5,
+     0.6
+    ]
+   }
+  ],
+  "cta_photo": "photo-1770672438590-413eae05e595",
+  "cta_say": "Save this. Tap the link for the full review."
  }
 ]
