@@ -5914,7 +5914,7 @@
    },
    {
     "photo": "photo-1622001545761-9bd12a4b465b",
-    "say": "Mistake one: rinsing the probes under the tap. The braided wires and the joint where they meet the probe are not waterproof.",
+    "say": "Mistake one: rinsing the probes under the tap. The wires and the probe joint aren't waterproof. Wipe the steel only.",
     "focus": [
      0.6,
      0.8
@@ -5922,15 +5922,7 @@
    },
    {
     "photo": "photo-1622001545761-9bd12a4b465b",
-    "say": "Wipe or gently wash the steel probe only, and keep the wires dry.",
-    "focus": [
-     0.5,
-     0.6
-    ]
-   },
-   {
-    "photo": "photo-1622001545761-9bd12a4b465b",
-    "say": "Mistake two: leaving the transmitter inside the grill or oven. Only the thin wires go under the lid. The unit stays outside the heat.",
+    "say": "Mistake two: leaving the transmitter inside the grill or oven. Only the thin wires go under the lid.",
     "focus": [
      0.4,
      0.5
@@ -5938,18 +5930,10 @@
    },
    {
     "photo": "photo-1622001545761-9bd12a4b465b",
-    "say": "Mistake three: letting the probe tip touch the grate or a bone. You'll read the metal, not the meat. Push it into the thickest part.",
+    "say": "Mistake three: the probe tip touching the grate or a bone. Push it into the thickest part of the meat.",
     "focus": [
      0.5,
      0.35
-    ]
-   },
-   {
-    "photo": "photo-1622001545761-9bd12a4b465b",
-    "say": "The ThermoPro TP20 has two probes, so one can sit in the meat and one can clip near the grill grate for air temperature.",
-    "focus": [
-     0.55,
-     0.45
     ]
    },
    {
