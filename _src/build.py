@@ -191,6 +191,16 @@ table.cmp td .btn{width:auto;padding:8px 14px;font-size:.82rem}
 @media (max-width:759px){.item .btn::after{display:none}.item .btn .hm{display:none}table.cmp{min-width:0}table.cmp thead,table.cmp td:nth-child(3){display:none}table.cmp td{padding:10px 6px}table.cmp td a{white-space:normal}table.cmp td a.btn{white-space:nowrap;padding:8px 12px}table.cmp td .btn::after{display:none}table.cmp td.ti{width:52px}table.cmp td.ti img{width:48px;height:48px}}
 .why{background:#E6ECE7;border-radius:14px;padding:18px 20px;margin:22px 0 6px;font-size:.92rem;color:var(--soft)}
 .why b{color:var(--ink)}
+.signup{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:24px 22px;margin:34px 0 0;max-width:760px}
+.signup h2{font-size:1.5rem}
+.signup p{color:var(--soft);margin-top:8px}
+.signup label{display:block;font-weight:600;font-size:.88rem;margin:16px 0 6px}
+.signup-row{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
+.signup input[type=email]{width:100%;min-height:48px;font:inherit;color:var(--ink);background:#fff;border:1px solid #87958D;border-radius:999px;padding:10px 18px}
+.signup input[type=email]:focus-visible{outline:3px solid var(--brass);outline-offset:2px}
+.signup .btn{border:0;font-family:inherit;cursor:pointer;font-size:.95rem;padding:12px 22px}
+.signup .fine{font-size:.82rem}
+@media (min-width:600px){.signup-row{grid-template-columns:minmax(0,1fr) auto}.signup .btn{width:auto}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.cats img{transition:none}}
 """
 import hashlib
@@ -321,6 +331,16 @@ def product_ld(p, url):
 def guide_cards(gs):
     return "".join(f'<a href="{{R}}guides/{g["slug"]}/"><strong>{e(g["title"])}</strong><span>{e(g["meta"])}</span></a>' for g in gs)
 
+def signup(where):
+    """Weekly email signup box (Buttondown). Set site.newsletter to the Buttondown username to show it; empty = hidden."""
+    if not S.get("newsletter"): return ""
+    return f"""<section class="signup" aria-labelledby="nl-{where}"><h2 id="nl-{where}">One honest home pick a week</h2>
+<p>A short weekly email: one popular product worth buying, who should skip it, and one tip to use it better.</p>
+<form action="https://buttondown.com/api/emails/embed-subscribe/{e(S['newsletter'])}" method="post" target="_blank">
+<label for="nl-email-{where}">Email address</label>
+<div class="signup-row"><input id="nl-email-{where}" type="email" name="email" autocomplete="email" placeholder="you@example.com" required><input type="hidden" name="embed" value="1"><button class="btn" type="submit">Send me the picks</button></div></form>
+<p class="fine">Free. You will get an email to confirm. Unsubscribe any time. Emails can include affiliate links. <a href="{{R}}privacy/">Privacy</a></p></section>"""
+
 def crumbs(trail):
     sch = {"@context": "https://schema.org", "@type": "BreadcrumbList",
            "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": BASE + u} for i, (n, u) in enumerate(trail)]}
@@ -369,6 +389,7 @@ home = f"""<section class="hero wrap">
 </section>
 <section class="block wrap" aria-labelledby="h-cats"><div class="block-head"><div><h2 id="h-cats">Shop by room</h2></div></div><div class="cats">{cat_tiles}</div></section>
 <section class="block wrap"><div class="block-head"><div><h2>Buying guides</h2><p>Short guides that compare a few great options so you can decide fast.</p></div></div><div class="guide-links">{guides_html}</div></section>
+{'<div class="wrap">' + signup("home") + '</div>' if S.get("newsletter") else ""}
 {blocks}"""
 page("", "GreatAtHome: Best Amazon Home & Kitchen Finds", "Hand-picked best-selling Amazon finds for the kitchen, home organization, small-space furniture, DIY, pets and indoor plants.", home, "",
      [{"@context": "https://schema.org", "@type": "WebSite", "name": S["name"], "url": BASE},
@@ -418,7 +439,7 @@ for g in GUIDES:
     sticky = (f'<div class="sticky-cta" role="complementary" aria-label="Top pick"><span><small>Top pick</small>{e(top["name"])}</span>'
               f'<a class="btn" href="{amz(top["asin"])}" target="_blank" rel="nofollow sponsored noopener">Check price</a></div>')
     body = f"""{cr}<article class="guide wrap"><header class="page-head"><h1>{e(g['title'])}</h1><p>{e(g['intro'])}</p>
-<p class="note">Updated {gdate}. As an Amazon Associate I earn from qualifying purchases.</p></header>{quick}{video}{table}<aside class="why"><b>Why trust this list:</b> every pick is a proven Amazon best seller bought thousands of times a month, re-checked every week, and scored by us. No brand paid to be here. <a href="{{R}}about/">How we pick</a></aside>{how}{picks}{verdict}
+<p class="note">Updated {gdate}. As an Amazon Associate I earn from qualifying purchases.</p></header>{quick}{video}{table}<aside class="why"><b>Why trust this list:</b> every pick is a proven Amazon best seller bought thousands of times a month, re-checked every week, and scored by us. No brand paid to be here. <a href="{{R}}about/">How we pick</a></aside>{how}{picks}{verdict}{signup("guide")}
 <section class="faq"><h2>Questions</h2>{faq}</section>{related}</article>{sticky}"""
     url = BASE + f"guides/{g['slug']}/"
     page(f"guides/{g['slug']}/", g.get("seo_title") or f"{g['title']} | GreatAtHome", g["meta"], body, "guides",
@@ -439,11 +460,15 @@ page("about/", "About GreatAtHome", "How GreatAtHome picks its Amazon home and k
 <p>GreatAtHome collects practical, popular Amazon finds for the kitchen, home organization, small-space furniture, DIY, pets and indoor plants.</p>
 <h2>How we pick products</h2><p>We only list products that are already selling well on Amazon, have strong ratings from many buyers and solve a real everyday problem. We check the lists again regularly and remove products that drop off.</p>
 <h2>What our score means</h2><p>Each product gets a GreatAtHome score out of 10. It is our own editorial rating, based on how well the product sells on Amazon, how buyers rate it, how useful it is day to day and its value for money. It is not an Amazon rating: check the product page on Amazon for current customer reviews.</p>\n<h2>How we make money</h2><p>As an Amazon Associate I earn from qualifying purchases. When you buy through our links, Amazon pays us a small commission. Your price stays the same.</p></div>""", "", depth=1)
+PRIVACY_INTRO = ("The only personal information this site collects is your email address, and only if you sign up for our weekly email. The site sets no cookies of its own."
+                 if S.get("newsletter") else "This site does not collect personal information and sets no cookies of its own.")
+PRIVACY_EMAIL = ("""<h2>Weekly email</h2><p>If you sign up, your email address is stored by our email provider, <a href="https://buttondown.com/legal/privacy" rel="noopener">Buttondown</a>, and used only to send you the GreatAtHome email. You confirm your address first, and we never sell or share the list. Emails can include affiliate links. Every email has an unsubscribe link that works right away.</p>"""
+                 if S.get("newsletter") else "")
 page("privacy/", "Privacy & Affiliate Disclosure | GreatAtHome", "GreatAtHome privacy policy and Amazon Associates affiliate disclosure: how our links work, what we earn, and what data this site does not collect.",
      """<div class="wrap prose"><header class="page-head"><h1>Privacy &amp; affiliate disclosure</h1></header>
 <h2>Affiliate disclosure</h2><p>GreatAtHome is a participant in the Amazon Services LLC Associates Program, an affiliate advertising program designed to provide a means for sites to earn advertising fees by advertising and linking to Amazon.com. As an Amazon Associate I earn from qualifying purchases.</p>
 <p>Prices and availability are accurate as of the date and time shown on Amazon and are subject to change.</p>
-<h2>Privacy</h2><p>This site does not collect personal information and sets no cookies of its own. We count page views and clicks anonymously (no cookies, no IP or personal data stored by us) with a simple public counter, so we know which pages are useful. Fonts load from Google Fonts and photos from Unsplash. When you click through to Amazon, Amazon's privacy policy and cookies apply, including the cookies used to credit referrals.</p></div>""", "", depth=1)
+<h2>Privacy</h2><p>{PRIVACY_INTRO} We count page views and clicks anonymously (no cookies, no IP or personal data stored by us) with a simple public counter, so we know which pages are useful. Fonts load from Google Fonts and photos from Unsplash. When you click through to Amazon, Amazon's privacy policy and cookies apply, including the cookies used to credit referrals.</p>{PRIVACY_EMAIL}</div>""".replace("{PRIVACY_INTRO}", PRIVACY_INTRO).replace("{PRIVACY_EMAIL}", PRIVACY_EMAIL), "", depth=1)
 page("404.html", "Page not found | GreatAtHome", "This page does not exist. Browse our kitchen, home organization, furniture, DIY, pet and garden picks, or read one of our short buying guides.",
      '<div class="wrap prose"><header class="page-head"><h1>This page moved or never existed.</h1><p>Browse the latest finds from the <a href="/greatathome/">home page</a>.</p></header></div>', "", depth=0)
 
