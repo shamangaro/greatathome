@@ -352,5 +352,22 @@
   "photo": "photo-1759176170553-7c078c66c514",
   "title": "Zinus 6 Inch Memory Foam Mattress: Right for a Guest Bed?",
   "subtitle": "Ships compressed in a box"
+ },
+ {
+  "slug": "levoit-humidifier-worth-it-pros-cons-card",
+  "title": "Is the Levoit Humidifier Worth It?",
+  "subtitle": "Honest pros and cons",
+  "card": {
+   "pros": [
+    "Up to 25 hours on low mist from a 2.5 L tank",
+    "Under 28 dB with the lights off",
+    "Fills from the top and is easy to clean"
+   ],
+   "cons": [
+    "Manual dial only, it will not hold a set humidity",
+    "Tap water can leave white dust: use distilled"
+   ],
+   "note": "Specs from Levoit. Full review on our site."
+  }
  }
 ]

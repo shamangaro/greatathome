@@ -8,6 +8,7 @@ Queue (used by the GitHub Action, renders entries whose JPG is missing):
   python3 _src/make_pin.py --queue _src/pins.json
 
 Output: pins/<slug>.jpg  ->  https://shamangaro.github.io/greatathome/pins/<slug>.jpg
+Photo-free card (no product picture): queue entry with "card": {"pros": [...], "cons": [...], "note": "..."} and no "photo".
 Rules: Unsplash photos only. No Amazon logos, prices or stars on pins.
 """
 import argparse, io, json, re, sys, urllib.request
@@ -95,6 +96,60 @@ def render(photo, title, subtitle="", band="bottom", footer="GreatAtHome"):
     return img
 
 
+def render_card(title, subtitle="", pros=(), cons=(), note="", footer="GreatAtHome"):
+    """Photo-free 2:3 card: plain background, title, pros and cons. No product picture."""
+    img = Image.new("RGB", (W, H), PAPER)
+    d = ImageDraw.Draw(img)
+    pad, maxw = 72, W - 144
+    for size in range(84, 47, -4):
+        tf = font(SERIF, size)
+        lines = wrap(d, title, tf, maxw)
+        if len(lines) <= 3:
+            break
+    lh = int(size * 1.14)
+    top_h = 120 + (70 if subtitle else 0) + lh * len(lines) + 70
+    d.rectangle([0, 0, W, top_h], fill=FOREST)
+    y = 110
+    if subtitle:
+        sf = font(SANS, 34, 700)
+        st = subtitle.upper()
+        tw = d.textlength(st, font=sf)
+        d.rounded_rectangle([pad, y - 6, pad + tw + 36, y + 46], radius=26, fill=BRASS)
+        d.text((pad + 18, y - 2), st, font=sf, fill=INK)
+        y += 70
+    for ln in lines:
+        d.text((pad, y), ln, font=tf, fill=PAPER)
+        y += lh
+    y = top_h + 60
+    hf = font(SANS, 40, 800)
+    bf = font(SANS, 40, 500)
+    bl = 54
+    def block(label, items, mark, color):
+        nonlocal y
+        d.text((pad, y), label, font=hf, fill=color)
+        y += 66
+        for it in items:
+            r = 17
+            cy = y + 26
+            d.ellipse([pad, cy - r, pad + 2 * r, cy + r], fill=color)
+            mw = d.textlength(mark, font=hf)
+            d.text((pad + r - mw / 2, cy - 27), mark, font=hf, fill=PAPER)
+            for i, ln in enumerate(wrap(d, it, bf, maxw - 60)):
+                d.text((pad + 56, y), ln, font=bf, fill=INK)
+                y += bl
+            y += 18
+        y += 30
+    if pros:
+        block("THE GOOD", pros, "+", FOREST)
+    if cons:
+        block("WATCH OUT", cons, "-", (176, 84, 52))
+    ff = font(SANS, 28, 600)
+    if note:
+        d.text((pad, H - 140), note, font=font(SANS, 26, 500), fill=(90, 100, 95))
+    d.text((pad, H - 90), footer, font=ff, fill=FOREST)
+    return img
+
+
 def slugify(s):
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")[:60]
 
@@ -119,7 +174,12 @@ def main():
             slug = e.get("slug") or slugify(e["title"])
             if (OUT / f"{slug}.jpg").exists() and not o.force:
                 continue
-            save(render(e["photo"], e["title"], e.get("subtitle", ""), e.get("band", "bottom")), slug)
+            if e.get("card"):
+                c = e["card"]
+                img = render_card(e["title"], e.get("subtitle", ""), c.get("pros", []), c.get("cons", []), c.get("note", ""))
+            else:
+                img = render(e["photo"], e["title"], e.get("subtitle", ""), e.get("band", "bottom"))
+            save(img, slug)
             made += 1
         print(f"rendered {made} new pin(s)")
         return
