@@ -77,7 +77,7 @@ def card_layer(card, P, title):
         for ln in wrap(d, p["name"], font(SERIF, 64), maxw)[:3]:
             mv.text_shadow(d, (x, y), ln, font(SERIF, 64)); y += 76
         y += 24
-        y = chip(d, x, y, "Best for: " + p["best"], font(SANS, 36, 700), PAPER + (240,), FOREST) + 18
+        y = chip(d, x, y, "Best for: " + card.get("best", p["best"]), font(SANS, 36, 700), PAPER + (240,), FOREST) + 18
         chip(d, x, y, f"GreatAtHome score {float(p['score']):.1f}/10", font(SANS, 32, 800), BRASS, INK)
     elif t in ("points", "limit", "verdict", "cta"):
         head = {"points": "Why it's worth it", "limit": "Keep in mind", "verdict": "Our verdict",

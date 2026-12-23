@@ -219,7 +219,7 @@ def render_story(prod, e, slug):
     banner = banner_layer(e["banner"]) if e.get("banner") else None
     # "Scan to shop" QR card (top-left, clear of YouTube/Pinterest UI), from scene 2 to the end
     qr = qr_layer(qr_url(prod, e), W, H, 40, 150, 250)
-    cta = cta_layer(prod["name"], float(prod["score"]), prod["best"], e.get("cta_label", "Tap the link to shop" if slug.endswith("-pin") else "Link on our channel page"))
+    cta = cta_layer(prod["name"], float(prod["score"]), e.get("best", prod["best"]), e.get("cta_label", "Tap the link to shop" if slug.endswith("-pin") else "Link on our channel page"))
 
     def scene_frame(i, tt):
         s = scenes[i]
