@@ -5982,5 +5982,243 @@
   ],
   "cta_photo": "photo-1770672438590-413eae05e595",
   "cta_say": "Save this. Tap the link for the full review."
+ },
+ {
+  "slug": "owala-freesip-vs-stanley-iceflow",
+  "asin": "B085DV8T75",
+  "style": "list",
+  "format": "hero vs comparison (rounds/cons/which one/verdict)",
+  "title": "Owala FreeSip vs Stanley IceFlow: Which One to Buy?",
+  "voice": "en-US-AriaNeural",
+  "rate": "+0%",
+  "bpm": 98,
+  "music_seed": 8,
+  "qr_url": "https://shamangaro.github.io/greatathome/guides/owala-freesip-vs-stanley-iceflow/",
+  "scenes": [
+   {
+    "photo": "photo-1788378684833-cfe462ac23dd",
+    "say": "Owala FreeSip or Stanley IceFlow? Short answer: the Owala if your bottle lives in a bag, the Stanley if it lives in your car. Here's why, with the trade-offs. Links are in the description.",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "chapter": "Intro",
+    "card": {
+     "type": "title",
+     "text": "Owala FreeSip vs Stanley IceFlow",
+     "sub": "Which one to buy?"
+    }
+   },
+   {
+    "photo": "photo-1788378684833-cfe462ac23dd",
+    "say": "This comparison is based on the specs, side by side tests by Reviewed and BYU's Design Review, and thousands of buyer reports. We did not test them by hand.",
+    "focus": [
+     0.35,
+     0.4
+    ]
+   },
+   {
+    "photo": "photo-1788378684833-cfe462ac23dd",
+    "say": "The Owala FreeSip is a twenty four ounce insulated steel bottle. Its lid hides a straw, so you can sip upright, or tilt it and drink from the wide spout. A button flips the lid open, and a lock keeps it shut.",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "chapter": "What they are",
+    "card": {
+     "type": "number",
+     "n": 1,
+     "label": "Owala FreeSip",
+     "asin": "B085DV8T75",
+     "best": "Bags, backpacks and the gym"
+    }
+   },
+   {
+    "photo": "plain",
+    "say": "The Stanley IceFlow is a tumbler with a carry handle and a flip straw. The one we list is the thirty ounce size. Most reviews test the twenty four ounce one, so keep that in mind.",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "card": {
+     "type": "number",
+     "n": 2,
+     "label": "Stanley IceFlow",
+     "asin": "B0DR9PMK1W",
+     "best": "Drivers and big iced drinks"
+    }
+   },
+   {
+    "photo": "photo-1788378684833-cfe462ac23dd",
+    "say": "Round one: leaks. With the lid locked, the FreeSip did not leak when tipped over, and reviewers tossed it in bags without spills. Reviewed calls the IceFlow leak proof too. Both pass, but the Owala's lock gives more peace of mind in a backpack.",
+    "focus": [
+     0.6,
+     0.55
+    ],
+    "chapter": "Leaks",
+    "card": {
+     "type": "points",
+     "head": "Leak test",
+     "items": [
+      "Owala: no leaks, locked lid",
+      "Stanley: leak proof per Reviewed",
+      "Edge: Owala in a bag"
+     ]
+    }
+   },
+   {
+    "photo": "photo-1788378684833-cfe462ac23dd",
+    "say": "Round two: how you drink. The FreeSip gives you two ways, a straw sip or a big chug from the spout. The IceFlow is straw only, simple and easy to sip while driving.",
+    "focus": [
+     0.4,
+     0.65
+    ],
+    "chapter": "How you drink"
+   },
+   {
+    "photo": "plain",
+    "say": "Round three: cold. In Reviewed's twelve hour test, both ended near thirty three degrees with ice left. That's a tie. Filling with ice is different: the Stanley is easier under a fridge ice dispenser, while the Owala can jam if you dump ice in, so drop the cubes in by hand.",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "chapter": "Ice and cold",
+    "card": {
+     "type": "points",
+     "head": "Cold test",
+     "items": [
+      "Both near 33°F after 12 h",
+      "Ice left in both: a tie",
+      "Stanley easier to fill with ice"
+     ]
+    }
+   },
+   {
+    "photo": "plain",
+    "say": "Round four: carrying. The Stanley has the sturdier handle and a tapered base that fits car cup holders. The Owala is slim enough for a cup holder and a backpack side pocket, and it has a built in carry loop.",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "chapter": "Carrying",
+    "card": {
+     "type": "points",
+     "head": "Carrying",
+     "items": [
+      "Stanley: sturdy handle",
+      "Stanley: fits cup holders",
+      "Owala: slim, carry loop"
+     ]
+    }
+   },
+   {
+    "photo": "photo-1788378684833-cfe462ac23dd",
+    "say": "Overall, Reviewed named the Owala best overall over the IceFlow, for function and value.",
+    "focus": [
+     0.55,
+     0.3
+    ]
+   },
+   {
+    "photo": "photo-1788378684833-cfe462ac23dd",
+    "say": "Now the cons. The FreeSip's mouthpiece can grow mold if you don't clean it often, and the straw can pop out of the lid. And it's for cold drinks only, so no hot coffee or tea.",
+    "focus": [
+     0.5,
+     0.75
+    ],
+    "chapter": "Cons",
+    "card": {
+     "type": "limit",
+     "head": "Owala cons",
+     "items": [
+      "Clean the lid often",
+      "Straw can pop out",
+      "Cold drinks only"
+     ]
+    }
+   },
+   {
+    "photo": "plain",
+    "say": "On the Stanley side, the thirty ounce size is big, so check your bag's side pocket before you buy, and plan to use the handle.",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "card": {
+     "type": "limit",
+     "head": "Stanley cons",
+     "items": [
+      "30 oz is big for a bag",
+      "Straw only, no chug spout"
+     ]
+    }
+   },
+   {
+    "photo": "photo-1788378684833-cfe462ac23dd",
+    "say": "So which one? Pick the Owala if you carry your bottle in a bag or backpack and want sip or chug in one. Pick the Stanley if you drive a lot, want a big cup with a handle, and fill up from the fridge ice dispenser.",
+    "focus": [
+     0.45,
+     0.45
+    ],
+    "chapter": "Which one to buy",
+    "card": {
+     "type": "points",
+     "head": "Which one?",
+     "items": [
+      "Bag or backpack: Owala",
+      "Car and big ice: Stanley"
+     ]
+    }
+   },
+   {
+    "photo": "photo-1788378684833-cfe462ac23dd",
+    "say": "Who should skip the Owala? Anyone who wants hot drinks, or who won't clean the lid and straw often.",
+    "focus": [
+     0.6,
+     0.4
+    ],
+    "chapter": "Who should skip it"
+   },
+   {
+    "photo": "photo-1788378684833-cfe462ac23dd",
+    "say": "Our verdict. For most people who carry a bottle all day, the Owala FreeSip is the better all rounder. For the car and big iced drinks, the Stanley IceFlow wins.",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "chapter": "Verdict",
+    "card": {
+     "type": "verdict",
+     "head": "Our verdict",
+     "items": [
+      "All-day carry: Owala FreeSip",
+      "Car and ice: Stanley IceFlow",
+      "Both pass the leak test"
+     ]
+    }
+   },
+   {
+    "photo": "photo-1788378684833-cfe462ac23dd",
+    "say": "Check the current price of both at the links in the description. The full written comparison, with a quick FAQ, is on our site, linked there too.",
+    "focus": [
+     0.4,
+     0.55
+    ]
+   },
+   {
+    "photo": "photo-1788378684833-cfe462ac23dd",
+    "say": "Question for you: bag or car, where does your water bottle live? Tell me in the comments. Subscribe for honest reviews of home best sellers.",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "chapter": "Links",
+    "card": {
+     "type": "cta",
+     "head": "Links in the description",
+     "text": "Owala FreeSip vs Stanley IceFlow"
+    }
+   }
+  ]
  }
 ]
