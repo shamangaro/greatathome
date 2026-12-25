@@ -36,6 +36,11 @@ def _set_size(w, h):
     mv.W, mv.H, ms.W, ms.H = w, h, w, h
 
 
+def plain_bg():
+    g = Image.linear_gradient("L").resize((LW + 400, LH + 225))
+    return Image.composite(Image.new("RGB", g.size, (20, 48, 38)), Image.new("RGB", g.size, FOREST), g)
+
+
 def layer():
     return Image.new("RGBA", (LW, LH), (0, 0, 0, 0))
 
@@ -192,7 +197,8 @@ def _render(e, slug):
     rnd = random.Random(slug)
     for i, s in enumerate(scenes):
         if s["photo"] not in cache:
-            cache[s["photo"]] = mv.cover(load_photo(s["photo"]), 1.0)
+            # "plain" = brand-free dark green gradient (for a product we have no real photo of)
+            cache[s["photo"]] = mv.cover(plain_bg() if s["photo"] == "plain" else load_photo(s["photo"]), 1.0)
         fx, fy = s.get("focus", [0.5, 0.5])
         s["move"] = ms.MOVES[(i + rnd.randint(0, 4)) % len(ms.MOVES)](fx, fy)
         s["words"] = s["say"].split()
