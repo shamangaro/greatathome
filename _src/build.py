@@ -422,6 +422,8 @@ for g in GUIDES:
         table = f'<div class="cmp-wrap"><table class="cmp"><thead><tr><th></th><th>Product</th><th>Best for</th><th>Our score</th><th></th></tr></thead><tbody>{rows}</tbody></table></div>'
     how = "".join(f'<section class="how"><h2>{e(h)}</h2><p>{e(t)}</p></section>' for h, t in g.get("sections", []))
     vid = g.get("video", "")
+    # Hero pages with a video: keep an Amazon button above the fold on desktop (the embed pushes the picks down)
+    vcta = (f'<p style="margin-top:14px"><a class="btn" style="width:auto" href="{amz(ps[0]["asin"])}" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon</a></p>' if vid and ps else "")
     video = (f'<section class="how video"><h2>Watch the video review</h2><div style="position:relative;padding-top:56.25%;border-radius:14px;overflow:hidden">'
              f'<iframe src="https://www.youtube-nocookie.com/embed/{e(vid)}" title="{e(g["title"])} video" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe></div>'
              f'<p><a href="https://www.youtube.com/watch?v={e(vid)}" rel="noopener">Watch on YouTube</a></p></section>') if vid else ""
@@ -439,7 +441,7 @@ for g in GUIDES:
     sticky = (f'<div class="sticky-cta" role="complementary" aria-label="Top pick"><span><small>Top pick</small>{e(top["name"])}</span>'
               f'<a class="btn" href="{amz(top["asin"])}" target="_blank" rel="nofollow sponsored noopener">Check price</a></div>')
     body = f"""{cr}<article class="guide wrap"><header class="page-head"><h1>{e(g['title'])}</h1><p>{e(g['intro'])}</p>
-<p class="note">Updated {gdate}. As an Amazon Associate I earn from qualifying purchases.</p></header>{quick}{video}{table}<aside class="why"><b>Why trust this list:</b> every pick is a proven Amazon best seller bought thousands of times a month, re-checked every week, and scored by us. No brand paid to be here. <a href="{{R}}about/">How we pick</a></aside>{how}{picks}{verdict}{signup("guide")}
+<p class="note">Updated {gdate}. As an Amazon Associate I earn from qualifying purchases.</p>{vcta}</header>{quick}{video}{table}<aside class="why"><b>Why trust this list:</b> every pick is a proven Amazon best seller bought thousands of times a month, re-checked every week, and scored by us. No brand paid to be here. <a href="{{R}}about/">How we pick</a></aside>{how}{picks}{verdict}{signup("guide")}
 <section class="faq"><h2>Questions</h2>{faq}</section>{related}</article>{sticky}"""
     url = BASE + f"guides/{g['slug']}/"
     page(f"guides/{g['slug']}/", g.get("seo_title") or f"{g['title']} | GreatAtHome", g["meta"], body, "guides",
