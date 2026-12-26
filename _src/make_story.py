@@ -25,6 +25,11 @@ XF = 0.35  # transition length
 
 
 # ------------------------------------------------------------------ music (upbeat, our own)
+
+def plain_bg():
+    g = Image.linear_gradient("L").resize((W + 200, H + 360))
+    return Image.composite(Image.new("RGB", g.size, (20, 48, 38)), Image.new("RGB", g.size, FOREST), g)
+
 def upbeat_music(path, dur, bpm=112, seed=0):
     import numpy as np
     t = np.arange(int(dur * SR)) / SR
@@ -210,7 +215,8 @@ def render_story(prod, e, slug):
     rnd = random.Random(slug)
     for i, s in enumerate(scenes):
         if s["photo"] not in cache:
-            cache[s["photo"]] = cover(load_photo(s["photo"]), 1.0)
+            # "plain" = brand-free dark green gradient (product with no real photo)
+            cache[s["photo"]] = cover(plain_bg() if s["photo"] == "plain" else load_photo(s["photo"]), 1.0)
         fx, fy = s.get("focus", [0.5, 0.5])
         s["move"] = MOVES[(i + rnd.randint(0, 4)) % len(MOVES)](fx, fy)
         s["words"] = s.get("caption", s["say"]).split()
