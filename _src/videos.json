@@ -6220,5 +6220,53 @@
     }
    }
   ]
+ },
+ {
+  "slug": "owala-vs-stanley-gift-card-story",
+  "asin": "B085DV8T75",
+  "style": "story",
+  "format": "quick comparison (gift card hook)",
+  "voice": "en-US-EmmaNeural",
+  "rate": "+3%",
+  "bpm": 108,
+  "music_seed": 4,
+  "qr_url": "https://shamangaro.github.io/greatathome/guides/owala-freesip-vs-stanley-iceflow/",
+  "best": "Bags, backpacks and the gym",
+  "scenes": [
+   {
+    "photo": "photo-1788378684833-cfe462ac23dd",
+    "say": "Gift card to spend? Owala FreeSip or Stanley IceFlow?"
+   },
+   {
+    "photo": "photo-1788378684833-cfe462ac23dd",
+    "say": "If your bottle rides in a bag, get the Owala. The lid locks, and reviewers tossed it in bags without spills.",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "photo": "photo-1788378684833-cfe462ac23dd",
+    "say": "You can sip through the hidden straw, or tilt it and chug from the spout.",
+    "focus": [
+     0.6,
+     0.6
+    ]
+   },
+   {
+    "photo": "plain",
+    "say": "If it rides in your car, the Stanley wins: a sturdy handle, a base that fits cup holders, and easy ice filling."
+   },
+   {
+    "photo": "photo-1788378684833-cfe462ac23dd",
+    "say": "One catch with the Owala: cold drinks only, and clean the lid often.",
+    "focus": [
+     0.4,
+     0.75
+    ]
+   }
+  ],
+  "cta_photo": "photo-1788378684833-cfe462ac23dd",
+  "cta_say": "Full honest review is on our channel."
  }
 ]
