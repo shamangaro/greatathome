@@ -9,6 +9,11 @@ SRC = Path(__file__).resolve().parent
 OUT = SRC.parent
 D = json.loads((SRC / "products.json").read_text())
 S, CATS, PRODS, GUIDES = D["site"], D["categories"], D["products"], D["guides"]
+# Hero review pages (reset 18/12): "<product>-review" or "<a>-vs-<b>" slugs, or kind "review". New ones join automatically.
+def is_hero(g): return g.get("kind") == "review" or g["slug"].endswith("-review") or "-vs-" in g["slug"]
+def is_gift(g): return any(k in g["slug"] for k in ("gift", "stocking", "secret-santa", "hostess"))
+HEROES = [g for g in GUIDES if is_hero(g)]
+LISTS = [g for g in GUIDES if not is_hero(g) and not is_gift(g)] + [g for g in GUIDES if not is_hero(g) and is_gift(g)]
 BASE, TAG = S["base"], S["tag"]
 BY_ASIN = {p["asin"]: p for p in PRODS}
 CAT = {c["slug"]: c for c in CATS}
@@ -371,7 +376,10 @@ for c in CATS:
     if not ps: continue
     blocks += f"""<section class="block wrap" aria-labelledby="h-{c['slug']}"><div class="block-head"><div><h2 id="h-{c['slug']}">{e(c['name'])}</h2><p>{e(c['intro'])}</p></div><a class="more" href="{{R}}{c['slug']}/">All {e(c['name'].lower())} finds</a></div>
 <div class="items">{''.join(item_html(p) for p in ps[:4])}</div></section>"""
-guides_html = "".join(f'<a href="{{R}}guides/{g["slug"]}/"><strong>{e(g["title"])}</strong><span>{e(g["meta"])}</span></a>' for g in GUIDES)
+guides_html = guide_cards(LISTS)
+reviews_html = guide_cards(HEROES)
+REVIEWS_HEAD = '<h2>Honest reviews</h2><p>One product, one question: who it is for, who should skip it, and what buyers keep reporting.</p>'
+
 pod = POD
 pod_html = f"""<section class="pod" aria-labelledby="pod-h"><a class="ph" href="{amz(pod['asin'])}" target="_blank" rel="nofollow sponsored noopener"><img src="{img(pod['photo'],900,675)}" alt="{e(pod['alt'])}" width="900" height="675" fetchpriority="high"></a>
 <div class="pb"><span class="kicker">Product of the day</span><h2 id="pod-h">{e(pod['name'])}</h2>{stars(pod.get('score', 8.5))}<p>{e(pod['short'])}</p>
@@ -388,7 +396,7 @@ home = f"""<section class="hero wrap">
 <p class="note">As an Amazon Associate I earn from qualifying purchases, at no extra cost to you.</p>
 </section>
 <section class="block wrap" aria-labelledby="h-cats"><div class="block-head"><div><h2 id="h-cats">Shop by room</h2></div></div><div class="cats">{cat_tiles}</div></section>
-<section class="block wrap"><div class="block-head"><div><h2>Buying guides</h2><p>Short guides that compare a few great options so you can decide fast.</p></div></div><div class="guide-links">{guides_html}</div></section>
+{f'<section class="block wrap"><div class="block-head"><div>{REVIEWS_HEAD}</div></div><div class="guide-links">{reviews_html}</div></section>' if HEROES else ''}<section class="block wrap"><div class="block-head"><div><h2>Buying guides</h2><p>Short guides that compare a few great options so you can decide fast.</p></div></div><div class="guide-links">{guides_html}</div></section>
 {'<div class="wrap">' + signup("home") + '</div>' if S.get("newsletter") else ""}
 {blocks}"""
 page("", "GreatAtHome: Best Amazon Home & Kitchen Finds", "Hand-picked best-selling Amazon finds for the kitchen, home organization, small-space furniture, DIY, pets and indoor plants.", home, "",
@@ -430,9 +438,13 @@ for g in GUIDES:
     verdict = f'<section class="verdict"><h2>Our verdict</h2><p>{e(g["verdict"])}</p></section>' if g.get("verdict") else ""
     gdate = g.get("date", S["updated"])
     gcats = list(dict.fromkeys(p["cat"] for p in ps))
-    others = sorted((x for x in GUIDES if x is not g), key=lambda x: -len(set(BY_ASIN[a]["cat"] for a in x["items"]) & set(gcats)))[:3]
+    if is_hero(g):
+        # Hero reviews link to ALL other hero reviews, never to gift guides
+        others, rel_h = [x for x in HEROES if x is not g], "More honest reviews"
+    else:
+        others, rel_h = sorted((x for x in GUIDES if x is not g), key=lambda x: -len(set(BY_ASIN[a]["cat"] for a in x["items"]) & set(gcats)))[:3], "More buying guides"
     related = (f'<section class="how"><h2>Keep browsing</h2><p>' + " · ".join(f'<a href="{{R}}{cs}/">{e(CAT[cs]["title"])}</a>' for cs in gcats) + '</p></section>'
-               + (f'<section class="how"><h2>More buying guides</h2><div class="guide-links" style="margin-top:14px">{guide_cards(others)}</div></section>' if others else ""))
+               + (f'<section class="how"><h2>{rel_h}</h2><div class="guide-links" style="margin-top:14px">{guide_cards(others)}</div></section>' if others else ""))
     # Conversion: quick picks above the fold (when no comparison table) + sticky mobile CTA for the top pick
     quick = "" if g.get("table") else ('<section class="quick"><h2>Quick picks</h2><ol>' + "".join(
         f'<li><a href="#p-{p["asin"]}"><b>{e(p["name"])}</b></a><span>Best for: {e(p["best"])}</span>'
@@ -453,7 +465,7 @@ for g in GUIDES:
 
 cr, csch = crumbs([("Home", ""), ("Guides", "guides/")])
 page("guides/", "Home & Kitchen Buying Guides | GreatAtHome", "Short, practical buying guides for kitchen gifts, home organization, small-space living and DIY projects, built around proven Amazon best-sellers.",
-     f'{cr}<header class="page-head wrap"><h1>Buying guides</h1><p>Quick comparisons of a few great options, so you can choose in minutes.</p></header><section class="block wrap" style="padding-top:26px"><div class="guide-links">{guides_html}</div></section>',
+     f'{cr}<header class="page-head wrap"><h1>Buying guides</h1><p>Quick comparisons of a few great options, so you can choose in minutes.</p></header>{f'<section class="block wrap" style="padding-top:26px"><div class="block-head"><div>{REVIEWS_HEAD}</div></div><div class="guide-links">{reviews_html}</div></section>' if HEROES else ''}<section class="block wrap" style="padding-top:26px"><div class="block-head"><div><h2>Buying guides</h2></div></div><div class="guide-links">{guides_html}</div></section>',
      "guides", [csch], depth=1)
 
 # ---------- About / Privacy / 404 ----------
