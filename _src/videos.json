@@ -6268,5 +6268,57 @@
   ],
   "cta_photo": "photo-1788378684833-cfe462ac23dd",
   "cta_say": "Full honest review is on our channel."
+ },
+ {
+  "slug": "is-owala-freesip-leak-proof-story",
+  "asin": "B085DV8T75",
+  "style": "story",
+  "format": "myth vs fact",
+  "voice": "en-US-JennyNeural",
+  "rate": "-1%",
+  "bpm": 100,
+  "music_seed": 5,
+  "qr_url": "https://shamangaro.github.io/greatathome/guides/owala-freesip-vs-stanley-iceflow/",
+  "best": "Bags, backpacks and the gym",
+  "scenes": [
+   {
+    "photo": "photo-1788378684833-cfe462ac23dd",
+    "say": "Is the Owala FreeSip really leak proof?"
+   },
+   {
+    "photo": "photo-1788378684833-cfe462ac23dd",
+    "say": "Myth: any bottle with a straw leaks in your bag. Fact: with the lid locked, reviewers tossed it in bags without spills.",
+    "focus": [
+     0.5,
+     0.25
+    ]
+   },
+   {
+    "photo": "photo-1788378684833-cfe462ac23dd",
+    "say": "Myth: it's fine for hot coffee. Fact: Owala makes it for cold drinks only.",
+    "focus": [
+     0.6,
+     0.55
+    ]
+   },
+   {
+    "photo": "photo-1788378684833-cfe462ac23dd",
+    "say": "Myth: a quick rinse is enough. Fact: the mouthpiece can grow mold, so take the lid apart and clean it often.",
+    "focus": [
+     0.4,
+     0.15
+    ]
+   },
+   {
+    "photo": "photo-1788378684833-cfe462ac23dd",
+    "say": "Tip: drop ice cubes in by hand, so the lid doesn't jam.",
+    "focus": [
+     0.5,
+     0.7
+    ]
+   }
+  ],
+  "cta_photo": "photo-1788378684833-cfe462ac23dd",
+  "cta_say": "Full honest review is on our channel."
  }
 ]
