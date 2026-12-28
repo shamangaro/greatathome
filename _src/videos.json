@@ -6553,16 +6553,16 @@
     "say": "Gift card to spend?"
    },
    {
+    "photo": "plain",
+    "say": "Bottle in the car? The Stanley has the handle."
+   },
+   {
     "photo": "photo-1788378684833-cfe462ac23dd",
     "say": "Bottle in a bag? The Owala locks and doesn't leak.",
     "focus": [
      0.5,
      0.3
     ]
-   },
-   {
-    "photo": "plain",
-    "say": "Bottle in the car? The Stanley has the handle."
    }
   ],
   "cta_photo": "photo-1788378684833-cfe462ac23dd",
