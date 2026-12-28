@@ -416,6 +416,20 @@ for c in CATS:
          [csch, itemlist(c["title"], ps, BASE + c["slug"] + "/")], depth=1, og_image=img(ps[0]["photo"], 1200, 630) if ps else None)
 
 # ---------- Guides ----------
+def video_ld(g):
+    # VideoObject only when the real YouTube title and publish time are recorded (video_meta, taken from Buffer)
+    vid, vm = g.get("video"), g.get("video_meta") or {}
+    if not (vid and vm.get("name") and vm.get("upload")): return []
+    o = {"@context": "https://schema.org", "@type": "VideoObject", "name": vm["name"], "description": vm.get("description") or g["meta"],
+         "thumbnailUrl": [f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg"], "uploadDate": vm["upload"],
+         "embedUrl": f"https://www.youtube-nocookie.com/embed/{vid}", "contentUrl": f"https://www.youtube.com/watch?v={vid}"}
+    d = vm.get("duration_s")
+    if d: o["duration"] = f"PT{d // 60}M{d % 60}S"
+    ch = vm.get("chapters") or []
+    if ch and d:
+        o["hasPart"] = [{"@type": "Clip", "name": n, "startOffset": t, "endOffset": (ch[i + 1][0] if i + 1 < len(ch) else d),
+                         "url": f"https://www.youtube.com/watch?v={vid}&t={t}s"} for i, (t, n) in enumerate(ch)]
+    return [o]
 for g in GUIDES:
     ps = [BY_ASIN[a] for a in g["items"]]
     cr, csch = crumbs([("Home", ""), ("Guides", "guides/"), (g["title"], f"guides/{g['slug']}/")])
@@ -460,7 +474,7 @@ for g in GUIDES:
          [csch, itemlist(g["title"], ps, url),
           {"@context": "https://schema.org", "@type": "Article", "headline": g["title"], "description": g["meta"], "datePublished": gdate, "dateModified": S["updated"],
            "author": {"@type": "Organization", "name": S["name"]}, "publisher": {"@type": "Organization", "name": S["name"]}, "mainEntityOfPage": url, "image": img(ps[0]["photo"], 1200, 630)},
-          {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in g["faq"]]}],
+          {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in g["faq"]]}] + video_ld(g),
          depth=2, og_image=img(ps[0]["photo"], 1200, 630), og_type="article", published=gdate)
 
 cr, csch = crumbs([("Home", ""), ("Guides", "guides/")])
