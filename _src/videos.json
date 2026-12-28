@@ -6535,5 +6535,108 @@
     }
    }
   ]
+ },
+ {
+  "slug": "owala-vs-stanley-gift-card-pin",
+  "asin": "B085DV8T75",
+  "style": "story",
+  "format": "pinterest cut (gift card hook)",
+  "voice": "en-US-AriaNeural",
+  "rate": "+2%",
+  "bpm": 104,
+  "music_seed": 2,
+  "qr_url": "https://shamangaro.github.io/greatathome/guides/owala-freesip-vs-stanley-iceflow/",
+  "best": "Bags, backpacks and the gym",
+  "scenes": [
+   {
+    "photo": "photo-1788378684833-cfe462ac23dd",
+    "say": "Gift card to spend?"
+   },
+   {
+    "photo": "photo-1788378684833-cfe462ac23dd",
+    "say": "Bottle in a bag? The Owala locks and doesn't leak.",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "photo": "plain",
+    "say": "Bottle in the car? The Stanley has the handle."
+   }
+  ],
+  "cta_photo": "photo-1788378684833-cfe462ac23dd",
+  "cta_say": "Save this. Tap the link for the full review."
+ },
+ {
+  "slug": "levoit-humidifier-dry-winter-air-pin",
+  "asin": "B0C2C9NHZW",
+  "style": "story",
+  "format": "pinterest cut",
+  "voice": "en-US-GuyNeural",
+  "rate": "+1%",
+  "bpm": 92,
+  "music_seed": 3,
+  "qr_url": "https://shamangaro.github.io/greatathome/guides/levoit-humidifier-review/",
+  "best": "One bedroom or a nursery",
+  "scenes": [
+   {
+    "photo": "photo-1605671507162-43e526ef6f97",
+    "say": "Dry winter air at night?"
+   },
+   {
+    "photo": "photo-1605671507162-43e526ef6f97",
+    "say": "Quiet, with the lights off, up to twenty five hours on low.",
+    "focus": [
+     0.3,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1605671507162-43e526ef6f97",
+    "say": "Use distilled water, or you'll see white dust.",
+    "focus": [
+     0.6,
+     0.4
+    ]
+   }
+  ],
+  "cta_photo": "photo-1605671507162-43e526ef6f97",
+  "cta_say": "Save this. Tap the link for the full review."
+ },
+ {
+  "slug": "kitchen-scale-tare-pin",
+  "asin": "B06X9NQ8GX",
+  "style": "story",
+  "format": "pinterest cut",
+  "voice": "en-US-JennyNeural",
+  "rate": "+0%",
+  "bpm": 100,
+  "music_seed": 6,
+  "qr_url": "https://shamangaro.github.io/greatathome/guides/amazon-basics-kitchen-scale-review/",
+  "scenes": [
+   {
+    "photo": "photo-1777647262314-58b72a19ffdc",
+    "say": "Weigh it all in one bowl."
+   },
+   {
+    "photo": "photo-1777647262315-85a44b21ebab",
+    "say": "Press tare, add the next ingredient, repeat.",
+    "focus": [
+     0.5,
+     0.6
+    ]
+   },
+   {
+    "photo": "photo-1777647262314-58b72a19ffdc",
+    "say": "Up to eleven pounds, in grams or ounces.",
+    "focus": [
+     0.5,
+     0.7
+    ]
+   }
+  ],
+  "cta_photo": "photo-1777647262314-58b72a19ffdc",
+  "cta_say": "Save this. Tap the link for the full review."
  }
 ]
