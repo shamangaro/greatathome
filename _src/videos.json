@@ -3509,7 +3509,7 @@
     ]
    },
    {
-    "photo": "photo-1766431015004-6cd4c33ae158",
+    "photo": "photo-1605671507162-43e526ef6f97",
     "say": "A quiet cool mist humidifier puts moisture back.",
     "focus": [
      0.5,
@@ -3517,7 +3517,7 @@
     ]
    },
    {
-    "photo": "photo-1766431015004-6cd4c33ae158",
+    "photo": "photo-1605671507162-43e526ef6f97",
     "say": "You refill it from the top, and it shuts off when empty.",
     "focus": [
      0.5,
@@ -3529,7 +3529,7 @@
     "say": "A cozy, useful gift for Mom or a partner."
    },
    {
-    "photo": "photo-1766431015004-6cd4c33ae158",
+    "photo": "photo-1605671507162-43e526ef6f97",
     "say": "Honest note: it suits one bedroom, and it needs regular cleaning.",
     "focus": [
      0.45,
@@ -3545,7 +3545,7 @@
     ]
    }
   ],
-  "cta_photo": "photo-1766431015004-6cd4c33ae158",
+  "cta_photo": "photo-1605671507162-43e526ef6f97",
   "cta_say": "Does winter air dry you out too? Tell me in the comments."
  },
  {
@@ -3699,11 +3699,11 @@
   "music_seed": 0,
   "scenes": [
    {
-    "photo": "photo-1766431015004-6cd4c33ae158",
+    "photo": "photo-1605671507162-43e526ef6f97",
     "say": "A cozy winter gift for Mom."
    },
    {
-    "photo": "photo-1766431015004-6cd4c33ae158",
+    "photo": "photo-1605671507162-43e526ef6f97",
     "say": "Cool mist for dry bedroom air.",
     "focus": [
      0.5,
@@ -3715,7 +3715,7 @@
     "say": "Refill from the top, auto shut-off."
    }
   ],
-  "cta_photo": "photo-1766431015004-6cd4c33ae158",
+  "cta_photo": "photo-1605671507162-43e526ef6f97",
   "cta_say": "Save this idea. Tap the link to see it on Amazon."
  },
  {
@@ -5637,7 +5637,7 @@
   "qr_url": "https://shamangaro.github.io/greatathome/guides/levoit-humidifier-review/",
   "scenes": [
    {
-    "photo": "photo-1766431015004-6cd4c33ae158",
+    "photo": "photo-1605671507162-43e526ef6f97",
     "say": "Dry air keeping you up at night?"
    },
    {
@@ -5645,7 +5645,7 @@
     "say": "Under 28 decibels with all the lights off."
    },
    {
-    "photo": "photo-1766431015004-6cd4c33ae158",
+    "photo": "photo-1605671507162-43e526ef6f97",
     "say": "Just a dial, no auto humidity mode.",
     "focus": [
      0.5,
@@ -5653,7 +5653,7 @@
     ]
    }
   ],
-  "cta_photo": "photo-1766431015004-6cd4c33ae158",
+  "cta_photo": "photo-1605671507162-43e526ef6f97",
   "cta_say": "Save this. Tap the link for the full review."
  },
  {
@@ -6320,5 +6320,220 @@
   ],
   "cta_photo": "photo-1788378684833-cfe462ac23dd",
   "cta_say": "Full honest review is on our channel."
+ },
+ {
+  "slug": "levoit-humidifier-review",
+  "asin": "B0C2C9NHZW",
+  "style": "list",
+  "format": "hero single-product review (pros/cons/vs/verdict)",
+  "title": "LEVOIT Humidifier Review: Worth It in 2027?",
+  "voice": "en-US-GuyNeural",
+  "rate": "-2%",
+  "bpm": 88,
+  "music_seed": 9,
+  "qr_url": "https://shamangaro.github.io/greatathome/guides/levoit-humidifier-review/",
+  "scenes": [
+   {
+    "photo": "photo-1605671507162-43e526ef6f97",
+    "say": "Is the LEVOIT top fill humidifier worth it? Short answer: yes for one bedroom or a nursery in dry winter air, as long as you're fine with a manual dial and distilled water. The link is in the description.",
+    "focus": [
+     0.3,
+     0.5
+    ],
+    "chapter": "Intro",
+    "card": {
+     "type": "title",
+     "text": "LEVOIT Humidifier Review",
+     "sub": "Worth it in 2027?"
+    }
+   },
+   {
+    "photo": "photo-1605671507162-43e526ef6f97",
+    "say": "This review is based on Levoit's own specs, expert comparisons and thousands of buyer reports. We did not test it by hand. The photo shows a humidifier like it, not this exact model.",
+    "focus": [
+     0.2,
+     0.4
+    ]
+   },
+   {
+    "photo": "photo-1605671507162-43e526ef6f97",
+    "say": "It's the two and a half liter top fill model. Levoit lists these specs for its Classic 160, which matches our listing. It's an ultrasonic cool mist humidifier with a simple dial.",
+    "focus": [
+     0.25,
+     0.6
+    ],
+    "chapter": "What it is",
+    "card": {
+     "type": "number",
+     "n": 1,
+     "label": "The humidifier",
+     "asin": "B0C2C9NHZW",
+     "best": "One bedroom or a nursery"
+    }
+   },
+   {
+    "photo": "photo-1605671507162-43e526ef6f97",
+    "say": "It's made for one bedroom or a nursery, dry winter air, and light sleepers who want low noise and no lights at night.",
+    "focus": [
+     0.35,
+     0.3
+    ],
+    "chapter": "Who it's for",
+    "card": {
+     "type": "points",
+     "head": "Made for",
+     "items": [
+      "One bedroom or nursery",
+      "Dry winter air",
+      "Light sleepers"
+     ]
+    }
+   },
+   {
+    "photo": "photo-1605671507162-43e526ef6f97",
+    "say": "Pro one: the two and a half liter tank runs up to twenty five hours on low, so one fill can last a night and the next day. That's Levoit's claim.",
+    "focus": [
+     0.2,
+     0.55
+    ],
+    "chapter": "Pros",
+    "card": {
+     "type": "points",
+     "head": "Pros",
+     "items": [
+      "Up to 25 h on low",
+      "Under 28 dB, lights off",
+      "Top fill, easy to clean",
+      "Auto shut-off"
+     ]
+    }
+   },
+   {
+    "photo": "photo-1605671507162-43e526ef6f97",
+    "say": "Pro two: it's quiet. Levoit rates it under twenty eight decibels with all the lights off, which is why it's sold for bedrooms and nurseries.",
+    "focus": [
+     0.45,
+     0.25
+    ]
+   },
+   {
+    "photo": "photo-1605671507162-43e526ef6f97",
+    "say": "Pro three: you fill it from the top through a wide opening. No flipping the tank over the sink. Cleaning is a vinegar soak and a brush.",
+    "focus": [
+     0.3,
+     0.7
+    ]
+   },
+   {
+    "photo": "photo-1605671507162-43e526ef6f97",
+    "say": "Pro four: it shuts off on its own when the water runs out, and it comes with a two year limited warranty.",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   {
+    "photo": "photo-1605671507162-43e526ef6f97",
+    "say": "Now the cons. Con one: it has a manual dial only. There's no humidistat and no auto mode, so it won't hold a set humidity. You turn it up or down yourself.",
+    "focus": [
+     0.25,
+     0.5
+    ],
+    "chapter": "Cons",
+    "card": {
+     "type": "limit",
+     "head": "Cons",
+     "items": [
+      "Manual dial, no auto mode",
+      "Tap water can leave white dust",
+      "No essential oils"
+     ]
+    }
+   },
+   {
+    "photo": "photo-1605671507162-43e526ef6f97",
+    "say": "Con two: tap water can leave white mineral dust on furniture. Levoit says to use distilled or purified water. And on the highest mist it runs only about eleven hours. It's not made for essential oils either.",
+    "focus": [
+     0.4,
+     0.65
+    ]
+   },
+   {
+    "photo": "photo-1605671507162-43e526ef6f97",
+    "say": "Versus the Pure Enrichment MistAire, the other bedroom favorite: if you want a top fill tank and a lights off sleep setup, the LEVOIT fits. Compare tank size and run time on both listings before you buy.",
+    "focus": [
+     0.3,
+     0.4
+    ],
+    "chapter": "LEVOIT vs MistAire",
+    "card": {
+     "type": "points",
+     "head": "LEVOIT vs MistAire",
+     "items": [
+      "LEVOIT: top fill",
+      "LEVOIT: lights-off sleep",
+      "Compare tank and run time"
+     ]
+    }
+   },
+   {
+    "photo": "photo-1605671507162-43e526ef6f97",
+    "say": "Who should skip it? If you want to humidify a big open living area, if you want it to hold an exact humidity on its own, or if you live with hard water and won't buy distilled.",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "chapter": "Who should skip it",
+    "card": {
+     "type": "limit",
+     "head": "Skip it if",
+     "items": [
+      "Big open living area",
+      "You want auto humidity",
+      "Hard water, no distilled"
+     ]
+    }
+   },
+   {
+    "photo": "photo-1605671507162-43e526ef6f97",
+    "say": "Our verdict. For one bedroom in dry winter air, the LEVOIT is quiet, simple and easy to refill. Just keep it on distilled water and accept the manual dial.",
+    "focus": [
+     0.35,
+     0.5
+    ],
+    "chapter": "Verdict",
+    "card": {
+     "type": "verdict",
+     "head": "Our verdict",
+     "items": [
+      "Great for one bedroom",
+      "Quiet, easy top fill",
+      "Skip it for auto humidity"
+     ]
+    }
+   },
+   {
+    "photo": "photo-1605671507162-43e526ef6f97",
+    "say": "Check the current price at the link in the description. The full written review, with a quick FAQ, is on our site, linked there too.",
+    "focus": [
+     0.25,
+     0.45
+    ]
+   },
+   {
+    "photo": "photo-1605671507162-43e526ef6f97",
+    "say": "Question for you: do you sleep with a humidifier on in winter? Tell me in the comments. Subscribe for honest reviews of home best sellers.",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "chapter": "Links",
+    "card": {
+     "type": "cta",
+     "head": "Links in the description",
+     "text": "LEVOIT Top-Fill Humidifier 2.5L"
+    }
+   }
+  ]
  }
 ]
