@@ -6638,5 +6638,41 @@
   ],
   "cta_photo": "photo-1777647262314-58b72a19ffdc",
   "cta_say": "Save this. Tap the link for the full review."
+ },
+ {
+  "slug": "thermopro-tp20-two-probes-pin",
+  "asin": "B01GE77QT0",
+  "style": "story",
+  "format": "pinterest cut",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "+1%",
+  "bpm": 96,
+  "music_seed": 7,
+  "qr_url": "https://shamangaro.github.io/greatathome/guides/thermopro-tp20-review/",
+  "best": "Grilling, smoking and oven roasts",
+  "scenes": [
+   {
+    "photo": "photo-1622001545761-9bd12a4b465b",
+    "say": "Two probes, no phone app."
+   },
+   {
+    "photo": "photo-1622001545761-9bd12a4b465b",
+    "say": "Watch the meat and the grill temperature at once.",
+    "focus": [
+     0.45,
+     0.65
+    ]
+   },
+   {
+    "photo": "photo-1622001545761-9bd12a4b465b",
+    "say": "Keep the wires dry. They aren't waterproof.",
+    "focus": [
+     0.6,
+     0.8
+    ]
+   }
+  ],
+  "cta_photo": "photo-1622001545761-9bd12a4b465b",
+  "cta_say": "Save this. Tap the link for the full review."
  }
 ]
