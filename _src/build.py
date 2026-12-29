@@ -13,6 +13,17 @@ S, CATS, PRODS, GUIDES = D["site"], D["categories"], D["products"], D["guides"]
 def is_hero(g): return g.get("kind") == "review" or g["slug"].endswith("-review") or "-vs-" in g["slug"]
 def is_gift(g): return any(k in g["slug"] for k in ("gift", "stocking", "secret-santa", "hostess"))
 HEROES = [g for g in GUIDES if is_hero(g)]
+# ASIN -> hero review page: "-review" pages map their first item, "-vs-" pages map every item (first match wins)
+REVIEW_OF = {}
+for _g in sorted(HEROES, key=lambda x: 0 if x["slug"].endswith("-review") else 1):
+    for _a in (_g["items"][:1] if _g["slug"].endswith("-review") else _g["items"]):
+        REVIEW_OF.setdefault(_a, _g)
+def review_link(asin, here=None, style=""):
+    rg = REVIEW_OF.get(asin)
+    if not rg or rg["slug"] == here: return ""
+    head = rg["title"].split(":")[0].strip()
+    txt = f"Read our full {head[:-7]} review" if head.lower().endswith(" review") else f"Read our {head} comparison"
+    return f'<p class="rlink"{style}><a href="{{R}}guides/{rg["slug"]}/">{e(txt)}</a></p>'
 LISTS = [g for g in GUIDES if not is_hero(g) and not is_gift(g)] + [g for g in GUIDES if not is_hero(g) and is_gift(g)]
 BASE, TAG = S["base"], S["tag"]
 BY_ASIN = {p["asin"]: p for p in PRODS}
@@ -316,7 +327,7 @@ def item_html(p, h="h3"):
 <{h}><a class="plink" href="{amz(p['asin'])}" target="_blank" rel="nofollow sponsored noopener">{e(p['name'])}</a></{h}>
 <p>{e(p['short'])}</p>
 <ul>{pts}</ul>
-<span class="bestfor">Best for: {e(p['best'])}</span>
+<span class="bestfor">Best for: {e(p['best'])}</span>{review_link(p['asin'], style=' style="margin:8px 0 0;font-size:.9rem"')}
 <div class="cta"><a class="btn" href="{amz(p['asin'])}" target="_blank" rel="nofollow sponsored noopener">Check price<span class="hm">&nbsp;on Amazon</span></a></div>
 </div>
 </article>"""
@@ -435,7 +446,7 @@ for g in GUIDES:
     cr, csch = crumbs([("Home", ""), ("Guides", "guides/"), (g["title"], f"guides/{g['slug']}/")])
     picks = "".join(f"""<section class="pick" id="p-{p['asin']}"><a class="pimg" href="{amz(p['asin'])}" target="_blank" rel="nofollow sponsored noopener"><img src="{img(p['photo'],800,500)}" alt="{e(p['alt'])}" width="800" height="500" loading="lazy"></a>
 <div><h2>{i+1}. <a class="plink" href="{amz(p['asin'])}" target="_blank" rel="nofollow sponsored noopener">{e(p['name'])}</a></h2><span class="gscore">Our score <b>{p['score']}/10</b></span><p>{e(p['short'])}</p><ul style="margin:10px 0 0 18px">{''.join(f'<li>{e(x)}</li>' for x in p['points'])}</ul>
-<p><b>Best for:</b> {e(p['best'])}</p>{('<p><b>Keep in mind:</b> ' + e(g.get('limits', {}).get(p['asin'], '')) + '</p>') if g.get('limits', {}).get(p['asin']) else ''}<p style="margin-top:14px"><a class="btn" style="width:auto" href="{amz(p['asin'])}" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon</a></p></div></section>""" for i, p in enumerate(ps))
+<p><b>Best for:</b> {e(p['best'])}</p>{review_link(p['asin'], g['slug'])}{('<p><b>Keep in mind:</b> ' + e(g.get('limits', {}).get(p['asin'], '')) + '</p>') if g.get('limits', {}).get(p['asin']) else ''}<p style="margin-top:14px"><a class="btn" style="width:auto" href="{amz(p['asin'])}" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon</a></p></div></section>""" for i, p in enumerate(ps))
     faq = "".join(f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in g["faq"])
     # Optional comparison-article fields: table (bool), sections [[h2, text]], verdict (text)
     table = ""
