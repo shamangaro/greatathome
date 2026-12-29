@@ -427,5 +427,28 @@
   "title": "Holiday Money to Spend? Is the Amazon Basics Kitchen Scale Worth It?",
   "subtitle": "Up to 11 lb, one-button tare",
   "band": "bottom"
+ },
+ {
+  "slug": "thermopro-tp20-review-worth-it-two-probes",
+  "photo": "photo-1622001545761-9bd12a4b465b",
+  "title": "ThermoPro TP20 Review: Is It Worth It?",
+  "subtitle": "Two probes, no app needed"
+ },
+ {
+  "slug": "owala-freesip-leak-proof-pros-cons-card",
+  "title": "Is the Owala FreeSip Leak Proof?",
+  "subtitle": "Honest pros and cons",
+  "card": {
+   "pros": [
+    "Does not leak when tipped over in a bag",
+    "Sip through the straw or tilt and chug",
+    "Slim enough for a car cup holder"
+   ],
+   "cons": [
+    "Clean the mouthpiece often to avoid mold",
+    "Cold drinks only, no hot coffee or tea"
+   ],
+   "note": "From BYU Design Review and Reviewed. More on our site."
+  }
  }
 ]
