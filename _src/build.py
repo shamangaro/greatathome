@@ -24,7 +24,14 @@ def review_link(asin, here=None, style=""):
     head = rg["title"].split(":")[0].strip()
     txt = f"Read our full {head[:-7]} review" if head.lower().endswith(" review") else f"Read our {head} comparison"
     return f'<p class="rlink"{style}><a href="{{R}}guides/{rg["slug"]}/">{e(txt)}</a></p>'
-LISTS = [g for g in GUIDES if not is_hero(g) and not is_gift(g)] + [g for g in GUIDES if not is_hero(g) and is_gift(g)]
+# Purely Christmas guides go last, under "Holiday gift ideas"; evergreen guides first, in this order
+def is_holiday(g): return any(k in g["slug"] for k in ("stocking", "secret-santa", "hostess", "teacher", "coworkers"))
+EVERGREEN_ORDER = ["best-humidifier-bedroom-winter", "small-space-organization-ideas", "best-lighting-upgrades-no-electrician", "new-puppy-checklist",
+                   "best-gifts-for-renters-first-apartment", "best-gifts-for-new-homeowners", "best-gifts-for-coffee-lovers",
+                   "best-gifts-for-home-cooks-who-have-everything", "practical-kitchen-gifts", "best-things-to-buy-with-amazon-gift-card-for-home"]
+_ev = [g for g in GUIDES if not is_hero(g) and not is_holiday(g)]
+LISTS = sorted(_ev, key=lambda g: EVERGREEN_ORDER.index(g["slug"]) if g["slug"] in EVERGREEN_ORDER else len(EVERGREEN_ORDER))
+HOLIDAY = [g for g in GUIDES if not is_hero(g) and is_holiday(g)]
 BASE, TAG = S["base"], S["tag"]
 BY_ASIN = {p["asin"]: p for p in PRODS}
 CAT = {c["slug"]: c for c in CATS}
@@ -389,6 +396,8 @@ for c in CATS:
 <div class="items">{''.join(item_html(p) for p in ps[:4])}</div></section>"""
 guides_html = guide_cards(LISTS)
 reviews_html = guide_cards(HEROES)
+holiday_html = guide_cards(HOLIDAY)
+HOLIDAY_HEAD = '<h2>Holiday gift ideas</h2><p>Our gift guides from the holiday season, still handy for birthdays and gift exchanges.</p>'
 REVIEWS_HEAD = '<h2>Honest reviews</h2><p>One product, one question: who it is for, who should skip it, and what buyers keep reporting.</p>'
 
 pod = POD
@@ -407,7 +416,7 @@ home = f"""<section class="hero wrap">
 <p class="note">As an Amazon Associate I earn from qualifying purchases, at no extra cost to you.</p>
 </section>
 <section class="block wrap" aria-labelledby="h-cats"><div class="block-head"><div><h2 id="h-cats">Shop by room</h2></div></div><div class="cats">{cat_tiles}</div></section>
-{f'<section class="block wrap"><div class="block-head"><div>{REVIEWS_HEAD}</div></div><div class="guide-links">{reviews_html}</div></section>' if HEROES else ''}<section class="block wrap"><div class="block-head"><div><h2>Buying guides</h2><p>Short guides that compare a few great options so you can decide fast.</p></div></div><div class="guide-links">{guides_html}</div></section>
+{f'<section class="block wrap"><div class="block-head"><div>{REVIEWS_HEAD}</div></div><div class="guide-links">{reviews_html}</div></section>' if HEROES else ''}<section class="block wrap"><div class="block-head"><div><h2>Buying guides</h2><p>Short guides that compare a few great options so you can decide fast.</p></div></div><div class="guide-links">{guides_html}</div></section>{f'<section class="block wrap"><div class="block-head"><div>{HOLIDAY_HEAD}</div></div><div class="guide-links">{holiday_html}</div></section>' if HOLIDAY else ''}
 {'<div class="wrap">' + signup("home") + '</div>' if S.get("newsletter") else ""}
 {blocks}"""
 page("", "GreatAtHome: Best Amazon Home & Kitchen Finds", "Hand-picked best-selling Amazon finds for the kitchen, home organization, small-space furniture, DIY, pets and indoor plants.", home, "",
@@ -467,7 +476,7 @@ for g in GUIDES:
         # Hero reviews link to ALL other hero reviews, never to gift guides
         others, rel_h = [x for x in HEROES if x is not g], "More honest reviews"
     else:
-        others, rel_h = sorted((x for x in GUIDES if x is not g), key=lambda x: -len(set(BY_ASIN[a]["cat"] for a in x["items"]) & set(gcats)))[:3], "More buying guides"
+        others, rel_h = sorted((x for x in GUIDES if x is not g and (is_holiday(g) or not is_holiday(x))), key=lambda x: -len(set(BY_ASIN[a]["cat"] for a in x["items"]) & set(gcats)))[:3], "More buying guides"
     related = (f'<section class="how"><h2>Keep browsing</h2><p>' + " · ".join(f'<a href="{{R}}{cs}/">{e(CAT[cs]["title"])}</a>' for cs in gcats) + '</p></section>'
                + (f'<section class="how"><h2>{rel_h}</h2><div class="guide-links" style="margin-top:14px">{guide_cards(others)}</div></section>' if others else ""))
     # Conversion: quick picks above the fold (when no comparison table) + sticky mobile CTA for the top pick
@@ -490,7 +499,7 @@ for g in GUIDES:
 
 cr, csch = crumbs([("Home", ""), ("Guides", "guides/")])
 page("guides/", "Home & Kitchen Buying Guides | GreatAtHome", "Short, practical buying guides for kitchen gifts, home organization, small-space living and DIY projects, built around proven Amazon best-sellers.",
-     f'{cr}<header class="page-head wrap"><h1>Buying guides</h1><p>Quick comparisons of a few great options, so you can choose in minutes.</p></header>{f'<section class="block wrap" style="padding-top:26px"><div class="block-head"><div>{REVIEWS_HEAD}</div></div><div class="guide-links">{reviews_html}</div></section>' if HEROES else ''}<section class="block wrap" style="padding-top:26px"><div class="block-head"><div><h2>Buying guides</h2></div></div><div class="guide-links">{guides_html}</div></section>',
+     f'{cr}<header class="page-head wrap"><h1>Buying guides</h1><p>Quick comparisons of a few great options, so you can choose in minutes.</p></header>{f'<section class="block wrap" style="padding-top:26px"><div class="block-head"><div>{REVIEWS_HEAD}</div></div><div class="guide-links">{reviews_html}</div></section>' if HEROES else ''}<section class="block wrap" style="padding-top:26px"><div class="block-head"><div><h2>Buying guides</h2></div></div><div class="guide-links">{guides_html}</div></section>{f'<section class="block wrap"><div class="block-head"><div>{HOLIDAY_HEAD}</div></div><div class="guide-links">{holiday_html}</div></section>' if HOLIDAY else ''}',
      "guides", [csch], depth=1)
 
 # ---------- About / Privacy / 404 ----------
