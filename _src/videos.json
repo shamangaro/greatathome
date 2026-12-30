@@ -6674,5 +6674,238 @@
   ],
   "cta_photo": "photo-1622001545761-9bd12a4b465b",
   "cta_say": "Save this. Tap the link for the full review."
+ },
+ {
+  "slug": "lodge-enameled-dutch-oven-review",
+  "asin": "B000N4WN08",
+  "style": "list",
+  "format": "hero single-product review (pros/cons/vs/verdict)",
+  "title": "Lodge Enameled Dutch Oven Review: As Good as Le Creuset?",
+  "voice": "en-US-AndrewNeural",
+  "rate": "-1%",
+  "bpm": 92,
+  "music_seed": 11,
+  "qr_url": "https://shamangaro.github.io/greatathome/guides/lodge-vs-le-creuset-dutch-oven/",
+  "scenes": [
+   {
+    "photo": "photo-1770672438590-413eae05e595",
+    "say": "Is the Lodge enameled Dutch oven as good as Le Creuset? For everyday soups, stews and bread, it comes close for much less. The link is in the description.",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "chapter": "Intro",
+    "card": {
+     "type": "title",
+     "text": "Lodge Enameled Dutch Oven",
+     "sub": "As good as Le Creuset?"
+    }
+   },
+   {
+    "photo": "photo-1770672438590-413eae05e595",
+    "say": "This review is based on expert tests from CNN Underscored, Prudent Reviews, Homes and Gardens and The Kitchn, plus buyer reports. We did not test it by hand. Those tests cover Lodge's classic enameled line. The pot we link is the six quart Essential version, and the photo shows a Dutch oven like it.",
+    "focus": [
+     0.3,
+     0.4
+    ]
+   },
+   {
+    "photo": "photo-1770672438590-413eae05e595",
+    "say": "So what is it? A six quart enameled cast iron Dutch oven with a lid. You can sear on the stove, then move it straight into the oven. It works on gas, electric and induction.",
+    "focus": [
+     0.6,
+     0.4
+    ],
+    "chapter": "What it is",
+    "card": {
+     "type": "number",
+     "n": 1,
+     "label": "Lodge",
+     "asin": "B000N4WN08",
+     "best": "Soups, stews and bread"
+    }
+   },
+   {
+    "photo": "photo-1770672438590-413eae05e595",
+    "say": "Who is it for? Home cooks who make soups, stews, braises and no knead bread, and families of three to six who want results close to Le Creuset on a budget.",
+    "focus": [
+     0.4,
+     0.6
+    ],
+    "chapter": "Who it's for",
+    "card": {
+     "type": "points",
+     "head": "Made for",
+     "items": [
+      "Soups, stews, braises",
+      "No-knead bread",
+      "Families of 3 to 6"
+     ]
+    }
+   },
+   {
+    "photo": "photo-1770672438590-413eae05e595",
+    "say": "Pro one: it holds heat very well. In the Prudent Reviews test, Lodge enameled cast iron held heat slightly better than Le Creuset.",
+    "focus": [
+     0.25,
+     0.5
+    ],
+    "chapter": "Pros",
+    "card": {
+     "type": "points",
+     "head": "Pros",
+     "items": [
+      "Holds heat very well",
+      "Sears and bakes bread",
+      "Oven-safe to 500°F",
+      "Close to Le Creuset"
+     ]
+    }
+   },
+   {
+    "photo": "photo-1770672438590-413eae05e595",
+    "say": "Pro two: it sears and browns meat well, and testers baked crusty no knead bread in it, which is the most popular reason people buy one.",
+    "focus": [
+     0.55,
+     0.3
+    ]
+   },
+   {
+    "photo": "photo-1770672438590-413eae05e595",
+    "say": "Pro three: it's oven safe up to five hundred degrees Fahrenheit, lid included, so high heat bread recipes are fine.",
+    "focus": [
+     0.7,
+     0.6
+    ]
+   },
+   {
+    "photo": "photo-1770672438590-413eae05e595",
+    "say": "Pro four: results close to Le Creuset. CNN Underscored compared both pots and found no huge difference in results. Lodge also offers a limited lifetime warranty against defects.",
+    "focus": [
+     0.4,
+     0.45
+    ]
+   },
+   {
+    "photo": "photo-1770672438590-413eae05e595",
+    "say": "Now the cons. Con one: it's heavy, about fourteen to fifteen pounds empty, and testers found the handles a bit small. Full of stew, it's a real lift.",
+    "focus": [
+     0.35,
+     0.55
+    ],
+    "chapter": "Cons",
+    "card": {
+     "type": "limit",
+     "head": "Cons",
+     "items": [
+      "Heavy, small handles",
+      "Enamel can chip",
+      "Light inside shows stains"
+     ]
+    }
+   },
+   {
+    "photo": "photo-1770672438590-413eae05e595",
+    "say": "Con two: the enamel can chip over time, especially with metal tools or knocks, and the bare iron rim can rust if you don't dry it. The light interior also shows stains. Homes and Gardens found the lid fit a little less tight than Le Creuset.",
+    "focus": [
+     0.6,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1770672438590-413eae05e595",
+    "say": "Care tip: sources disagree on the dishwasher, and Lodge advises hand washing to protect the enamel. So wash it by hand and dry the rim.",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "chapter": "Care tip",
+    "card": {
+     "type": "points",
+     "head": "Care tip",
+     "items": [
+      "Hand-wash it",
+      "Dry the rim",
+      "Wood or silicone tools"
+     ]
+    }
+   },
+   {
+    "photo": "photo-1770672438590-413eae05e595",
+    "say": "Lodge versus Le Creuset: in the tests, Lodge cooked almost the same food for far less money. Le Creuset is the investment pick, with a tighter lid and a finish built to last for decades.",
+    "focus": [
+     0.45,
+     0.6
+    ],
+    "chapter": "Lodge vs Le Creuset",
+    "card": {
+     "type": "points",
+     "head": "Lodge vs Le Creuset",
+     "items": [
+      "Lodge: near-same results",
+      "Lodge: budget pick",
+      "Le Creuset: heirloom finish"
+     ]
+    }
+   },
+   {
+    "photo": "photo-1770672438590-413eae05e595",
+    "say": "Who should skip it? Anyone who can't lift a pot of about twenty pounds when full, anyone who wants to use the dishwasher every time, and buyers who want a lifetime heirloom finish.",
+    "focus": [
+     0.3,
+     0.3
+    ],
+    "chapter": "Who should skip it",
+    "card": {
+     "type": "limit",
+     "head": "Skip it if",
+     "items": [
+      "Can't lift ~20 lb full",
+      "Dishwasher every time",
+      "Want an heirloom finish"
+     ]
+    }
+   },
+   {
+    "photo": "photo-1770672438590-413eae05e595",
+    "say": "Our verdict. For soups, stews and weekend bread, the Lodge enameled Dutch oven gives you most of the Le Creuset experience. Just treat the enamel gently and dry the rim.",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "chapter": "Verdict",
+    "card": {
+     "type": "verdict",
+     "head": "Our verdict",
+     "items": [
+      "Great everyday pot",
+      "Close to Le Creuset",
+      "Treat the enamel gently"
+     ]
+    }
+   },
+   {
+    "photo": "photo-1770672438590-413eae05e595",
+    "say": "Check the current price at the link in the description. The full written comparison with Le Creuset, plus a quick FAQ, is on our site, linked there too.",
+    "focus": [
+     0.65,
+     0.45
+    ]
+   },
+   {
+    "photo": "photo-1770672438590-413eae05e595",
+    "say": "Question for you: what would you cook first in it, bread or a big stew? Tell me in the comments. Subscribe for honest reviews of home best sellers.",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "chapter": "Links",
+    "card": {
+     "type": "cta",
+     "head": "Links in the description",
+     "text": "Lodge Enameled Dutch Oven 6 Qt"
+    }
+   }
+  ]
  }
 ]
