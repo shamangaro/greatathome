@@ -438,17 +438,21 @@ for c in CATS:
 # ---------- Guides ----------
 def video_ld(g):
     # VideoObject only when the real YouTube title and publish time are recorded (video_meta, taken from Buffer)
-    vid, vm = g.get("video"), g.get("video_meta") or {}
-    if not (vid and vm.get("name") and vm.get("upload")): return []
+    vid, vm, vfile = g.get("video"), g.get("video_meta") or {}, g.get("video_file")
+    if not ((vid or vfile) and vm.get("name") and vm.get("upload")): return []
+    if vid:
+        thumb, extra = f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg", {"embedUrl": f"https://www.youtube-nocookie.com/embed/{vid}", "contentUrl": f"https://www.youtube.com/watch?v={vid}"}
+    else:
+        if not g.get("video_poster"): return []
+        thumb, extra = BASE + g["video_poster"], {"contentUrl": BASE + vfile}
     o = {"@context": "https://schema.org", "@type": "VideoObject", "name": vm["name"], "description": vm.get("description") or g["meta"],
-         "thumbnailUrl": [f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg"], "uploadDate": vm["upload"],
-         "embedUrl": f"https://www.youtube-nocookie.com/embed/{vid}", "contentUrl": f"https://www.youtube.com/watch?v={vid}"}
+         "thumbnailUrl": [thumb], "uploadDate": vm["upload"], **extra}
     d = vm.get("duration_s")
     if d: o["duration"] = f"PT{d // 60}M{d % 60}S"
     ch = vm.get("chapters") or []
     if ch and d:
         o["hasPart"] = [{"@type": "Clip", "name": n, "startOffset": t, "endOffset": (ch[i + 1][0] if i + 1 < len(ch) else d),
-                         "url": f"https://www.youtube.com/watch?v={vid}&t={t}s"} for i, (t, n) in enumerate(ch)]
+                         "url": (f"https://www.youtube.com/watch?v={vid}&t={t}s" if vid else BASE + f"guides/{g['slug']}/")} for i, (t, n) in enumerate(ch)]
     return [o]
 for g in GUIDES:
     ps = [BY_ASIN[a] for a in g["items"]]
@@ -464,11 +468,18 @@ for g in GUIDES:
         table = f'<div class="cmp-wrap"><table class="cmp"><thead><tr><th></th><th>Product</th><th>Best for</th><th>Our score</th><th></th></tr></thead><tbody>{rows}</tbody></table></div>'
     how = "".join(f'<section class="how"><h2>{e(h)}</h2><p>{e(t)}</p></section>' for h, t in g.get("sections", []))
     vid = g.get("video", "")
+    # Optional self-hosted video ("video_file": "videos/x.mp4", "video_poster": "videos/x.jpg"); a YouTube id always wins
+    vfile = "" if vid else g.get("video_file", "")
     # Hero pages with a video: keep an Amazon button above the fold on desktop (the embed pushes the picks down)
-    vcta = (f'<p style="margin-top:14px"><a class="btn" style="width:auto" href="{amz(ps[0]["asin"])}" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon</a></p>' if vid and ps else "")
+    vcta = (f'<p style="margin-top:14px"><a class="btn" style="width:auto" href="{amz(ps[0]["asin"])}" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon</a></p>' if (vid or vfile) and ps else "")
     video = (f'<section class="how video"><h2>Watch the video review</h2><div style="position:relative;padding-top:56.25%;border-radius:14px;overflow:hidden">'
              f'<iframe src="https://www.youtube-nocookie.com/embed/{e(vid)}" title="{e(g["title"])} video" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe></div>'
              f'<p><a href="https://www.youtube.com/watch?v={e(vid)}" rel="noopener">Watch on YouTube</a></p></section>') if vid else ""
+    if vfile:
+        vposter = f' poster="{{R}}{e(g["video_poster"])}"' if g.get("video_poster") else ""
+        video = (f'<section class="how video"><h2>Watch the video review</h2><video controls playsinline preload="none"{vposter} '
+                 f'style="width:100%;height:auto;aspect-ratio:16/9;border-radius:14px;background:#000"><source src="{{R}}{e(vfile)}" type="video/mp4">'
+                 f'<a href="{{R}}{e(vfile)}">Download the video review</a></video></section>')
     verdict = f'<section class="verdict"><h2>Our verdict</h2><p>{e(g["verdict"])}</p></section>' if g.get("verdict") else ""
     gdate = g.get("date", S["updated"])
     gcats = list(dict.fromkeys(p["cat"] for p in ps))
