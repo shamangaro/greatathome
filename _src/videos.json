@@ -6943,5 +6943,82 @@
   ],
   "cta_photo": "photo-1770672438590-413eae05e595",
   "cta_say": "Save this. Tap the link for the full review."
+ },
+ {
+  "slug": "zz-photo-check-bedframe2",
+  "asin": "B0B8VQLN6Y",
+  "style": "story",
+  "voice": "en-US-JennyNeural",
+  "rate": "+0%",
+  "bpm": 100,
+  "music_seed": 3,
+  "scenes": [
+   {
+    "photo": "photo-1531835551805-16d864c8d311",
+    "say": "Photo 1, left.",
+    "focus": [
+     0,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1531835551805-16d864c8d311",
+    "say": "Photo 1, right.",
+    "focus": [
+     1,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1531835551805-16d864c8d311",
+    "say": "Photo 1, top.",
+    "focus": [
+     0.5,
+     0
+    ]
+   },
+   {
+    "photo": "photo-1531835551805-16d864c8d311",
+    "say": "Photo 1, bottom.",
+    "focus": [
+     0.5,
+     1
+    ]
+   },
+   {
+    "photo": "photo-1530629013299-6cb10d168419",
+    "say": "Photo 2, left.",
+    "focus": [
+     0,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1530629013299-6cb10d168419",
+    "say": "Photo 2, right.",
+    "focus": [
+     1,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1530629013299-6cb10d168419",
+    "say": "Photo 2, top.",
+    "focus": [
+     0.5,
+     0
+    ]
+   },
+   {
+    "photo": "photo-1530629013299-6cb10d168419",
+    "say": "Photo 2, bottom.",
+    "focus": [
+     0.5,
+     1
+    ]
+   }
+  ],
+  "cta_photo": "photo-1531835551805-16d864c8d311",
+  "cta_say": "Check."
  }
 ]
