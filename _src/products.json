@@ -1453,7 +1453,54 @@
         ]
       ],
       "video_file": "videos/lodge-enameled-dutch-oven-review.mp4",
-      "video_poster": "videos/lodge-enameled-dutch-oven-review.jpg"
+      "video_poster": "videos/lodge-enameled-dutch-oven-review.jpg",
+      "video_meta": {
+        "name": "Lodge Enameled Dutch Oven Review: As Good as Le Creuset?",
+        "upload": "2026-12-31T21:50:20Z",
+        "duration_s": 176,
+        "chapters": [
+          [
+            0,
+            "Intro"
+          ],
+          [
+            28,
+            "What it is"
+          ],
+          [
+            40,
+            "Who it's for"
+          ],
+          [
+            50,
+            "Pros"
+          ],
+          [
+            88,
+            "Cons"
+          ],
+          [
+            113,
+            "Care tip"
+          ],
+          [
+            122,
+            "Lodge vs Le Creuset"
+          ],
+          [
+            134,
+            "Who should skip it"
+          ],
+          [
+            145,
+            "Verdict"
+          ],
+          [
+            166,
+            "Links"
+          ]
+        ]
+      }
     },
     {
       "slug": "owala-smoothsip-review",
