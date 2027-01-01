@@ -6979,5 +6979,237 @@
   ],
   "cta_photo": "photo-1531835551805-16d864c8d311",
   "cta_say": "Save this. Tap the link for the full review."
+ },
+ {
+  "slug": "jeto-platform-bed-frame-review",
+  "asin": "B0B8VQLN6Y",
+  "style": "list",
+  "format": "hero single-product review (question-led: box spring)",
+  "title": "Do You Need a Box Spring With a Platform Bed? JETO Metal Frame Review",
+  "voice": "en-US-EmmaNeural",
+  "rate": "-2%",
+  "bpm": 90,
+  "music_seed": 14,
+  "qr_url": "https://shamangaro.github.io/greatathome/furniture/#p-B0B8VQLN6Y",
+  "scenes": [
+   {
+    "photo": "photo-1531835551805-16d864c8d311",
+    "say": "Do you need a box spring with a metal platform bed frame? No. The slats hold the mattress on their own. Today: the JETO fourteen inch metal platform frame, and who it suits.",
+    "focus": [
+     0.4,
+     0.6
+    ],
+    "chapter": "Intro",
+    "card": {
+     "type": "title",
+     "text": "Do You Need a Box Spring?",
+     "sub": "JETO metal platform frame"
+    }
+   },
+   {
+    "photo": "photo-1531835551805-16d864c8d311",
+    "say": "This review is based on buyer review summaries and a general buying guide from Bob Vila. We did not test it by hand, and no hands-on review of this exact fourteen inch model exists yet. The photo shows a platform bed like it, not the JETO frame.",
+    "focus": [
+     0.3,
+     0.5
+    ]
+   },
+   {
+    "photo": "photo-1531835551805-16d864c8d311",
+    "say": "So what is it? A steel platform bed frame, fourteen inches tall, with slats built in. You set your mattress right on top, with no box spring.",
+    "focus": [
+     0.45,
+     0.65
+    ],
+    "chapter": "What it is",
+    "card": {
+     "type": "number",
+     "n": 1,
+     "label": "JETO",
+     "asin": "B0B8VQLN6Y",
+     "best": "Bed-in-a-box mattresses"
+    }
+   },
+   {
+    "photo": "photo-1531835551805-16d864c8d311",
+    "say": "Who is it for? People buying a bed in a box mattress, small bedrooms that need storage under the bed, and renters who move and want a frame that comes apart.",
+    "focus": [
+     0.55,
+     0.5
+    ],
+    "chapter": "Who it's for",
+    "card": {
+     "type": "points",
+     "head": "Made for",
+     "items": [
+      "Bed-in-a-box mattresses",
+      "Small bedrooms",
+      "Renters who move"
+     ]
+    }
+   },
+   {
+    "photo": "photo-1531835551805-16d864c8d311",
+    "say": "Pro one: no box spring needed. The mattress sits straight on the frame, which saves money and a bulky delivery.",
+    "focus": [
+     0.35,
+     0.55
+    ],
+    "chapter": "Pros",
+    "card": {
+     "type": "points",
+     "head": "Pros",
+     "items": [
+      "No box spring needed",
+      "Easy to assemble",
+      "Sturdy, no squeak reported",
+      "Storage room underneath"
+     ]
+    }
+   },
+   {
+    "photo": "photo-1531835551805-16d864c8d311",
+    "say": "Pro two: buyers keep calling it easy to put together, and the tools come in the box.",
+    "focus": [
+     0.6,
+     0.45
+    ]
+   },
+   {
+    "photo": "photo-1531835551805-16d864c8d311",
+    "say": "Pro three: review summaries describe it as sturdy, with no wobble, and buyers report no squeaking once it's assembled.",
+    "focus": [
+     0.5,
+     0.7
+    ]
+   },
+   {
+    "photo": "photo-1531835551805-16d864c8d311",
+    "say": "Pro four: at fourteen inches tall, you get real space under the bed for storage bins, shoes or a suitcase.",
+    "focus": [
+     0.45,
+     0.85
+    ]
+   },
+   {
+    "photo": "photo-1531835551805-16d864c8d311",
+    "say": "Now the cons. Con one: on bare metal slats, a mattress can slide around. An anti slip pad under the mattress fixes that.",
+    "focus": [
+     0.3,
+     0.6
+    ],
+    "chapter": "Cons",
+    "card": {
+     "type": "limit",
+     "head": "Cons",
+     "items": [
+      "Mattress can slide",
+      "Slat spacing not published",
+      "Heavy box"
+     ]
+    }
+   },
+   {
+    "photo": "photo-1531835551805-16d864c8d311",
+    "say": "Con two: JETO doesn't publish the gap between the slats. Bob Vila warns that some memory foam can sag into wide gaps. If you have foam, check the listing or add a bunkie board. And the box is heavy, so watch your toes with the rails.",
+    "focus": [
+     0.5,
+     0.55
+    ]
+   },
+   {
+    "photo": "photo-1531835551805-16d864c8d311",
+    "say": "What about squeaking in general? Metal frames can be noisier than wood over time, Bob Vila notes. Tighten the bolts after the first week.",
+    "focus": [
+     0.6,
+     0.6
+    ],
+    "chapter": "Squeak tip",
+    "card": {
+     "type": "points",
+     "head": "Squeak tip",
+     "items": [
+      "Tighten bolts after a week",
+      "Check again monthly",
+      "Anti-slip pad helps"
+     ]
+    }
+   },
+   {
+    "photo": "photo-1531835551805-16d864c8d311",
+    "say": "JETO versus the Zinus Joseph metal platform frame, a Bob Vila pick: Zinus lists its slat spacing at three and a half inches. JETO doesn't list it, so foam owners should compare both listings.",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "chapter": "JETO vs Zinus Joseph",
+    "card": {
+     "type": "points",
+     "head": "JETO vs Zinus Joseph",
+     "items": [
+      "Both: no box spring",
+      "Zinus: 3.5 in slat gap listed",
+      "JETO: check the listing"
+     ]
+    }
+   },
+   {
+    "photo": "photo-1531835551805-16d864c8d311",
+    "say": "Who should skip it? Anyone who wants a headboard look out of the box, and memory foam owners who won't check the slat spacing.",
+    "focus": [
+     0.35,
+     0.35
+    ],
+    "chapter": "Who should skip it",
+    "card": {
+     "type": "limit",
+     "head": "Skip it if",
+     "items": [
+      "You want a headboard",
+      "Foam, won't check slats"
+     ]
+    }
+   },
+   {
+    "photo": "photo-1531835551805-16d864c8d311",
+    "say": "Our verdict. For a bed in a box mattress in a small room, a fourteen inch metal platform frame like the JETO is simple and saves space. Add an anti slip pad, and check slat spacing if your mattress is foam.",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "chapter": "Verdict",
+    "card": {
+     "type": "verdict",
+     "head": "Our verdict",
+     "items": [
+      "Simple, space-saving",
+      "No box spring needed",
+      "Check slats for foam"
+     ]
+    }
+   },
+   {
+    "photo": "photo-1531835551805-16d864c8d311",
+    "say": "Check the current price at the link in the description. More bed and mattress picks are on our site, linked there too.",
+    "focus": [
+     0.55,
+     0.45
+    ]
+   },
+   {
+    "photo": "photo-1531835551805-16d864c8d311",
+    "say": "Question for you: do you still use a box spring, or did you switch to a platform frame? Tell me in the comments. Subscribe for honest reviews of home best sellers.",
+    "focus": [
+     0.45,
+     0.55
+    ],
+    "chapter": "Links",
+    "card": {
+     "type": "cta",
+     "head": "Links in the description",
+     "text": "JETO Metal Platform Bed Frame 14 in"
+    }
+   }
+  ]
  }
 ]
