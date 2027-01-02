@@ -21,6 +21,7 @@ for _g in sorted(HEROES, key=lambda x: 0 if x["slug"].endswith("-review") else 1
 def review_link(asin, here=None, style=""):
     rg = REVIEW_OF.get(asin)
     if not rg or rg["slug"] == here: return ""
+    if rg.get("link_text"): return f'<p class="rlink"{style}><a href="{{R}}guides/{rg["slug"]}/">{e(rg["link_text"])}</a></p>'
     head = rg["title"].split(":")[0].strip()
     txt = f"Read our full {head[:-7]} review" if head.lower().endswith(" review") else f"Read our {head} comparison"
     return f'<p class="rlink"{style}><a href="{{R}}guides/{rg["slug"]}/">{e(txt)}</a></p>'
